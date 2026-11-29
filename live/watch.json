@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T20:04:47.042189+00:00",
+  "updated": "2026-11-29T07:28:53.090058+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -40,6 +40,17 @@
           "why": "格付イベント（機械判定）"
         },
         {
+          "title": "アナリストmaintain: Underperform→Underperform",
+          "summary": "",
+          "pub": "2026-11-03",
+          "provider": "RBC Capital",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-11-03",
@@ -51,21 +62,10 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "アナリストmaintain: Neutral→Neutral",
+          "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-11-03",
-          "provider": "Cantor Fitzgerald",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Equal Weight→Equal Weight",
-          "summary": "",
-          "pub": "2026-11-03",
-          "provider": "Morgan Stanley",
+          "provider": "DA Davidson",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -219,9 +219,9 @@
       "name": "NVIDIA Corporation",
       "sector": "Technology",
       "persist": 100,
-      "news": 53.0,
+      "news": 50.9,
       "confirm": 75.2,
-      "signal": 69.4,
+      "signal": 68.4,
       "mom": {
         "ret5": 0.0309,
         "vol_surge": 2.06
@@ -284,7 +284,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-11-23",
-          "provider": "Needham",
+          "provider": "Citigroup",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -503,17 +503,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Genius Sports (GENI) Stock Looks Fully Priced Against Its Sales",
-          "summary": "Genius Sports has seen its share price fall sharply this year, and that slide puts a spotlight on a simple question for investors who still follow the stock. Is the current US$5.18 price tag reasonable when you line it up against the revenue the business generates? The share price has dropped 51.9%",
-          "pub": "2026-11-22T01:11",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-looks-011104935.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -651,9 +640,9 @@
       "name": "Datadog, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 50.0,
+      "news": 51.0,
       "confirm": 47.2,
-      "signal": 59.5,
+      "signal": 59.9,
       "mom": {
         "ret5": -0.0043,
         "vol_surge": 0.9
@@ -661,6 +650,17 @@
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Datadog And 2 Other AI Stocks To Own",
+          "summary": "Central banks are signalling that higher interest rates could stick around for years, while AI spending remains a key driver of corporate investment. That combination punishes companies that only sell a dream and rewards businesses that already convert AI spending into real earnings. This article sp",
+          "pub": "2026-11-29T04:10",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/datadog-2-other-ai-stocks-041035650.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "Are recent outages bad for software?",
           "summary": "Investing.com -- Recent system outages could weigh on consumption-based infrastructure software companies heading into 2027, though the broader software sector appears relatively insulated, according to Bernstein.",
@@ -704,17 +704,6 @@
           "conf": 0.4,
           "type": "急落報道",
           "why": "-急落報道"
-        },
-        {
-          "title": "Datadog vs. Monday.com: Which Technology Stock Is a Better Buy for 2027?",
-          "summary": "Datadog's 33% revenue growth comes with a far richer price tag than Monday.com, but the cheaper stock carries risks investors shouldn't ignore.",
-          "pub": "2026-11-24T17:20",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/11/24/datadog-vs-monday-com-which-technology-stock-is-a-better-buy-for-2027/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -736,9 +725,31 @@
         "ret5": -0.063,
         "vol_surge": 1.49
       },
-      "earn_days": 19,
+      "earn_days": 18,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Micron's Dec. 17 Report Matters Less Than Its Forecast for the Next Quarter",
+          "summary": "The quarter looks set to be strong. The forecast for the next one is where the questions are.",
+          "pub": "2026-11-29T00:57",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/11/28/microns-dec-17-report-matters-less-than-its-forecast-for-the-next-quarter/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Billionaire-Led Hedge Funds Kept Gobbling Up Micron Stock in Q3",
+          "summary": "Billionaire hedge funds bought Micron stock in large numbers in the third quarter.",
+          "pub": "2026-11-28T18:30",
+          "provider": "Barchart",
+          "url": "https://www.barchart.com/story/news/9045230/billionaire-led-hedge-funds-kept-gobbling-up-micron-stock-in-q3",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "Huawei is coming for the chip that made three giants rich",
           "summary": "Huawei is designing high-bandwidth memory to replace supply US rules have blocked. The design looks strong. Production is the hard part.",
@@ -771,28 +782,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Sandisk Is Still Up 188% in 2026, 71% Below Its June High. Is a Flash Bust Priced In?",
-          "summary": "Key TakeawaysSandisk stock is up 188% in 2026 but 71% below its June high, and Micron fell on the same fears about memory prices. Sales kept setting records, but price gains have cooled, and TrendForce expects NAND contract prices to start falling in early 2027.",
-          "pub": "2026-11-28T14:29",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/sandisk-is-still-up-188-in-2026-71-below-its-june-high-is-a-flash-bust-priced-in?ref=yahoofinance&tlnk=yf-261128-fr7v7gmj",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "契約・提携",
-          "why": "+契約・提携"
-        },
-        {
-          "title": "Micron Trades at “Two and a Half Times EBITDA.” Its Buyback Window Opens December 9",
-          "summary": "Key TakeawaysMicron trades at about 3. 7x forward earnings and can start buying back up to $35.",
-          "pub": "2026-11-28T06:33",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/micron-trades-at-two-and-a-half-times-ebitda-its-buyback-window-opens-december-9?ref=yahoofinance&tlnk=yf-261128-pg4c6xj9",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "株主還元",
-          "why": "+株主還元"
         }
       ]
     },
@@ -802,7 +791,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 3,
-      "today_rank": 16,
+      "today_rank": 17,
       "first_seen": "2026-07-09",
       "name": "Ciena Corporation",
       "sector": "Technology",
@@ -814,7 +803,7 @@
         "ret5": -0.023,
         "vol_surge": 0.99
       },
-      "earn_days": 12,
+      "earn_days": 11,
       "consensus": null,
       "headlines": [
         {
@@ -886,16 +875,27 @@
       "name": "Broadcom Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 53.6,
+      "news": 54.2,
       "confirm": 25.8,
-      "signal": 54.8,
+      "signal": 55.0,
       "mom": {
         "ret5": -0.099,
         "vol_surge": 1.37
       },
-      "earn_days": 11,
+      "earn_days": 10,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Jensen Huang Is Back as Nvidia CEO. His $500 Billion AI Financing Plan Still Hasn’t Deployed a Single Dollar. What It Means for NVDA Stock.",
+          "summary": "Huang is back at Nvidia, but his $500 billion AI financing plan hasn't funded a single deal, and making it work may mean taking on more risk.",
+          "pub": "2026-11-28T19:55",
+          "provider": "Barchart",
+          "url": "https://www.barchart.com/story/news/9045493/jensen-huang-is-back-as-nvidia-ceo-his-500-billion-ai-financing-plan-still-hasnt-deployed-a-single-dollar-what-it-means-for-nvda-stock",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
+        },
         {
           "title": "2 Stocks to Buy in the AI Chip Stock Sell-Off and Hold for 5 Years",
           "summary": "The sell-off has dragged down two leaders with years of growth still ahead.",
@@ -939,17 +939,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "SemiAnalysis’s Dylan Patel Thinks Anthropic Could “Beat the $300 Billion” Run Rate by 2027’s End. Here’s What That’s Worth",
-          "summary": "Key TakeawaysSemiAnalysis’s Dylan Patel thinks Anthropic could top a $300 billion revenue run rate by the end of 2027. At $91.",
-          "pub": "2026-11-28T11:21",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/semianalysiss-dylan-patel-thinks-anthropic-could-beat-the-300-billion-run-rate-by-2027s-end-heres-what-thats-worth?ref=yahoofinance&tlnk=yf-261128-qx4mhqqc",
-          "dir": 0.8,
-          "conf": 0.8,
-          "type": "決算ビート",
-          "why": "+決算ビート"
         }
       ]
     },
@@ -1004,6 +993,17 @@
           "is_edgar": true
         },
         {
+          "title": "アナリストmaintain: Sector Perform→Sector Perform",
+          "summary": "",
+          "pub": "2026-11-12",
+          "provider": "RBC Capital",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-11-12",
@@ -1024,34 +1024,79 @@
           "conf": 0.7,
           "type": "格付↑",
           "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Sector Perform→Sector Perform",
-          "summary": "",
-          "pub": "2026-11-12",
-          "provider": "RBC Capital",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
         }
       ]
     }
   ],
   "alert_summary": {
     "5": {
-      "n": 1084,
+      "n": 1069,
       "hit_rate": 0.48,
-      "avg_excess": -0.003
+      "avg_excess": -0.0038
     },
     "20": {
-      "n": 980,
+      "n": 965,
       "hit_rate": 0.44,
-      "avg_excess": -0.0181
+      "avg_excess": -0.0203
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-11-29",
+      "ticker": "PLTR",
+      "signal": 71.1,
+      "price": 172.17,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "FLYW",
+      "signal": 71.0,
+      "price": 23.74,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "CNQ",
+      "signal": 69.5,
+      "price": 46.17,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "NVDA",
+      "signal": 68.4,
+      "price": 150.49,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "COUR",
+      "signal": 67.8,
+      "price": 3.8,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "NEM",
+      "signal": 65.7,
+      "price": 106.87,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-29",
+      "ticker": "BMY",
+      "signal": 65.0,
+      "price": 61.12,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
     {
       "date": "2026-11-28",
       "ticker": "PLTR",
@@ -1155,81 +1200,25 @@
       "price": 106.87,
       "spy": 728.3200073242188,
       "grades": {}
-    },
-    {
-      "date": "2026-11-26",
-      "ticker": "FLYW",
-      "signal": 69.6,
-      "price": 23.26,
-      "spy": 716.7000122070312,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "FLYW",
-      "signal": 67.4,
-      "price": 22.32,
-      "spy": 718.780029296875,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-25",
-      "ticker": "NVDA",
-      "signal": 65.5,
-      "price": 155.38,
-      "spy": 718.780029296875,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-24",
-      "ticker": "NVDA",
-      "signal": 71.7,
-      "price": 165.05,
-      "spy": 722.2899780273438,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-24",
-      "ticker": "ALAB",
-      "signal": 70.6,
-      "price": 222.12,
-      "spy": 722.2899780273438,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-24",
-      "ticker": "WDC",
-      "signal": 67.4,
-      "price": 297.25,
-      "spy": 722.2899780273438,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-24",
-      "ticker": "FLYW",
-      "signal": 67.4,
-      "price": 22.32,
-      "spy": 718.780029296875,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.206,
-      "news": 0.491,
-      "confirm": 0.303
+      "persist": 0.209,
+      "news": 0.489,
+      "confirm": 0.302
     },
     "ic": {
-      "persist": -0.228,
-      "news": 0.117,
-      "confirm": -0.022
+      "persist": -0.219,
+      "news": 0.121,
+      "confirm": -0.019
     },
     "multipliers": {
-      "persist": 0.658,
-      "news": 1.175,
-      "confirm": 0.967
+      "persist": 0.671,
+      "news": 1.181,
+      "confirm": 0.972
     },
-    "graded_samples": 3165,
+    "graded_samples": 3135,
     "active": true,
     "min_samples": 10
   },
