@@ -1,90 +1,7 @@
 {
-  "updated": "2026-11-29T20:31:56.930451+00:00",
+  "updated": "2026-11-30T08:25:01.119852+00:00",
   "judge_source": "rule-based",
   "signals": [
-    {
-      "ticker": "PLTR",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 2,
-      "first_seen": "2026-07-08",
-      "name": "Palantir Technologies Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 53.1,
-      "confirm": 80.8,
-      "signal": 71.3,
-      "mom": {
-        "ret5": 0.1203,
-        "vol_surge": 1.05
-      },
-      "earn_days": null,
-      "consensus": {
-        "buy": 17,
-        "hold": 9,
-        "sell": 3,
-        "consensus": "Buy"
-      },
-      "headlines": [
-        {
-          "title": "アナリストmaintain: Overweight→Overweight",
-          "summary": "",
-          "pub": "2026-11-04",
-          "provider": "Barclays",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Underperform→Underperform",
-          "summary": "",
-          "pub": "2026-11-03",
-          "provider": "RBC Capital",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Buy→Buy",
-          "summary": "",
-          "pub": "2026-11-03",
-          "provider": "Citigroup",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Buy→Buy",
-          "summary": "",
-          "pub": "2026-11-03",
-          "provider": "DA Davidson",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Overweight→Overweight",
-          "summary": "",
-          "pub": "2026-11-03",
-          "provider": "Piper Sandler",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        }
-      ]
-    },
     {
       "ticker": "FLYW",
       "tier": "確定",
@@ -131,12 +48,95 @@
       ]
     },
     {
+      "ticker": "PLTR",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 1,
+      "today_rank": 2,
+      "first_seen": "2026-07-08",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 51.4,
+      "confirm": 80.8,
+      "signal": 70.4,
+      "mom": {
+        "ret5": 0.1203,
+        "vol_surge": 1.05
+      },
+      "earn_days": null,
+      "consensus": {
+        "buy": 17,
+        "hold": 9,
+        "sell": 3,
+        "consensus": "Buy"
+      },
+      "headlines": [
+        {
+          "title": "アナリストmaintain: Overweight→Overweight",
+          "summary": "",
+          "pub": "2026-11-04",
+          "provider": "Barclays",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Overweight→Overweight",
+          "summary": "",
+          "pub": "2026-11-03",
+          "provider": "Piper Sandler",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Equal Weight→Equal Weight",
+          "summary": "",
+          "pub": "2026-11-03",
+          "provider": "Morgan Stanley",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Neutral→Neutral",
+          "summary": "",
+          "pub": "2026-11-03",
+          "provider": "Cantor Fitzgerald",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
+          "pub": "2026-11-03",
+          "provider": "Rosenblatt",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        }
+      ]
+    },
+    {
       "ticker": "CNQ",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 9,
-      "today_rank": 11,
+      "today_rank": 10,
       "first_seen": "2026-07-08",
       "name": "Canadian Natural Resources Limi",
       "sector": "Energy",
@@ -214,14 +214,14 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 11,
-      "today_rank": 23,
+      "today_rank": 21,
       "first_seen": "2026-07-08",
       "name": "NVIDIA Corporation",
       "sector": "Technology",
       "persist": 100,
-      "news": 52.1,
+      "news": 51.7,
       "confirm": 75.2,
-      "signal": 69.1,
+      "signal": 68.9,
       "mom": {
         "ret5": 0.0309,
         "vol_surge": 2.06
@@ -259,17 +259,6 @@
           "is_edgar": true
         },
         {
-          "title": "アナリストmaintain: Buy→Buy",
-          "summary": "",
-          "pub": "2026-11-24",
-          "provider": "Rosenblatt",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
           "title": "アナリストupgrade: Hold→Buy",
           "summary": "",
           "pub": "2026-11-24",
@@ -283,8 +272,19 @@
         {
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
+          "pub": "2026-11-24",
+          "provider": "Rosenblatt",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
           "pub": "2026-11-23",
-          "provider": "Citigroup",
+          "provider": "Needham",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -299,7 +299,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 10,
+      "today_rank": 9,
       "first_seen": "2026-08-01",
       "name": "Coursera, Inc.",
       "sector": "Consumer Defensive",
@@ -478,7 +478,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 3,
-      "today_rank": 9,
+      "today_rank": 8,
       "first_seen": "2026-09-10",
       "name": "Genius Sports Limited",
       "sector": "Communication Services",
@@ -512,7 +512,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 6,
-      "today_rank": 14,
+      "today_rank": 13,
       "first_seen": "2026-07-08",
       "name": "Alcoa Corporation",
       "sector": "Basic Materials",
@@ -557,7 +557,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 2,
-      "today_rank": 15,
+      "today_rank": 14,
       "first_seen": "2026-07-08",
       "name": "Astera Labs, Inc.",
       "sector": "Technology",
@@ -713,7 +713,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 3,
-      "today_rank": 18,
+      "today_rank": 17,
       "first_seen": "2026-07-09",
       "name": "Ciena Corporation",
       "sector": "Technology",
@@ -725,7 +725,7 @@
         "ret5": -0.023,
         "vol_surge": 0.99
       },
-      "earn_days": 11,
+      "earn_days": 10,
       "consensus": null,
       "headlines": [
         {
@@ -792,7 +792,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 15,
-      "today_rank": 21,
+      "today_rank": 20,
       "first_seen": "2026-07-08",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
@@ -804,7 +804,7 @@
         "ret5": -0.063,
         "vol_surge": 1.49
       },
-      "earn_days": 18,
+      "earn_days": 17,
       "consensus": null,
       "headlines": [
         {
@@ -870,21 +870,54 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 16,
-      "today_rank": 24,
+      "today_rank": 22,
       "first_seen": "2026-07-08",
       "name": "Broadcom Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 54.6,
+      "news": 57.0,
       "confirm": 25.8,
-      "signal": 55.4,
+      "signal": 56.6,
       "mom": {
         "ret5": -0.099,
         "vol_surge": 1.37
       },
-      "earn_days": 10,
+      "earn_days": 9,
       "consensus": null,
       "headlines": [
+        {
+          "title": "‘Big Short’ Investor Steve Eisman Says Buying The S&P 500 May Put 60% Of Your Money On AI — Even The Banks Count",
+          "summary": "Eisman estimates OpenAI and Anthropic have committed about $2 trillion to computing capacity.",
+          "pub": "2026-11-30T07:54",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/big-short-investor-steve-eisman-buying-sp500-money-ai-even-banks-count/cNR44ixR9F4",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "SpaceX Beats Anthropic As Traders’ Long-Term Bet — But Anthropic Could Hit A $90B Run Rate And Reignite AI Stocks, Says Analyst",
+          "summary": "GF Securities analyst Jeff Pu said Anthropic was on track for $21.8 billion in fourth-quarter revenue, about 28% above the third quarter.",
+          "pub": "2026-11-30T07:07",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/spacex-beats-anthropic-traders-long-term-bet-anthropic-90b-run-rate-reignite-ai-stocks-analyst/cNR4E7iR9F2",
+          "dir": 0.8,
+          "conf": 0.8,
+          "type": "決算ビート",
+          "why": "+決算ビート"
+        },
+        {
+          "title": "Gene Munster Says AI Stock Owners “Will Be More Than Rewarded a Year From Now”",
+          "summary": "Earnings are surging while AI stock prices sink, and one veteran analyst says patient owners will be rewarded. But his bet comes with a condition that could decide whether retirees profit or get shaken out at the worst moment.",
+          "pub": "2026-11-29T22:17",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/11/29/gene-munster-says-ai-stock-owners-will-be-more-than-rewarded-a-year-from-now/",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
+        },
         {
           "title": "One Eli Lilly Drug Is “Outselling the Top AI Lab on the Planet.” And It Actually Makes Money",
           "summary": "Key TakeawaysPeter Diamandis says Eli Lilly’s tirzepatide sold $44 billion in 2026’s first nine months, more than Anthropic’s $33. 2 billion.",
@@ -906,39 +939,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
-          "summary": "Key TakeawaysTPUs from Alphabet’s Google and Amazon’s Trainium chips delivered 1. 2x to 2.",
-          "pub": "2026-11-29T17:50",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/broadcom-is-the-real-winner-as-tpus-beat-nvidia-on-performance-per-dollar?ref=yahoofinance&tlnk=yf-261129-97r82662",
-          "dir": 0.8,
-          "conf": 0.8,
-          "type": "決算ビート",
-          "why": "+決算ビート"
-        },
-        {
-          "title": "Anthropic “Cut Its Prices by Approximately 50% in October,” per Big Short’s Steve Eisman. Growth Had Already Slowed",
-          "summary": "Key TakeawaysSteve Eisman says Anthropic cut its prices by about 50% in October, after its sequential revenue growth slowed to 45% in the third quarter. At half the price, Anthropic needs twice the usage to keep revenue flat, and Ramp says cheaper AI has stopped bringing in that extra demand.",
-          "pub": "2026-11-29T16:56",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/anthropic-cut-its-prices-by-approximately-50-in-october-per-big-shorts-steve-eisman-growth-had-already-slowed?ref=yahoofinance&tlnk=yf-261129-3hjvxp89",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
-          "summary": "This chipmaker is expecting AI revenue to double in both 2027 and 2028.",
-          "pub": "2026-11-29T14:32",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/11/29/not-nvidia-not-amd-this-is-the-artificial-intelligence-ai-chip-stock-id-buy-before-2027/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -953,9 +953,9 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 53.5,
+      "news": 54.2,
       "confirm": 25.4,
-      "signal": 54.7,
+      "signal": 55.1,
       "mom": {
         "ret5": -0.1322,
         "vol_surge": 1.36
@@ -993,10 +993,10 @@
           "is_edgar": true
         },
         {
-          "title": "アナリストmaintain: Sector Perform→Sector Perform",
+          "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-11-12",
-          "provider": "RBC Capital",
+          "provider": "B of A Securities",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -1004,10 +1004,10 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "アナリストmaintain: Buy→Buy",
+          "title": "アナリストmaintain: Sector Perform→Sector Perform",
           "summary": "",
           "pub": "2026-11-12",
-          "provider": "B of A Securities",
+          "provider": "RBC Capital",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -1030,17 +1030,73 @@
   ],
   "alert_summary": {
     "5": {
-      "n": 1069,
-      "hit_rate": 0.48,
-      "avg_excess": -0.0038
+      "n": 1053,
+      "hit_rate": 0.47,
+      "avg_excess": -0.005
     },
     "20": {
-      "n": 965,
-      "hit_rate": 0.44,
-      "avg_excess": -0.0203
+      "n": 949,
+      "hit_rate": 0.43,
+      "avg_excess": -0.0221
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-11-30",
+      "ticker": "FLYW",
+      "signal": 71.1,
+      "price": 23.74,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "PLTR",
+      "signal": 70.4,
+      "price": 172.17,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "CNQ",
+      "signal": 70.4,
+      "price": 46.17,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "NVDA",
+      "signal": 68.9,
+      "price": 150.49,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "COUR",
+      "signal": 67.9,
+      "price": 3.8,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "NEM",
+      "signal": 65.8,
+      "price": 106.87,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
+    {
+      "date": "2026-11-30",
+      "ticker": "BMY",
+      "signal": 65.2,
+      "price": 61.12,
+      "spy": 728.3200073242188,
+      "grades": {}
+    },
     {
       "date": "2026-11-29",
       "ticker": "PLTR",
@@ -1144,81 +1200,25 @@
       "price": 106.87,
       "spy": 728.3200073242188,
       "grades": {}
-    },
-    {
-      "date": "2026-11-28",
-      "ticker": "BMY",
-      "signal": 65.0,
-      "price": 61.12,
-      "spy": 728.3200073242188,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "FLYW",
-      "signal": 69.5,
-      "price": 23.26,
-      "spy": 716.7000122070312,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "PLTR",
-      "signal": 72.0,
-      "price": 172.17,
-      "spy": 728.3200073242188,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "CNQ",
-      "signal": 69.1,
-      "price": 46.17,
-      "spy": 728.3200073242188,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "NVDA",
-      "signal": 67.8,
-      "price": 150.49,
-      "spy": 728.3200073242188,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "COUR",
-      "signal": 67.4,
-      "price": 3.8,
-      "spy": 728.3200073242188,
-      "grades": {}
-    },
-    {
-      "date": "2026-11-27",
-      "ticker": "NEM",
-      "signal": 65.2,
-      "price": 106.87,
-      "spy": 728.3200073242188,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.209,
-      "news": 0.489,
-      "confirm": 0.302
+      "persist": 0.211,
+      "news": 0.488,
+      "confirm": 0.301
     },
     "ic": {
-      "persist": -0.219,
-      "news": 0.121,
-      "confirm": -0.019
+      "persist": -0.21,
+      "news": 0.124,
+      "confirm": -0.017
     },
     "multipliers": {
-      "persist": 0.671,
-      "news": 1.181,
-      "confirm": 0.972
+      "persist": 0.685,
+      "news": 1.185,
+      "confirm": 0.975
     },
-    "graded_samples": 3135,
+    "graded_samples": 3105,
     "active": true,
     "min_samples": 10
   },
