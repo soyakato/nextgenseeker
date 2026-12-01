@@ -1,15 +1,15 @@
 {
-  "updated": "2026-11-30T08:25:01.119852+00:00",
+  "updated": "2026-12-01T02:05:22.044649+00:00",
   "weights": {
-    "operating_leverage": 15.6,
-    "cost_stickiness": 7.65,
-    "survival_dd": 17.68,
-    "rnd_intensity": 10.05,
-    "contrarian_inflection": 9.6,
+    "operating_leverage": 15.59,
+    "cost_stickiness": 7.64,
+    "survival_dd": 17.69,
+    "rnd_intensity": 10.0,
+    "contrarian_inflection": 9.55,
     "capital_momentum": 10.97,
-    "holding_trend": 11.01,
-    "earnings_drift": 10.62,
-    "value_yield": 10.2
+    "holding_trend": 11.03,
+    "earnings_drift": 10.61,
+    "value_yield": 10.21
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -24,28 +24,28 @@
   },
   "multipliers": {
     "operating_leverage": 1.04,
-    "cost_stickiness": 0.956,
+    "cost_stickiness": 0.955,
     "survival_dd": 1.179,
-    "rnd_intensity": 0.913,
-    "contrarian_inflection": 0.872,
-    "capital_momentum": 0.998,
-    "holding_trend": 1.101,
-    "earnings_drift": 0.965,
-    "value_yield": 1.275
+    "rnd_intensity": 0.909,
+    "contrarian_inflection": 0.868,
+    "capital_momentum": 0.997,
+    "holding_trend": 1.103,
+    "earnings_drift": 0.964,
+    "value_yield": 1.276
   },
   "ic": {
-    "operating_leverage": 0.027,
-    "cost_stickiness": -0.029,
-    "survival_dd": 0.119,
-    "rnd_intensity": -0.058,
-    "contrarian_inflection": -0.085,
+    "operating_leverage": 0.026,
+    "cost_stickiness": -0.03,
+    "survival_dd": 0.12,
+    "rnd_intensity": -0.061,
+    "contrarian_inflection": -0.088,
     "capital_momentum": -0.002,
     "holding_trend": 0.068,
-    "earnings_drift": -0.023,
-    "value_yield": 0.183
+    "earnings_drift": -0.024,
+    "value_yield": 0.184
   },
-  "composite_ic": 0.054,
-  "graded_samples": 12025,
+  "composite_ic": 0.052,
+  "graded_samples": 12165,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,7 +53,7 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 146,
+  "cohorts_tracked": 147,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": true,
@@ -64,5 +64,5 @@
     "note": "⚠ 上位8銘柄中5が「Technology」に集中（62%）— 過剰適応/テーマ偏りの兆候。一緒に上げ下げする点に注意。"
   },
   "recorded_today": true,
-  "graded_events": 0
+  "graded_events": 2
 }
