@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-01T02:05:22.044649+00:00",
+  "updated": "2026-12-02T02:32:55.203153+00:00",
   "weights": {
-    "operating_leverage": 15.59,
-    "cost_stickiness": 7.64,
-    "survival_dd": 17.69,
-    "rnd_intensity": 10.0,
-    "contrarian_inflection": 9.55,
+    "operating_leverage": 15.58,
+    "cost_stickiness": 7.63,
+    "survival_dd": 17.7,
+    "rnd_intensity": 9.98,
+    "contrarian_inflection": 9.52,
     "capital_momentum": 10.97,
-    "holding_trend": 11.03,
-    "earnings_drift": 10.61,
-    "value_yield": 10.21
+    "holding_trend": 11.05,
+    "earnings_drift": 10.59,
+    "value_yield": 10.23
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -23,29 +23,29 @@
     "value_yield": 8
   },
   "multipliers": {
-    "operating_leverage": 1.04,
-    "cost_stickiness": 0.955,
-    "survival_dd": 1.179,
-    "rnd_intensity": 0.909,
-    "contrarian_inflection": 0.868,
+    "operating_leverage": 1.039,
+    "cost_stickiness": 0.954,
+    "survival_dd": 1.18,
+    "rnd_intensity": 0.908,
+    "contrarian_inflection": 0.865,
     "capital_momentum": 0.997,
-    "holding_trend": 1.103,
-    "earnings_drift": 0.964,
-    "value_yield": 1.276
+    "holding_trend": 1.105,
+    "earnings_drift": 0.962,
+    "value_yield": 1.279
   },
   "ic": {
     "operating_leverage": 0.026,
-    "cost_stickiness": -0.03,
+    "cost_stickiness": -0.031,
     "survival_dd": 0.12,
-    "rnd_intensity": -0.061,
-    "contrarian_inflection": -0.088,
+    "rnd_intensity": -0.062,
+    "contrarian_inflection": -0.09,
     "capital_momentum": -0.002,
-    "holding_trend": 0.068,
-    "earnings_drift": -0.024,
-    "value_yield": 0.184
+    "holding_trend": 0.07,
+    "earnings_drift": -0.025,
+    "value_yield": 0.186
   },
-  "composite_ic": 0.052,
-  "graded_samples": 12165,
+  "composite_ic": 0.051,
+  "graded_samples": 12305,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,7 +53,7 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 147,
+  "cohorts_tracked": 148,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": true,
