@@ -1,6 +1,6 @@
 """自己改善ループ（trend_radar の設計思想を先見フレームワークに移植）.
 
-  1. 記録: 実行ごと（日次で重複排除）に各銘柄の6原理スコア＋株価＋ベンチ価格を台帳に残す
+  1. 記録: 実行ごと（日次で重複排除）に各銘柄の9ファクタースコア＋株価＋ベンチ価格を台帳に残す
   2. 採点: GRADE_HORIZONS(営業日)が経過したコホートを、市場(SPY)超過リターンで機械採点
   3. IC:  原理別に「スコア → その後の超過リターン」の順位相関(Spearman)を測る
   4. 調整: ICに応じて原理の重みを事前分布から0.5〜1.6倍の範囲で緩やかに更新
@@ -21,11 +21,19 @@ from factors import FACTORS
 
 LEDGER_PATH = os.path.join(LIVE_DIR, "learning_ledger.json")
 
-# 客観ファクターの既定ウェイト（学術的な頑健性を反映した中立初期値・計100）
-# PEADは短中期で最頑健(Bernard&Thomas)のため新規ながら12を配分
-DEFAULT_WEIGHTS = {"operating_leverage": 15, "cost_stickiness": 8, "survival_dd": 15,
-                   "rnd_intensity": 11, "contrarian_inflection": 11, "capital_momentum": 11,
-                   "holding_trend": 10, "earnings_drift": 11, "value_yield": 8}
+# 客観ファクターの既定ウェイト（計100）。学習はこの錨から×0.5〜1.6で微調整する。
+# 2026-12-07 改訂: factor_sense 集計（台帳152コホートを5/10/20/60営業日で再採点、
+# live/factor_sense.json）の実測ICに錨を整合させた。
+#   value_yield  8→16: 全ホライズンでIC最大（平均+0.150・4/4プラス）なのに最低クラスだった
+#   survival_dd 15→16: 平均IC +0.110・4/4プラス
+#   holding_trend 10→12 / capital_momentum 11→12: 平均ICプラス側（+0.056 / +0.023）
+#   rnd_intensity 11→5: 平均IC −0.066・プラス期間0/4（下記 factors.py の分母修正と併せて様子見）
+#   contrarian_inflection 11→5: 平均IC −0.075・60日 −0.201（底打ち確認の追加と併せて様子見）
+#   cost_stickiness は平均IC −0.041 と弱いが Weiss 型は本来長期ホライズン前提のため
+#   今回は錨を据え置き、次回見直し候補とする（一度の改訂で動かすのは実測が明確な分だけ）
+DEFAULT_WEIGHTS = {"operating_leverage": 15, "cost_stickiness": 8, "survival_dd": 16,
+                   "rnd_intensity": 5, "contrarian_inflection": 5, "capital_momentum": 12,
+                   "holding_trend": 12, "earnings_drift": 11, "value_yield": 16}
 
 # fp.PILLARS の後方互換
 class _FP:
@@ -79,10 +87,50 @@ def record_cohort(led, today_iso, picks, bench_price):
     return True
 
 
+PRICE_CACHE_PATH = os.path.join(LIVE_DIR, "price_cache.json")
+
+
+def _split_artifact_pairs(led):
+    """分割/併合アーティファクトの (コホート日, ティッカー) 集合を返す.
+
+    台帳の入口価格は記録時点の未調整価格だが、その後に株式分割/併合が起きると
+    現在価格と株数ベースが食い違い、幻のリターンで採点とICが壊れる。
+    factor_sense と同じ思想で、price_cache（分割調整済みの日次終値）が使える
+    場合は入口価格とコホート日以前の直近調整終値を照合し、比率が 0.75〜1.33 の
+    外側にある観測をアーティファクトとして返す（factor_sense と同一基準）。
+    キャッシュが無い/読めない環境では空集合を返し、従来動作にフォールバックする。
+    """
+    try:
+        with open(PRICE_CACHE_PATH, encoding="utf-8") as f:
+            prices = json.load(f).get("prices") or {}
+    except Exception:
+        return set()
+    bad = set()
+    for c in led["cohorts"]:
+        for t, pk in c["picks"].items():
+            s = prices.get(t) or {}
+            p0 = pk.get("price")
+            if not s or not p0:
+                continue
+            cand = [d for d in s if d <= c["date"]]
+            if not cand:
+                continue
+            ratio = p0 / s[max(cand)]
+            if ratio < 0.75 or ratio > 1.33:
+                bad.add((c["date"], t))
+    return bad
+
+
 def grade(led, price_now, bench_now):
-    """満期を迎えたコホートを市場超過リターンで採点."""
+    """満期を迎えたコホートを市場超過リターンで採点.
+
+    分割/併合アーティファクト（_split_artifact_pairs）は採点から除外する。
+    除外は銘柄単位で grades への記録自体を省く形であり、既存の grades
+    データ構造（{horizon: {ticker: excess}}）は変えない。"""
     today = dt.date.today()
     graded_events = 0
+    bad = _split_artifact_pairs(led)
+    excluded = 0
     for c in led["cohorts"]:
         d0 = dt.date.fromisoformat(c["date"])
         elapsed = _busdays(d0, today)
@@ -98,6 +146,9 @@ def grade(led, price_now, bench_now):
             bench_ret = bench_now / b0 - 1
             g = {}
             for t, pk in c["picks"].items():
+                if (c["date"], t) in bad:
+                    excluded += 1
+                    continue
                 p0 = pk.get("price")
                 pn = price_now.get(t)
                 if p0 and pn:
@@ -105,6 +156,8 @@ def grade(led, price_now, bench_now):
             if g:
                 c["grades"][key] = g
                 graded_events += 1
+    if excluded:
+        print(f"  [grade] 分割/併合アーティファクト {excluded}件を採点から除外")
     return graded_events
 
 

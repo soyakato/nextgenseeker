@@ -4,7 +4,7 @@
   2. cost_stickiness     コスト硬直性                 Weiss(2010): 費用の下方硬直性
   3. survival_dd         距離デフォルト(Merton naive)  Bharath-Shumway(2008): 市場ベース生存
   4. rnd_intensity       R&D強度                      Chan-Lakonishok-Sougiannis(2001): R&D/売上
-  5. contrarian_inflection 逆張り変曲                  ドローダウン×前向き成長
+  5. contrarian_inflection 逆張り変曲                  ドローダウン×前向き成長×底打ち確認(50日線)
   6. capital_momentum    時変ベータ/資金勢い           回転ベータ+機関保有+52週位置
 
 全ファクターは財務諸表・株価から機械的に算出し、横断パーセンタイル正規化(0-100)する。
@@ -299,8 +299,19 @@ def compute_raw(symbols, spy_hist):
             # R&D強度 = R&D費/売上。損益計算書にR&D行が無い場合は「不明」ではなく
             # 経済的にゼロとして採点する（Chan et al. 系ファクター研究の標準慣行。
             # 中立50に置くと無投資企業が実投資下位企業より上位に来る歪みが生じるため）
-            if rev and rev[0]:
-                raw[tid]["rnd_intensity"] = (rnd[0] / rev[0] * 100) if rnd else 0.0
+            # 分母は必ず年次売上に揃える: rnd は年次表のみ取得しており、売上が
+            # 四半期表にフォールバックすると比率が約4倍に膨らむ不整合があった。
+            # 年次売上が無い場合のみ四半期売上×4で年率換算する。
+            # 比率は100%（売上と同額）で頭打ちにする: 売上ほぼゼロのプレレvenue
+            # 銘柄では比率が数百〜数千%になり、「R&Dへの傾斜」ではなく「売上の
+            # 不在」を測ってしまう。キャップで同値タイにし、横断順位の最上位を
+            # それらが独占しないようにする（2026-12-07 実測ICマイナスを受けての
+            # 保守的修正。符号反転のような未検証の賭けはしない）
+            rev_for_rnd = rev_a[0] if (rev_a and rev_a[0]) else \
+                (rev_q[0] * 4 if (rev_q and rev_q[0]) else None)
+            if rev_for_rnd:
+                raw[tid]["rnd_intensity"] = (min(rnd[0] / rev_for_rnd * 100, 100.0)
+                                             if rnd else 0.0)
 
             dd = info.get("fiftyTwoWeekHigh")
             price = info.get("currentPrice") or info.get("regularMarketPrice")
@@ -308,7 +319,21 @@ def compute_raw(symbols, spy_hist):
             g = info.get("revenueGrowth")
             if drawdown is not None:
                 mult = max(0.4, min(1.4, 0.55 + (g or 0)))
-                raw[tid]["contrarian_inflection"] = drawdown * 100 * mult
+                score = drawdown * 100 * mult
+                # 底打ち確認（2026-12-07追加）: 「変曲」を名乗りながら下落幅と
+                # TTM売上成長（遅行指標）だけで採点すると、下落トレンド継続中の
+                # 銘柄（落ちるナイフ）が上位に来る。取得済み hist で50日移動平均を
+                # 回復していない＝変曲が未確認として半減する。データ不足時は
+                # 従来通り減衰なし（フォールバック）。
+                try:
+                    closes_h = hist["Close"].dropna()
+                    if len(closes_h) >= 50:
+                        sma50 = float(closes_h.iloc[-50:].mean())
+                        if float(closes_h.iloc[-1]) < sma50:
+                            score *= 0.5
+                except Exception:
+                    pass
+                raw[tid]["contrarian_inflection"] = score
 
             # ── Tiingo 2年OHLCV（主）/ yfinance 1年（代替）の統一系列 ──
             tio = fetch_tiingo.eod(sym)
