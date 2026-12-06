@@ -53,7 +53,6 @@ function renderFramework() {
     <div class="pillar-card" style="--pc:${p.color}">
       <div class="pk">${p.short}</div>
       <div class="pl">${p.label}</div>
-      <div class="pd">${p.desc}</div>
     </div>`).join('');
   el.classList.add('six');
 }
@@ -123,12 +122,22 @@ function renderRanking() {
     const col = scoreColor(c.composite);
     const sel = state.selected === c.ticker ? 'selected' : '';
     const dd = c.foresight ? c.foresight.survival_dd : null;
+    // コア候補: composite の選別力は Top3 に集中する（factor_sense 実測で
+    // Top3 は全ホライズンプラス・Top10 は全ホライズンマイナス）。上位3件を
+    // それ以下と同列に見せないよう視覚的に区別する
+    const core = i < 3 ? 'core' : (i === 3 ? 'after-core' : '');
+    // 最強ファクター（この銘柄で一番立っている柱）を小さく添える
+    const p = c.foresight || {};
+    const topP = FORESIGHT_PILLARS.reduce((best, pl) =>
+      (p[pl.key] != null && (best == null || p[pl.key] > p[best.key]) ? pl : best), null);
+    const topfac = topP ? `<div class="topfac">最強 <b>${topP.short}</b> ${Math.round(p[topP.key])}</div>` : '';
     return `
-      <tr class="company-row ${sel}" data-ticker="${c.ticker}">
-        <td class="rk ${i < 3 ? 'top' : ''}">${String(i + 1).padStart(2, '0')}</td>
+      <tr class="company-row ${sel} ${core}" data-ticker="${c.ticker}">
+        <td class="rk ${i < 3 ? 'top' : ''}">${String(i + 1).padStart(2, '0')}${i < 3 ? '<div class="core-badge">コア候補</div>' : ''}</td>
         <td>
           <div class="tk">${c.ticker.replace(/\..*/, '')}</div>
           <div class="nm">${c.name}</div>
+          ${topfac}
         </td>
         <td class="nm">${c.layer}</td>
         <td><span class="grade-badge" style="background:${col}22;color:${col};border:1px solid ${col}55">${g}</span></td>
@@ -144,7 +153,7 @@ function renderRanking() {
   }).join('');
 
   document.getElementById('rank-body').innerHTML = rows
-    || '<tr><td colspan="6" class="nm" style="padding:16px">ライブデータ読み込み中…</td></tr>';
+    || '<tr><td colspan="6" class="nm" style="padding:16px">データ読み込み中…</td></tr>';
 
   document.querySelectorAll('.company-row').forEach((r) => {
     r.addEventListener('click', () => selectCompany(r.dataset.ticker, true));
@@ -251,7 +260,7 @@ function selectCompany(ticker, userAction) {
 function renderDetail() {
   const el = document.getElementById('detail-body');
   if (!state.selected) {
-    el.innerHTML = `<div class="empty-detail"><div class="big">◎</div>ランキングから銘柄を選ぶと、<br>9ファクター・レーダーと内訳を表示します。</div>`;
+    el.innerHTML = `<div class="empty-detail">ランキングから銘柄を選択</div>`;
     return;
   }
   const c = lookupCompany(state.selected);
@@ -267,7 +276,6 @@ function renderDetail() {
   const foresightBreakdown = f ? `
     <div class="fbreak">
       <div class="fbreak-head">
-        <span class="obj-tag">客観ファクター（実データのみ）</span>
         <span class="fbreak-hint">バー=横断パーセンタイル / 括弧=生の実測値</span>
       </div>
       ${FORESIGHT_PILLARS.map((p) => {
@@ -310,12 +318,7 @@ function renderDetail() {
 
     ${foresightBreakdown}
     ${ownershipBlock(c)}
-    ${liveFinancialBlock(c)}
-
-    <div class="thesis-block down">
-      <h4>▼ 集計方法の明示</h4>
-      <p>財務諸表・株価から機械算出した9ファクターの横断パーセンタイル（同値タイは平均ランク）。変化系（DOL・コスト硬直性）は年次＋四半期の<b>前年同期比</b>で季節性を排除。R&D未計上は<b>0として採点</b>（Chan et al.慣行）。Merton距離のデフォルトポイントはKMV慣行。生値「—」のみ真の欠損として中立50。</p>
-    </div>`;
+    ${liveFinancialBlock(c)}`;
 
   const pv = document.getElementById('dnav-prev');
   const nx = document.getElementById('dnav-next');
@@ -337,8 +340,7 @@ function ownershipBlock(c) {
     : '変遷は観測蓄積中（実行ごとに記録）';
   return `
     <div class="own-block">
-      <div class="own-head"><span class="own-tag">機関保有・保有期間（参考）</span>
-        <span class="fbreak-hint">13F系は四半期＋45日遅延の遅効データ — スコアには不使用。A/D・保有期間のみ日次で採点に使用</span></div>
+      <div class="own-head"><span class="fbreak-hint">機関保有・保有期間（13F系は遅効データ — スコア不使用）</span></div>
       <div class="own-grid">
         <div><span>機関保有率</span><b>${pct(o.inst_pct)}</b></div>
         <div><span>機関数</span><b>${o.inst_count != null ? o.inst_count.toLocaleString() : '—'}</b></div>
@@ -368,7 +370,7 @@ function liveFinancialBlock(c) {
   return `
     <div class="live-fin">
       <div class="live-fin-head">
-        <span class="live-tag">LIVE 実財務</span>
+        <span class="live-tag">実財務</span>
         <span class="live-fin-sym">${d.symbol}</span>
       </div>
       <div class="live-fin-grid">
@@ -383,10 +385,18 @@ function liveFinancialBlock(c) {
 }
 
 // ── Quadrant map ─────────────────────────
+// 検証メモ（2026-12-07）: 旧X軸=営業レバレッジは実測IC平均+0.013とほぼ無力で、
+// 「本命」判定の主軸として根拠が弱かったため、実測1位のFCF利回りに差し替えた。
+// 旧実装の自動ズーム（データ範囲で拡縮・中央線=データ中点）は、0-100パーセン
+// タイルの絶対水準を読めなくしていたため、両軸とも0-100固定・中央線50に変更。
+// バブルサイズは総合スコアの二重符号化（Y軸と同一変数）だったため固定半径に。
+// 色=距離デフォルト由来の倒産リスクは実測2位の良ファクターで据え置き。
+// ※ X軸ファクターも合成スコアの一成分であり、軸間に部分-全体相関は残る
+//   （9ファクター合成のため寄与は重み分のみ）。
 function coordsFor(c) {
   const f = fPillars(c) || {};
   return {
-    x: (f.operating_leverage || 0),                   // 営業レバレッジ（利益の爆発力）
+    x: (f.value_yield != null ? f.value_yield : 50),  // FCF利回り（実測IC 1位）
     y: foresightCompositeFrom(f, state.foresightWeights),
     risk: 100 - (f.survival_dd || 50),                // 距離デフォルトが低い=倒産リスク高
   };
@@ -398,23 +408,21 @@ function renderQuadrant() {
     .filter((a) => a.y != null && !isNaN(a.y));
   if (!all.length) { document.getElementById('quadrant').innerHTML = ''; return; }
 
-  const xs = all.map((a) => a.x), ys = all.map((a) => a.y);
-  const xMin = Math.min(...xs) - 4, xMax = Math.max(...xs) + 4;
-  const yMin = Math.min(...ys) - 4, yMax = Math.max(...ys) + 4;
-  const sx = (v) => pad + ((v - xMin) / (xMax - xMin)) * (W - pad * 1.4);
-  const sy = (v) => H - pad - ((v - yMin) / (yMax - yMin)) * (H - pad * 1.6);
-  const midX = (xMin + xMax) / 2, midY = (yMin + yMax) / 2;
+  // 両軸とも 0-100 固定（パーセンタイル/合成スコアの定義域そのまま）
+  const sx = (v) => pad + (v / 100) * (W - pad * 1.4);
+  const sy = (v) => H - pad - (v / 100) * (H - pad * 1.6);
+  const midX = 50, midY = 50;
 
   const dots = all.map((a) => {
     const rColor = scoreColor(100 - a.risk);
-    const rad = 6 + (a.y - 50) / 12;
+    const rad = 6;
     const sel = state.selected === a.ticker;
     return `
       <g class="quad-dot" data-ticker="${a.ticker}">
-        <circle cx="${sx(a.x)}" cy="${sy(a.y)}" r="${Math.max(4, rad)}"
+        <circle cx="${sx(a.x)}" cy="${sy(a.y)}" r="${rad}"
           fill="${rColor}" fill-opacity="${sel ? 0.95 : 0.65}"
           stroke="${sel ? 'var(--accent)' : rColor}" stroke-width="${sel ? 2.5 : 1}"/>
-        <text x="${sx(a.x)}" y="${sy(a.y) - Math.max(4, rad) - 3}" text-anchor="middle" class="quad-label"
+        <text x="${sx(a.x)}" y="${sy(a.y) - rad - 3}" text-anchor="middle" class="quad-label"
           style="${sel ? 'fill:var(--accent);font-weight:700' : ''}">${a.ticker.replace(/\..*/, '')}</text>
       </g>`;
   }).join('');
@@ -423,10 +431,7 @@ function renderQuadrant() {
   <svg viewBox="0 0 ${W} ${H}" class="quad-svg">
     <line x1="${sx(midX)}" y1="${pad - 10}" x2="${sx(midX)}" y2="${H - pad + 6}" stroke="var(--border-bright)" stroke-dasharray="4,4"/>
     <line x1="${pad - 10}" y1="${sy(midY)}" x2="${W - pad + 10}" y2="${sy(midY)}" stroke="var(--border-bright)" stroke-dasharray="4,4"/>
-    <text x="${W - pad + 4}" y="${sy(midY) + 20}" text-anchor="end" class="quad-quadrant-label" fill="var(--accent)">◤ 本命：高営業レバレッジ×高客観スコア</text>
-    <text x="${pad}" y="${pad - 2}" class="quad-quadrant-label" fill="var(--warn)">守勢：レバレッジ低だがスコア高</text>
-    <text x="${pad}" y="${H - pad + 20}" class="quad-quadrant-label" fill="var(--danger)">要警戒：客観スコア低</text>
-    <text x="${W / 2}" y="${H - 8}" text-anchor="middle" class="quad-axis-label">→ 営業レバレッジ DOL（利益の爆発力）</text>
+    <text x="${W / 2}" y="${H - 8}" text-anchor="middle" class="quad-axis-label">→ FCF利回り（横断パーセンタイル）</text>
     <text x="14" y="${H / 2}" transform="rotate(-90 14 ${H / 2})" text-anchor="middle" class="quad-axis-label">→ 客観スコア（9ファクター合成）</text>
     ${dots}
   </svg>`;
@@ -484,7 +489,7 @@ async function init() {
   const tb = document.getElementById('theme-toggle');
   const applyTheme = (g) => {
     document.body.classList.toggle('theme-green', g);
-    if (tb) tb.textContent = g ? '🎨 コバルト×黄テーマ' : '🎨 緑×白テーマ';
+    if (tb) tb.textContent = g ? 'コバルト×黄テーマ' : '緑×白テーマ';
   };
   applyTheme(localStorage.getItem('ngs-theme') === 'green');
   if (tb) tb.addEventListener('click', () => {
@@ -496,14 +501,12 @@ async function init() {
   // ライブデータ読み込み → 客観ファクター適用 → 各種描画
   await loadLiveData();
   LIVE_UNIVERSE = LIVE.loaded ? liveUniverseCompanies() : [];
-  const uc = document.getElementById('universe-count');
-  if (uc && LIVE_UNIVERSE.length) uc.textContent = LIVE_UNIVERSE.length;
   // 学習済み重みを初期スライダー値に反映（ユーザーは以後自由に調整可）
   if (LIVE.foresight && LIVE.foresight.weights) {
     state.foresightWeights = { ...LIVE.foresight.weights };
     renderControls();
   }
-  renderLiveStatus();
+  renderAnalyst();
   renderIndicators();
   renderLearning();
   renderFactorSense();

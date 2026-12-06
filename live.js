@@ -80,8 +80,7 @@ function renderIndicators() {
   const reg = ind.regime;
   const st = ind.sector_temp || [];
   if (!reg && !st.length) {
-    host.innerHTML = `<div class="empty-detail">市場環境データは未生成です。<br>
-      <code>python3 pipeline/refresh.py</code> を実行すると表示されます。</div>`;
+    host.innerHTML = `<div class="empty-detail">市場環境データは未生成です。</div>`;
     return;
   }
 
@@ -90,7 +89,6 @@ function renderIndicators() {
     <div class="regime-card regime-${regClass}">
       <div class="regime-head"><span class="regime-badge">${reg.label}</span>
         <span class="regime-metrics">ベンチ ${reg.bench} · 50日線 ${reg.ma50}${reg.ma200 ? ' · 200日線 ' + reg.ma200 : ''}${reg.vix != null ? ' · VIX ' + reg.vix : ''} · 20日 ${(reg.r20 * 100).toFixed(1)}%</span></div>
-      <div class="regime-desc">${reg.desc}</div>
     </div>` : '';
 
   // セクター温度図: ユニバースから自動導出（テック/バリューどんな構成でも自動追従）
@@ -108,7 +106,7 @@ function renderIndicators() {
 
   host.innerHTML = `
     ${regimeCard}
-    <div class="sector-temp-title">セクター温度図 <span class="fbreak-hint">現ユニバースの客観スコア平均。市場がどこに機会を出しているかを自動反映（クリックで筆頭銘柄）</span></div>
+    <div class="sector-temp-title">セクター温度図</div>
     <div class="sector-temp">${rows}</div>`;
 
   host.querySelectorAll('.sector-row').forEach((r) => {
@@ -118,26 +116,13 @@ function renderIndicators() {
   });
 }
 
-// ── アナリスト読み筋＋更新ステータス ──
-function renderLiveStatus() {
-  const el = document.getElementById('live-status');
-  if (!el) return;
-  if (!LIVE.meta) {
-    el.innerHTML = `<span class="live-dot off"></span> ライブデータ未接続 — 静的スコアで表示中`;
-    return;
-  }
-  const upd = new Date(LIVE.meta.updated);
-  const ago = Math.round((Date.now() - upd.getTime()) / 60000);
-  const agoTxt = ago < 60 ? `${ago}分前` : `${Math.round(ago / 60)}時間前`;
-  el.innerHTML = `<span class="live-dot on"></span> LIVE · 最終更新 ${agoTxt}
-    <span class="ls-sep">|</span> 実財務 ${LIVE.meta.financials_ok}/${LIVE.meta.financials_total}銘柄
-    <span class="ls-sep">|</span> 履歴 ${LIVE.meta.history_points}点
-    <span class="ls-sep">|</span> 解析 ${LIVE.meta.analyst_source}`;
-
+// ── アナリスト読み筋 ──
+// （旧「LIVE・最終更新○分前」ステータス行は廃止: データは6時間ごとのバッチ
+//  更新でありライブではないため、鮮度ナレーションは表示しない）
+function renderAnalyst() {
   const an = document.getElementById('analyst-body');
   if (an && LIVE.analyst) {
-    an.innerHTML = `<div class="analyst-text">${(LIVE.analyst.text || '').replace(/\n/g, '<br>')}</div>
-      <div class="analyst-src">出典: ${LIVE.analyst.source}${LIVE.analyst.error ? ' (APIエラーによりフォールバック)' : ''}</div>`;
+    an.innerHTML = `<div class="analyst-text">${(LIVE.analyst.text || '').replace(/\n/g, '<br>')}</div>`;
   }
 }
 
@@ -147,7 +132,7 @@ function renderWatch() {
   if (!el) return;
   const W = LIVE.watch;
   if (!W || !W.signals) {
-    el.innerHTML = `<div class="empty-detail">ウォッチデータは未生成です。<br><code>python3 pipeline/refresh.py</code> 実行後に表示されます。</div>`;
+    el.innerHTML = `<div class="empty-detail">ウォッチデータは未生成です。</div>`;
     return;
   }
 
@@ -177,14 +162,14 @@ function renderWatch() {
     const mom = s.mom || {};
     const momTxt = `${mom.ret5 != null ? '5日 ' + (mom.ret5 >= 0 ? '+' : '') + (mom.ret5 * 100).toFixed(1) + '%' : ''}${mom.vol_surge != null ? ' · 出来高 ' + mom.vol_surge + 'x' : ''}`;
     const earnChip = (s.earn_days != null)
-      ? `<span class="earn-chip" title="触媒ウィンドウの表示のみ（スコアには不使用）。決算跨ぎは統計的にコイントス">📅 決算${s.earn_days === 0 ? '本日' : s.earn_days + '日後'}</span>` : '';
+      ? `<span class="earn-chip" title="スコアには不使用">決算${s.earn_days === 0 ? '本日' : s.earn_days + '日後'}</span>` : '';
     return `
     <div class="watch-card ${alerted ? 'alerted' : ''}" data-ticker="${s.ticker}">
       <div class="watch-head">
         <span class="watch-tier ${s.tier === '確定' ? 'firm' : 'prov'}">${s.tier}</span>
         <div class="watch-id"><b>${s.ticker}</b><span>${s.name} · ${s.sector || '—'}</span></div>
         <div class="watch-sub">連続${s.streak}日 · 出現${s.appearances}回 · 本日#${s.today_rank || '—'} ${momTxt ? '· ' + momTxt : ''} ${s.consensus ? `· 評価 Buy${s.consensus.buy}/Hold${s.consensus.hold}/Sell${s.consensus.sell}` : ''} ${earnChip}</div>
-        <div class="watch-sig" style="color:${col}">${s.signal}${alerted ? ' ⚡' : ''}</div>
+        <div class="watch-sig" style="color:${col}">${s.signal}</div>
       </div>
       <div class="watch-bars">
         <span>継続 <b>${s.persist}</b></span><span>ニュース <b style="color:${heatColor(s.news)}">${s.news}</b></span><span>確認 <b>${s.confirm}</b></span>
@@ -196,7 +181,7 @@ function renderWatch() {
   // ⚡アラート履歴（発火記録と採点結果）
   const alertLog = (W.alerts_recent && W.alerts_recent.length) ? `
     <div class="alert-log">
-      <span class="alert-log-title">⚡ アラート履歴</span>
+      <span class="alert-log-title">アラート履歴</span>
       ${W.alerts_recent.slice(0, 8).map((a) => {
         const g5 = a.grades && a.grades['5'];
         const g20 = a.grades && a.grades['20'];
@@ -225,8 +210,7 @@ function renderWatch() {
         <span class="ls-sep">|</span> 採点 ${cl.graded_samples}/${cl.min_samples}
         ${cl.active ? `<span class="ls-sep">|</span> IC: ${icTxt}` : ''}
       </div>`;
-    })()}
-    <div class="learn-note">兆候スコア＝継続＋ニュース＋価格/出来高確認の加重合成（基準30/40/30、ウォッチ全銘柄の遅延採点ICで構成比を自己調整・×0.5〜1.6クランプ）。📅=決算接近（表示のみ・スコア不使用）。ウォッチ選定も機械的（連続${(W.criteria || {}).streak_days}日以上=確定、当日上位=仮）。📜=SEC EDGAR 8-K（一次情報・Item番号の機械判定・集約2倍重み — 報道より早い触媒）。ニュース判定はLLM使用時も企業名を匿名化し見出し内容のみで判定（ブランド事前知識の遮断）。⚡=兆候スコア${(W.criteria || {}).threshold}以上のアラート（macOS通知＋遅延採点で的中率を自己検証）。</div>`;
+    })()}`;
 
   el.querySelectorAll('.watch-card').forEach((c) => {
     c.addEventListener('click', (e) => {
@@ -283,19 +267,18 @@ function renderToday() {
   const earnSoon = sigs.filter((s) => s.earn_days != null && s.earn_days <= 7)
     .sort((x, y) => x.earn_days - y.earn_days).slice(0, 3);
   const earnHtml = earnSoon.length
-    ? earnSoon.map((s) => card(s.ticker, s.name, '決算跨ぎは統計的にコイントス', s.earn_days === 0 ? '本日' : `${s.earn_days}日後`, 'var(--warn)')).join('')
+    ? earnSoon.map((s) => card(s.ticker, s.name, '', s.earn_days === 0 ? '本日' : `${s.earn_days}日後`, 'var(--warn)')).join('')
     : '<div class="today-empty">7日以内の決算なし</div>';
 
-  // 5) システム1行
+  // 5) 状態1行（鮮度ナレーションは置かない: バッチ更新のため）
   const L = LIVE.learning || {};
-  const upd = LIVE.meta ? Math.round((Date.now() - new Date(LIVE.meta.updated)) / 60000) : null;
-  const sys = `更新 ${upd != null ? (upd < 60 ? upd + '分前' : Math.round(upd / 60) + '時間前') : '—'} · ユニバース ${Object.keys((LIVE.foresight || {}).data || {}).length}銘柄 · ファクター採点 ${L.graded_samples ?? 0}/${L.min_samples ?? 12}${(W.alert_summary && Object.keys(W.alert_summary).length) ? ' · アラート的中率あり→ウォッチ参照' : ''}`;
+  const sys = `ユニバース ${Object.keys((LIVE.foresight || {}).data || {}).length}銘柄 · ファクター採点 ${L.graded_samples ?? 0}/${L.min_samples ?? 12}`;
 
   el.innerHTML = `
-    <div class="today-sec"><h3>⚡ アラート</h3>${alertHtml}</div>
-    <div class="today-sec"><h3>📈 兆候 上位3</h3>${topSigs}</div>
-    <div class="today-sec"><h3>🔥 スコア急変</h3>${movers}</div>
-    <div class="today-sec"><h3>📅 決算接近（7日以内）</h3>${earnHtml}</div>
+    <div class="today-sec"><h3>アラート</h3>${alertHtml}</div>
+    <div class="today-sec"><h3>兆候 上位3</h3>${topSigs}</div>
+    <div class="today-sec"><h3>スコア急変</h3>${movers}</div>
+    <div class="today-sec"><h3>決算接近（7日以内）</h3>${earnHtml}</div>
     <div class="today-line">${sys}</div>`;
 
   el.querySelectorAll('.today-card').forEach((c) => {
@@ -355,10 +338,9 @@ function renderLearning() {
       const cov = LIVE.foresight && LIVE.foresight.coverage;
       if (!cov) return '';
       const tot = cov._total || 0;
-      return `<div class="discovered-list">📊 データカバレッジ（実データで採点できた銘柄数 / ${tot}）: ${Object.keys(FORESIGHT_PILLAR_JP).map((k) => `${FORESIGHT_PILLAR_JP[k]} ${cov[k] != null ? cov[k] : '—'}`).join(' · ')} — 欠損は中立50（R&D未計上は0扱いでカバレッジに含む）</div>`;
+      return `<div class="discovered-list">データカバレッジ（実データで採点できた銘柄数 / ${tot}）: ${Object.keys(FORESIGHT_PILLAR_JP).map((k) => `${FORESIGHT_PILLAR_JP[k]} ${cov[k] != null ? cov[k] : '—'}`).join(' · ')}</div>`;
     })()}
-    <div class="learn-note">${L.note} — ガラパゴス化防止: 事前分布を錨に×0.5〜1.6の範囲でのみ調整。ICは「原理スコア→その後の市場超過リターン」の順位相関で、+0.05で実用・±0.02は雑音。</div>
-    ${(LIVE.foresight && LIVE.foresight.discovered && LIVE.foresight.discovered.length) ? `<div class="discovered-list">🔭 今回の自動発見（固定リスト外）: ${LIVE.foresight.discovered.join(', ')}</div>` : ''}`;
+    ${(LIVE.foresight && LIVE.foresight.discovered && LIVE.foresight.discovered.length) ? `<div class="discovered-list">今回の自動発見（固定リスト外）: ${LIVE.foresight.discovered.join(', ')}</div>` : ''}`;
 }
 
 // ── ファクター成績（5/10/20/60日再採点・観測指標。jsonが無ければパネルごと隠す） ──
@@ -386,7 +368,7 @@ function renderFactorSense() {
         return `<td class="num trend ${icCls(v)}">${fmtIc(v)}</td>`;
       }).join('');
       return `<tr class="${isBest ? 'sense-best' : ''}">
-        <td>${isBest ? '🏆 ' : ''}${FORESIGHT_PILLAR_JP[p]}${isBest ? ' <span class="sense-tag">一番センスの良い指標</span>' : ''}</td>
+        <td>${FORESIGHT_PILLAR_JP[p]}</td>
         ${cells}
         <td class="num" style="font-weight:700">${fmtIc(f.mean_ic)}</td>
         <td class="num">${f.positive_horizons != null ? f.positive_horizons : '—'}/${horizons.length} 回プラス</td>
@@ -401,10 +383,9 @@ function renderFactorSense() {
     return `<tr><td>${H}営業日</td><td class="num">${cell('top3')}</td><td class="num">${cell('top5')}</td><td class="num">${cell('top10')}</td><td class="num">${c.all ? pct(c.all.mean_excess) : '—'}</td></tr>`;
   }).join('');
 
-  const upd = F.updated ? new Date(F.updated) : null;
   el.innerHTML = `
-    <div class="sense-banner">🏆 一番センスの良い指標: <b>${FORESIGHT_PILLAR_JP[best] || best}</b>
-      — 平均IC ${fmtIc(bf.mean_ic)} · 最悪ホライズンでも ${fmtIc(bf.min_ic)} · ${bf.positive_horizons != null ? bf.positive_horizons : '—'}/${horizons.length}ホライズンでプラス（期間が変わっても効くかの安定性）</div>
+    <div class="sense-banner">一番センスの良い指標: <b>${FORESIGHT_PILLAR_JP[best] || best}</b>
+      — 平均IC ${fmtIc(bf.mean_ic)} · 最悪ホライズン ${fmtIc(bf.min_ic)} · プラス ${bf.positive_horizons != null ? bf.positive_horizons : '—'}/${horizons.length}</div>
     <table class="learn-table sense-table">
       <thead><tr><th>ファクター</th>${horizons.map((H) => `<th class="num">IC ${H}日</th>`).join('')}<th class="num">平均IC</th><th class="num">安定性</th></tr></thead>
       <tbody>${rows}</tbody>
@@ -414,5 +395,5 @@ function renderFactorSense() {
       <thead><tr><th>ホライズン</th><th class="num">Top3</th><th class="num">Top5</th><th class="num">Top10</th><th class="num">全銘柄</th></tr></thead>
       <tbody>${cutRows}</tbody>
     </table>
-    <div class="learn-note">${(F.notes || []).join('<br>')} 集計 ${upd ? upd.toLocaleString('ja-JP') : '—'}。ICは「ファクター値→その後の市場超過リターン」の順位相関で、+0.05で実用・±0.02は雑音。相場フェーズで順位は入れ替わり得るため、平均ICとプラス回数（安定性）で見る。</div>`;
+    <div class="learn-note">${(F.notes || []).join('<br>')}</div>`;
 }

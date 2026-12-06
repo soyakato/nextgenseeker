@@ -204,6 +204,17 @@ button.btn.active { background: var(--accent); color: #fff; border-color: var(--
 .rank-table tr.bench-row td { color: var(--text-dim); }
 .rk { font-family: var(--mono); color: var(--text-faint); font-size: 12px; }
 .rk.top { color: var(--accent); font-weight: 800; }
+/* コア候補（上位3件）: 選別力がTop3に集中する実測に基づく視覚的区別 */
+.rank-table tr.company-row.core { background: var(--bg-panel-2); box-shadow: inset 3px 0 0 var(--accent); }
+.rank-table tr.company-row.core:hover, .rank-table tr.company-row.core.selected { background: var(--tint-a); }
+.rank-table tr.after-core td { border-top: 2px solid var(--border-bright); }
+.core-badge {
+  display: inline-block; font-family: var(--mono); font-size: 9px; font-weight: 800;
+  letter-spacing: .5px; background: var(--accent); color: #fff; padding: 1px 6px;
+  border-radius: 4px; margin-top: 3px; white-space: nowrap;
+}
+.topfac { font-family: var(--mono); font-size: 10px; color: var(--text-faint); margin-top: 2px; }
+.topfac b { color: var(--accent-2); }
 .tk { font-family: var(--mono); font-weight: 800; font-size: 13px; }
 .nm { font-size: 11px; color: var(--text-dim); }
 .grade-badge {
