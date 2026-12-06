@@ -354,6 +354,18 @@ button.btn.active { background: var(--accent); color: #fff; border-color: var(--
 .learn-table th.num, .learn-table td.num { text-align: right; }
 .learn-table td { padding: 7px 10px; border-bottom: 1px solid var(--border); font-family: var(--mono); }
 .learn-note { font-size: 11px; color: var(--text-faint); margin-top: 10px; line-height: 1.6; }
+.sense-banner {
+  background: var(--bg-panel-2); border: 1.5px solid var(--accent); border-radius: 10px;
+  padding: 10px 12px; font-size: 12.5px; margin-bottom: 12px; font-family: var(--mono); line-height: 1.6;
+}
+.sense-banner b { color: var(--accent); font-size: 14px; }
+.sense-table tr.sense-best td { background: var(--bg-panel-2); font-weight: 700; }
+.sense-tag {
+  font-family: var(--mono); font-size: 9px; font-weight: 800; letter-spacing: 1px;
+  background: var(--accent); color: #fff; padding: 2px 7px; border-radius: 4px; white-space: nowrap;
+}
+.sense-subhead { font-size: 12px; color: var(--text-dim); margin: 16px 0 4px; letter-spacing: .5px; }
+.sense-sub { color: var(--text-faint); font-size: 10.5px; }
 .discovered-list {
   margin-top: 10px; font-family: var(--mono); font-size: 11.5px; color: var(--accent-2);
   background: var(--bg-panel-2); border: 1px solid var(--border); border-radius: 8px; padding: 8px 11px;

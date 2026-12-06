@@ -383,6 +383,15 @@ def main():
                              "recorded_today": recorded, "graded_events": graded})
     _write("analyst.json", {"updated": ts, **commentary})
 
+    # ── ファクター成績（5/10/20/60日再採点・表示専用の観測指標。失敗しても本体は止めない） ──
+    try:
+        import factor_sense
+        fs = factor_sense.run(led)
+        if fs:
+            print(f"  [sense] ファクター成績を更新（1位: {fs.get('best_factor')}）")
+    except Exception as e:
+        print(f"  [sense] ファクター成績の更新に失敗（継続）: {repr(e)[:80]}")
+
     # ── 履歴（トレンド矢印用） ──
     history = _load("history.json", {"points": []})
     history["points"].append({
