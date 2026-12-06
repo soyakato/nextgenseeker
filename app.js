@@ -506,6 +506,7 @@ async function init() {
   renderLiveStatus();
   renderIndicators();
   renderLearning();
+  renderFactorSense();
   renderWatch();
   renderToday();
 

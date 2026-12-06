@@ -2,11 +2,11 @@
  * live.js — パイプライン生成の live/*.json を読み込み、
  * CAPITALスコアを実データ化＋先行指標トラッカーを描画する。
  */
-const LIVE = { financials: null, indicators: null, analyst: null, meta: null, history: null, foresight: null, learning: null, watch: null, ownership: null, loaded: false };
+const LIVE = { financials: null, indicators: null, analyst: null, meta: null, history: null, foresight: null, learning: null, watch: null, ownership: null, factor_sense: null, loaded: false };
 
 async function loadLiveData() {
   const bust = '?t=' + Date.now();
-  const files = ['financials', 'indicators', 'analyst', 'meta', 'history', 'foresight', 'learning', 'watch', 'ownership'];
+  const files = ['financials', 'indicators', 'analyst', 'meta', 'history', 'foresight', 'learning', 'watch', 'ownership', 'factor_sense'];
   await Promise.all(files.map(async (f) => {
     try {
       const r = await fetch(`live/${f}.json${bust}`);
@@ -359,4 +359,60 @@ function renderLearning() {
     })()}
     <div class="learn-note">${L.note} — ガラパゴス化防止: 事前分布を錨に×0.5〜1.6の範囲でのみ調整。ICは「原理スコア→その後の市場超過リターン」の順位相関で、+0.05で実用・±0.02は雑音。</div>
     ${(LIVE.foresight && LIVE.foresight.discovered && LIVE.foresight.discovered.length) ? `<div class="discovered-list">🔭 今回の自動発見（固定リスト外）: ${LIVE.foresight.discovered.join(', ')}</div>` : ''}`;
+}
+
+// ── ファクター成績（5/10/20/60日再採点・観測指標。jsonが無ければパネルごと隠す） ──
+function renderFactorSense() {
+  const panel = document.getElementById('factor-sense-panel');
+  const el = document.getElementById('sense-body');
+  if (!panel || !el) return;
+  const F = LIVE.factor_sense;
+  if (!F || !F.factors || !F.best_factor) { panel.hidden = true; return; }
+  panel.hidden = false;
+
+  const horizons = F.horizons || [5, 10, 20, 60];
+  const fmtIc = (v) => v == null ? '—' : (v >= 0 ? '+' : '') + Number(v).toFixed(3);
+  const icCls = (v) => v == null ? 'flat' : (v > 0.02 ? 'up' : (v < -0.02 ? 'down' : 'flat'));
+  const best = F.best_factor;
+  const bf = F.factors[best] || {};
+
+  const rows = Object.keys(FORESIGHT_PILLAR_JP)
+    .sort((a, b) => (F.factors[a].rank || 99) - (F.factors[b].rank || 99))
+    .map((p) => {
+      const f = F.factors[p] || {};
+      const isBest = p === best;
+      const cells = horizons.map((H) => {
+        const v = f.ic_by_horizon ? f.ic_by_horizon[String(H)] : null;
+        return `<td class="num trend ${icCls(v)}">${fmtIc(v)}</td>`;
+      }).join('');
+      return `<tr class="${isBest ? 'sense-best' : ''}">
+        <td>${isBest ? '🏆 ' : ''}${FORESIGHT_PILLAR_JP[p]}${isBest ? ' <span class="sense-tag">一番センスの良い指標</span>' : ''}</td>
+        ${cells}
+        <td class="num" style="font-weight:700">${fmtIc(f.mean_ic)}</td>
+        <td class="num">${f.positive_horizons != null ? f.positive_horizons : '—'}/${horizons.length} 回プラス</td>
+      </tr>`;
+    }).join('');
+
+  const cuts = F.composite_cuts || {};
+  const pct = (v) => v == null ? '—' : (v >= 0 ? '+' : '') + (v * 100).toFixed(2) + '%';
+  const cutRows = horizons.map((H) => {
+    const c = cuts[String(H)] || {};
+    const cell = (k) => c[k] ? `${pct(c[k].mean_excess)} <span class="sense-sub">勝率${Math.round(c[k].win_rate * 100)}%</span>` : '—';
+    return `<tr><td>${H}営業日</td><td class="num">${cell('top3')}</td><td class="num">${cell('top5')}</td><td class="num">${cell('top10')}</td><td class="num">${c.all ? pct(c.all.mean_excess) : '—'}</td></tr>`;
+  }).join('');
+
+  const upd = F.updated ? new Date(F.updated) : null;
+  el.innerHTML = `
+    <div class="sense-banner">🏆 一番センスの良い指標: <b>${FORESIGHT_PILLAR_JP[best] || best}</b>
+      — 平均IC ${fmtIc(bf.mean_ic)} · 最悪ホライズンでも ${fmtIc(bf.min_ic)} · ${bf.positive_horizons != null ? bf.positive_horizons : '—'}/${horizons.length}ホライズンでプラス（期間が変わっても効くかの安定性）</div>
+    <table class="learn-table sense-table">
+      <thead><tr><th>ファクター</th>${horizons.map((H) => `<th class="num">IC ${H}日</th>`).join('')}<th class="num">平均IC</th><th class="num">安定性</th></tr></thead>
+      <tbody>${rows}</tbody>
+    </table>
+    <h3 class="sense-subhead">総合スコア順カット（平均SPY超過リターン）</h3>
+    <table class="learn-table sense-table">
+      <thead><tr><th>ホライズン</th><th class="num">Top3</th><th class="num">Top5</th><th class="num">Top10</th><th class="num">全銘柄</th></tr></thead>
+      <tbody>${cutRows}</tbody>
+    </table>
+    <div class="learn-note">${(F.notes || []).join('<br>')} 集計 ${upd ? upd.toLocaleString('ja-JP') : '—'}。ICは「ファクター値→その後の市場超過リターン」の順位相関で、+0.05で実用・±0.02は雑音。相場フェーズで順位は入れ替わり得るため、平均ICとプラス回数（安定性）で見る。</div>`;
 }
