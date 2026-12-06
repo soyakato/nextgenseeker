@@ -69,7 +69,7 @@ function trendArrow(key, ticker) {
 function heatColor(v) {
   if (v == null) return 'var(--text-faint)';
   const hue = Math.max(0, Math.min(145, (v / 100) * 145));
-  return `hsl(${hue},78%,40%)`;
+  return `hsl(${hue},52%,36%)`;
 }
 
 // ── 市場環境トラッカー（地合いレジーム＋セクター温度図） ──
@@ -169,7 +169,7 @@ function renderWatch() {
         <span class="watch-tier ${s.tier === '確定' ? 'firm' : 'prov'}">${s.tier}</span>
         <div class="watch-id"><b>${s.ticker}</b><span>${s.name} · ${s.sector || '—'}</span></div>
         <div class="watch-sub">連続${s.streak}日 · 出現${s.appearances}回 · 本日#${s.today_rank || '—'} ${momTxt ? '· ' + momTxt : ''} ${s.consensus ? `· 評価 Buy${s.consensus.buy}/Hold${s.consensus.hold}/Sell${s.consensus.sell}` : ''} ${earnChip}</div>
-        <div class="watch-sig" style="color:${col}">${s.signal}</div>
+        <div class="watch-sig">${s.signal}</div>
       </div>
       <div class="watch-bars">
         <span>継続 <b>${s.persist}</b></span><span>ニュース <b style="color:${heatColor(s.news)}">${s.news}</b></span><span>確認 <b>${s.confirm}</b></span>
@@ -229,7 +229,7 @@ function renderToday() {
   const card = (t, name, sub, val, valColor, cls) => `
     <div class="today-card ${cls || ''}" data-ticker="${t}">
       <span class="tc-tk">${t}</span>
-      <span class="tc-mid"><span class="tc-name">${name || ''}</span><br><span class="tc-sub">${sub || ''}</span></span>
+      <span class="tc-mid">${name ? `<span class="tc-name">${name}</span><br>` : ''}<span class="tc-sub">${sub || ''}</span></span>
       <span class="tc-val" style="color:${valColor || 'var(--text)'}">${val}</span>
     </div>`;
 
@@ -239,14 +239,14 @@ function renderToday() {
     ? alerts.map((a) => {
         const g5 = a.grades && a.grades['5'];
         const sub = g5 != null ? `5日採点 ${(g5 * 100).toFixed(1)}% (対SPY)` : `${a.date} 発火 · 採点待ち`;
-        return card(a.ticker, '', sub, a.signal, heatColor(a.signal), 'alert');
+        return card(a.ticker, '', sub, a.signal, 'var(--text)', 'alert');
       }).join('')
     : '<div class="today-empty">現在アラートなし（兆候スコア65以上で発火・スマホ通知）</div>';
 
   // 2) 兆候上位3
   const topSigs = sigs.slice(0, 3).map((s) => {
     const h = (s.headlines || [])[0];
-    return card(s.ticker, s.name, h ? h.title.slice(0, 42) : `連続${s.streak}日選出`, s.signal, heatColor(s.signal));
+    return card(s.ticker, s.name, h ? h.title.slice(0, 42) : `連続${s.streak}日選出`, s.signal, 'var(--text)');
   }).join('') || '<div class="today-empty">ウォッチ蓄積中</div>';
 
   // 3) スコア急変（直近2スナップショットの客観スコア差・上位3）
@@ -303,37 +303,17 @@ function renderLearning() {
   const conc = L.concentration || {};
   const concCls = conc.warn ? 'galapagos-warn' : 'galapagos-ok';
 
-  const icRows = Object.keys(FORESIGHT_PILLAR_JP).map((p) => {
-    const ic = L.ic ? L.ic[p] : null;
-    const w = L.weights ? L.weights[p] : null;
-    const dw = L.default_weights ? L.default_weights[p] : null;
-    const mult = L.multipliers ? L.multipliers[p] : 1;
-    const icTxt = ic == null ? '—' : (ic >= 0 ? '+' : '') + ic.toFixed(3);
-    const icCls = ic == null ? 'flat' : (ic > 0.02 ? 'up' : (ic < -0.02 ? 'down' : 'flat'));
-    const moved = Math.abs((mult || 1) - 1) > 0.001;
-    return `<tr>
-      <td>${FORESIGHT_PILLAR_JP[p]}</td>
-      <td class="num trend ${icCls}">${icTxt}</td>
-      <td class="num">${dw}</td>
-      <td class="num" style="font-weight:700;color:${moved ? 'var(--accent)' : 'var(--text-dim)'}">${w != null ? w.toFixed(1) : '—'}${moved ? ` (×${mult})` : ''}</td>
-    </tr>`;
-  }).join('');
-
   const compIc = L.composite_ic;
   el.innerHTML = `
     <div class="galapagos ${concCls}">${conc.note || ''}</div>
     <div class="learn-status">
-      <span class="learn-chip ${L.active ? 'on' : 'off'}">${L.active ? '学習作動中' : '結果待ち・重み不動'}</span>
+      <span class="chip">${L.active ? '学習作動中' : '結果待ち・重み不動'}</span>
       <span class="ls-sep">|</span> 採点サンプル <b>${L.graded_samples}/${L.min_samples}</b>
       <span class="ls-sep">|</span> 追跡コホート ${L.cohorts_tracked}
       <span class="ls-sep">|</span> 採点horizon ${(L.horizons || []).join('/')}営業日
       <span class="ls-sep">|</span> 忘却 ${L.forget_days}日
       ${compIc != null ? `<span class="ls-sep">|</span> 総合IC ${compIc >= 0 ? '+' : ''}${compIc}` : ''}
     </div>
-    <table class="learn-table">
-      <thead><tr><th>原理</th><th class="num">IC(予測力)</th><th class="num">既定重み</th><th class="num">現在の重み</th></tr></thead>
-      <tbody>${icRows}</tbody>
-    </table>
     ${(() => {
       const cov = LIVE.foresight && LIVE.foresight.coverage;
       if (!cov) return '';
@@ -354,46 +334,55 @@ function renderFactorSense() {
 
   const horizons = F.horizons || [5, 10, 20, 60];
   const fmtIc = (v) => v == null ? '—' : (v >= 0 ? '+' : '') + Number(v).toFixed(3);
-  const icCls = (v) => v == null ? 'flat' : (v > 0.02 ? 'up' : (v < -0.02 ? 'down' : 'flat'));
   const best = F.best_factor;
   const bf = F.factors[best] || {};
+  const pillarOf = (k) => (typeof FORESIGHT_PILLARS !== 'undefined' ? FORESIGHT_PILLARS : []).find((p) => p.key === k) || {};
+  const weights = (LIVE.learning && LIVE.learning.weights) || (typeof FORESIGHT_DEFAULT_WEIGHTS !== 'undefined' ? FORESIGHT_DEFAULT_WEIGHTS : {});
 
-  const rows = Object.keys(FORESIGHT_PILLAR_JP)
+  const rows = Object.keys(F.factors)
     .sort((a, b) => (F.factors[a].rank || 99) - (F.factors[b].rank || 99))
-    .map((p) => {
-      const f = F.factors[p] || {};
-      const isBest = p === best;
-      const cells = horizons.map((H) => {
+    .map((k) => {
+      const f = F.factors[k];
+      const p = pillarOf(k);
+      const bars = horizons.map((H) => {
         const v = f.ic_by_horizon ? f.ic_by_horizon[String(H)] : null;
-        return `<td class="num trend ${icCls(v)}">${fmtIc(v)}</td>`;
+        const wPct = v == null ? 0 : Math.min(100, Math.abs(v) / 0.25 * 100);
+        return `<span class="f-h"><span class="f-hl">${H}日</span><span class="f-track"><i class="${v != null && v < 0 ? 'neg' : 'pos'}" style="width:${wPct.toFixed(0)}%"></i></span><span class="f-hv">${fmtIc(v)}</span></span>`;
       }).join('');
-      return `<tr class="${isBest ? 'sense-best' : ''}">
-        <td>${FORESIGHT_PILLAR_JP[p]}</td>
-        ${cells}
-        <td class="num" style="font-weight:700">${fmtIc(f.mean_ic)}</td>
-        <td class="num">${f.positive_horizons != null ? f.positive_horizons : '—'}/${horizons.length} 回プラス</td>
-      </tr>`;
+      const w = weights[k];
+      return `<div class="factor-row ${k === best ? 'best' : ''}">
+        <div class="f-top">
+          <div class="f-rank">${f.rank || ''}</div>
+          <div class="f-name-wrap"><span class="f-name">${FORESIGHT_PILLAR_JP[k] || p.label || k}</span><span class="f-en">${p.short || ''}</span></div>
+          <div class="f-nums">
+            <span class="f-mean ${f.mean_ic != null && f.mean_ic < 0 ? 'neg' : 'pos'}">${fmtIc(f.mean_ic)}</span>
+            <span class="f-weight">${w != null ? Number(w).toFixed(1) : '—'}</span>
+          </div>
+        </div>
+        <div class="f-bars">${bars}</div>
+      </div>`;
     }).join('');
 
   const cuts = F.composite_cuts || {};
   const pct = (v) => v == null ? '—' : (v >= 0 ? '+' : '') + (v * 100).toFixed(2) + '%';
   const cutRows = horizons.map((H) => {
     const c = cuts[String(H)] || {};
-    const cell = (k) => c[k] ? `${pct(c[k].mean_excess)} <span class="sense-sub">勝率${Math.round(c[k].win_rate * 100)}%</span>` : '—';
+    const cell = (key) => c[key] ? `${pct(c[key].mean_excess)} <span class="sense-sub">勝率${Math.round(c[key].win_rate * 100)}%</span>` : '—';
     return `<tr><td>${H}営業日</td><td class="num">${cell('top3')}</td><td class="num">${cell('top5')}</td><td class="num">${cell('top10')}</td><td class="num">${c.all ? pct(c.all.mean_excess) : '—'}</td></tr>`;
   }).join('');
 
+  const glossary = (typeof FORESIGHT_PILLARS !== 'undefined' ? FORESIGHT_PILLARS : []).map((p) =>
+    `<div class="g-row"><dt>${p.label}</dt><dd>${p.desc || ''}</dd></div>`).join('');
+
   el.innerHTML = `
-    <div class="sense-banner">一番センスの良い指標: <b>${FORESIGHT_PILLAR_JP[best] || best}</b>
-      — 平均IC ${fmtIc(bf.mean_ic)} · 最悪ホライズン ${fmtIc(bf.min_ic)} · プラス ${bf.positive_horizons != null ? bf.positive_horizons : '—'}/${horizons.length}</div>
-    <table class="learn-table sense-table">
-      <thead><tr><th>ファクター</th>${horizons.map((H) => `<th class="num">IC ${H}日</th>`).join('')}<th class="num">平均IC</th><th class="num">安定性</th></tr></thead>
-      <tbody>${rows}</tbody>
-    </table>
+    <p class="sense-lead">最も予測力が高いのは <b>${FORESIGHT_PILLAR_JP[best] || best}</b>（平均IC ${fmtIc(bf.mean_ic)} · プラス ${bf.positive_horizons != null ? bf.positive_horizons : '—'}/${horizons.length}）。</p>
+    <div class="factor-head"><span class="fh-name">ファクター</span><span class="fh-nums"><span>平均IC</span><span>現在重み</span></span></div>
+    ${rows}
     <h3 class="sense-subhead">総合スコア順カット（平均SPY超過リターン）</h3>
-    <table class="learn-table sense-table">
+    <table class="learn-table">
       <thead><tr><th>ホライズン</th><th class="num">Top3</th><th class="num">Top5</th><th class="num">Top10</th><th class="num">全銘柄</th></tr></thead>
       <tbody>${cutRows}</tbody>
     </table>
-    <div class="learn-note">${(F.notes || []).join('<br>')}</div>`;
+    <div class="learn-note">${(F.notes || []).join('<br>')}</div>
+    <details class="glossary"><summary>用語集（各ファクターの定義）</summary><dl>${glossary}</dl></details>`;
 }

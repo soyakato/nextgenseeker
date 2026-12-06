@@ -47,16 +47,6 @@ function extLinks(ticker) {
 }
 
 // ── Framework legend ──────────────────────
-function renderFramework() {
-  const el = document.getElementById('framework');
-  el.innerHTML = FORESIGHT_PILLARS.map((p) => `
-    <div class="pillar-card" style="--pc:${p.color}">
-      <div class="pk">${p.short}</div>
-      <div class="pl">${p.label}</div>
-    </div>`).join('');
-  el.classList.add('six');
-}
-
 // ── Weight sliders ───────────────────────
 function renderControls() {
   const el = document.getElementById('weight-group');
@@ -119,7 +109,6 @@ function renderRanking() {
 
   const rows = ranked.map((c, i) => {
     const g = grade(c.composite);
-    const col = scoreColor(c.composite);
     const sel = state.selected === c.ticker ? 'selected' : '';
     const dd = c.foresight ? c.foresight.survival_dd : null;
     // コア候補: composite の選別力は Top3 に集中する（factor_sense 実測で
@@ -140,15 +129,15 @@ function renderRanking() {
           ${topfac}
         </td>
         <td class="nm">${c.layer}</td>
-        <td><span class="grade-badge" style="background:${col}22;color:${col};border:1px solid ${col}55">${g}</span></td>
+        <td><span class="grade-badge">${g}</span></td>
         <td class="num">
           <div class="score-bar-wrap">
-            <div class="mini-bar"><i style="width:${c.composite}%;background:${col}"></i></div>
-            <span class="score-num" style="color:${col}">${c.composite.toFixed(1)}</span>
+            <div class="mini-bar"><i style="width:${c.composite}%"></i></div>
+            <span class="score-num">${c.composite.toFixed(1)}</span>
           </div>
         </td>
         <td class="num">${dd == null ? '<span class="risk-chip">—</span>'
-          : `<span class="risk-chip" style="color:${scoreColor(dd)}" title="距離デフォルト(客観)">${Math.round(dd)}</span>`}</td>
+          : `<span class="risk-chip" title="距離デフォルト(客観)">${Math.round(dd)}</span>`}</td>
       </tr>`;
   }).join('');
 
@@ -266,7 +255,6 @@ function renderDetail() {
   const c = lookupCompany(state.selected);
   if (!c) { el.innerHTML = ''; return; }
   const comp = compositeOf(c);
-  const col = scoreColor(comp);
   const f = fPillars(c);
 
   const rawFmt = (k) => {
@@ -283,8 +271,8 @@ function renderDetail() {
         return `
         <div class="fbreak-row">
           <span class="fbk" title="${p.desc}">${p.label}</span>
-          <div class="fbk-bar"><i style="width:${v}%;background:${p.color}"></i></div>
-          <span class="fbv" style="color:${p.color}">${Math.round(v)}<em class="fbv-der">(${rawFmt(p.key)})</em></span>
+          <div class="fbk-bar"><i style="width:${v}%"></i></div>
+          <span class="fbv">${Math.round(v)}<em class="fbv-der">(${rawFmt(p.key)})</em></span>
         </div>`;
       }).join('')}
     </div>` : '';
@@ -304,12 +292,12 @@ function renderDetail() {
     ${navRow}
     <div class="detail-head">
       <div>
-        <div class="dt" style="color:${col}">${c.ticker.replace(/\..*/, '')}</div>
+        <div class="dt">${c.ticker.replace(/\..*/, '')}</div>
         <div class="dn">${c.name} · ${c.sector}</div>
       </div>
-      <div style="text-align:right">
-        <div class="grade-badge" style="font-size:18px;padding:4px 12px;background:${col}22;color:${col};border:1px solid ${col}55">${grade(comp)}</div>
-        <div style="font-family:var(--mono);font-size:22px;font-weight:800;color:${col};margin-top:4px">${comp.toFixed(1)}</div>
+      <div class="detail-comp">
+        <div class="grade-badge">${grade(comp)}</div>
+        <div class="comp-num">${comp.toFixed(1)}</div>
       </div>
     </div>
     ${extLinks(c.ticker)}
@@ -414,7 +402,7 @@ function renderQuadrant() {
   const midX = 50, midY = 50;
 
   const dots = all.map((a) => {
-    const rColor = scoreColor(100 - a.risk);
+    const rColor = a.risk >= 66 ? '#d92d20' : (a.risk <= 33 ? '#12b76a' : '#8a94a6');
     const rad = 6;
     const sel = state.selected === a.ticker;
     return `
@@ -453,7 +441,6 @@ function rerender() {
 }
 
 async function init() {
-  renderFramework();
   renderControls();
   renderPresets();
 

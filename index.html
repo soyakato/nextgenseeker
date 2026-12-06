@@ -10,7 +10,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="NGS">
-<link rel="stylesheet" href="styles.css?v=32">
+<link rel="stylesheet" href="styles.css?v=33">
 </head>
 <body>
 <div class="wrap">
@@ -26,7 +26,6 @@
     <div class="today-body" id="today-body"><div class="empty-detail">読み込み中…</div></div>
   </div>
 
-  <div class="framework" id="framework" data-tab="insights"></div>
 
   <div class="controls" data-tab="insights">
     <h3>ファクター重み付け</h3>
@@ -39,6 +38,10 @@
         <button class="theme-btn" id="theme-toggle">緑×白テーマ</button>
       </div>
     </div>
+  </div>
+  <div class="panel map-panel" data-tab="insights" id="factor-sense-panel" hidden>
+    <h2>ファクター成績 <span class="hint">IC（情報係数）で測った予測力の順位</span></h2>
+    <div class="sense-body" id="sense-body"></div>
   </div>
 
   <div class="grid" data-tab="ranking">
@@ -93,10 +96,6 @@
     <div class="learning-body" id="learning-body"></div>
   </div>
 
-  <div class="panel map-panel" data-tab="insights" id="factor-sense-panel" hidden>
-    <h2>ファクター成績 <span class="hint">5/10/20/60日再採点のIC（観測指標）</span></h2>
-    <div class="sense-body" id="sense-body"></div>
-  </div>
 
   <div class="panel map-panel" data-tab="insights">
     <h2>アナリスト読み筋</h2>
@@ -106,9 +105,9 @@
 
 </div>
 
-<script src="engine.js?v=32"></script>
-<script src="foresight.js?v=32"></script>
-<script src="live.js?v=32"></script>
-<script src="app.js?v=32"></script>
+<script src="engine.js?v=33"></script>
+<script src="foresight.js?v=33"></script>
+<script src="live.js?v=33"></script>
+<script src="app.js?v=33"></script>
 </body>
 </html>
