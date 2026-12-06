@@ -1,26 +1,26 @@
 {
-  "updated": "2026-12-06T07:35:57.712839+00:00",
+  "updated": "2026-12-06T20:32:38.179662+00:00",
   "weights": {
     "operating_leverage": 15.47,
     "cost_stickiness": 7.67,
-    "survival_dd": 17.78,
-    "rnd_intensity": 9.9,
-    "contrarian_inflection": 9.41,
-    "capital_momentum": 11.09,
-    "holding_trend": 11.06,
+    "survival_dd": 18.97,
+    "rnd_intensity": 4.5,
+    "contrarian_inflection": 4.28,
+    "capital_momentum": 12.1,
+    "holding_trend": 13.28,
     "earnings_drift": 10.71,
-    "value_yield": 10.21
+    "value_yield": 20.42
   },
   "default_weights": {
     "operating_leverage": 15,
     "cost_stickiness": 8,
-    "survival_dd": 15,
-    "rnd_intensity": 11,
-    "contrarian_inflection": 11,
-    "capital_momentum": 11,
-    "holding_trend": 10,
+    "survival_dd": 16,
+    "rnd_intensity": 5,
+    "contrarian_inflection": 5,
+    "capital_momentum": 12,
+    "holding_trend": 12,
     "earnings_drift": 11,
-    "value_yield": 8
+    "value_yield": 16
   },
   "multipliers": {
     "operating_leverage": 1.031,
@@ -56,13 +56,13 @@
   "cohorts_tracked": 152,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
-    "warn": true,
+    "warn": false,
     "dominant_sector": "Technology",
-    "dominant_ratio": 0.62,
-    "hhi": 0.469,
+    "dominant_ratio": 0.38,
+    "hhi": 0.25,
     "top_n": 8,
-    "note": "⚠ 上位8銘柄中5が「Technology」に集中（62%）— 過剰適応/テーマ偏りの兆候。一緒に上げ下げする点に注意。"
+    "note": "分散は健全（最大セクターTechnology 38%, HHI 0.25）"
   },
-  "recorded_today": true,
+  "recorded_today": false,
   "graded_events": 0
 }
