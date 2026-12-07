@@ -1,7 +1,85 @@
 {
-  "updated": "2026-12-06T20:32:38.179662+00:00",
+  "updated": "2026-12-07T08:15:07.571451+00:00",
   "judge_source": "rule-based",
   "signals": [
+    {
+      "ticker": "MU",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 15,
+      "today_rank": 19,
+      "first_seen": "2026-07-08",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 50.6,
+      "confirm": 80.9,
+      "signal": 71.8,
+      "mom": {
+        "ret5": 0.1239,
+        "vol_surge": 1.06
+      },
+      "earn_days": 10,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Samsung And SK Hynix Reportedly Face Pricier Parts — China’s Micron Rival Tops AI Memory Yield Estimates",
+          "summary": "SK Hynix shipped over 40% more DDR5 server memory than in the prior quarter.",
+          "pub": "2026-12-07T08:06",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/samsung-skhynix-pricier-parts-china-micron-rival-tops-ai-memory-yield-estimates/cN5Wab5R9tM",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "BE Stock Dips After Outperforming PANW, CRWD, SNDK, MU Last Week — Morningstar Sees 52% Downside But Retail Says ‘Buy’ The Dip",
+          "summary": "Bloom Energy stock jumped more than 32% for the week ending Dec. 4, racing ahead of technology names.",
+          "pub": "2026-12-07T07:59",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/be-stock-dips-after-outperforming-panw-crwd-sndk-mu-last-week-morningstar-sees-52-downside-but-retail-says-buy-the-dip/cN5WBtWR9ts",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "AI chip pullback risks: the stocks most exposed to further downside",
+          "summary": "Investing.com -- Artificial intelligence stocks faced a major reckoning in October and November, as a widening scandal at Nvidia, fears of more U.S. regulatory scrutiny, and concerns over rising interest rates battered the sector.",
+          "pub": "2026-12-07T05:34",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-chip-pullback-risks-stocks-053446954.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Investors hope Broadcom earnings can right markets",
+          "summary": "Investors have been freaked by recent market tumult and want some reassurance.",
+          "pub": "2026-12-07T04:07",
+          "provider": "TheStreet",
+          "url": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Micron Technology (MU) is Amongst the Names That Will Make You Rich in 2027",
+          "summary": "We just published the list of the 10 Stocks That Will Make You Rich in 2027 and Micron Technology Inc. (NASDAQ:MU) ranked 9th on this list. As 2026 enters its final quarter, investors are already looking forward to what the coming year may offer. Investors will have a wide array of opportunities at",
+          "pub": "2026-12-07T00:51",
+          "provider": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-amongst-names-005158197.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
     {
       "ticker": "DDOG",
       "tier": "確定",
@@ -13,9 +91,9 @@
       "name": "Datadog, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 48.9,
+      "news": 44.9,
       "confirm": 86.0,
-      "signal": 72.4,
+      "signal": 70.6,
       "mom": {
         "ret5": 0.1254,
         "vol_surge": 1.4
@@ -23,6 +101,17 @@
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Workday Stock And Other Cash Rich Software Names If The Fed Pauses",
+          "summary": "Fed policy is again in the spotlight as investors weigh one more rate hike against growing signs of cooling inflation and softer economic data. Cash-rich, rate-sensitive businesses suddenly look interesting, because a pause or slower pace of tightening could reshape how money flows across the market",
+          "pub": "2026-12-07T04:23",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/workday-stock-other-cash-rich-042331628.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "Priced for Perfection: 5 High-Flying Stocks That Can’t Risk an Earnings Miss",
           "summary": "A Reuters report dated November 24 said S&P 500 earnings are forecast to grow 16.4% in 2027, compared with estimated growth of 37.1% for 2026. The figures came from Tajinder Dhillon, a head of earnings and equity research. In the same report, a poll of 42 strategists, analysts and portfolio managers",
@@ -66,95 +155,6 @@
           "conf": 0.8,
           "type": "決算ビート",
           "why": "+決算ビート"
-        },
-        {
-          "title": "Datadog (DDOG) Up 9.1% Since Last Earnings Report: Can It Continue?",
-          "summary": "Datadog (DDOG) reported earnings 30 days ago. What's next for the stock? We take a look at earnings estimates for some clues.",
-          "pub": "2026-12-04T15:30",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-9-1-since-153032790.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "MU",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 15,
-      "today_rank": 19,
-      "first_seen": "2026-07-08",
-      "name": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 49.0,
-      "confirm": 80.9,
-      "signal": 71.1,
-      "mom": {
-        "ret5": 0.1239,
-        "vol_surge": 1.06
-      },
-      "earn_days": 11,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Walmart and Costco Trade at 40-50x, Micron at 4x. D.A. Wallach Sees “Tremendous Undervaluation”",
-          "summary": "Key TakeawaysAt its Dec. 3 close, Micron traded at 4.",
-          "pub": "2026-12-06T19:50",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/walmart-and-costco-trade-at-40-50x-micron-at-4x-d-a-wallach-sees-tremendous-undervaluation?ref=yahoofinance&tlnk=yf-261206-686rq66v",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Intel and Micron Stock Have Each Lost at Least 40% Since June. Only 1 Looks Better Set Up for 2027 to Me.",
-          "summary": "A memory chip shortage is helping one of these companies while hitting the other.",
-          "pub": "2026-12-06T19:13",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/06/intel-and-micron-stock-have-each-lost-at-least-40-since-june-only-1-looks-better-set-up-for-2027-to-me/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Micron Technology (MU) Leaves Mobile NAND To Focus On AI Data Center SSDs",
-          "summary": "Micron Technology (NasdaqGS: MU) plans to exit the mobile NAND flash market and redirect output to AI focused data center SSDs. The memory producer intends to concentrate its 3D NAND capacity on enterprise SSD products tied to AI driven data center demand. The shift marks a change in Micron's produc",
-          "pub": "2026-12-06T17:11",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-leaves-mobile-171124866.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
-          "summary": "Key TakeawaysAnthropic passed Meta Platforms in market value this week, at about $1. 7 trillion to Meta’s $1.",
-          "pub": "2026-12-06T16:05",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/anthropic-just-overtook-meta-in-market-value-one-posted-an-operating-loss-time-to-buy-meta?ref=yahoofinance&tlnk=yf-261206-3jjx9q64",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Micron Is the Most Divisive Stock in the S&P 500. Why That Could Be Bad News.",
-          "summary": "Wall Street's lowest and highest price targets for this S&P 500 stock are $2,639 apart.",
-          "pub": "2026-12-06T15:05",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/06/micron-is-the-most-divisive-stock-in-the-s-and-p-500-why-that-could-be-bad-news/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -242,7 +242,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 3,
-      "today_rank": 24,
+      "today_rank": 23,
       "first_seen": "2026-07-09",
       "name": "Ciena Corporation",
       "sector": "Technology",
@@ -254,7 +254,7 @@
         "ret5": 0.0835,
         "vol_surge": 0.9
       },
-      "earn_days": 4,
+      "earn_days": 3,
       "consensus": null,
       "headlines": [
         {
@@ -551,12 +551,95 @@
       ]
     },
     {
+      "ticker": "AMD",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 1,
+      "today_rank": 12,
+      "first_seen": "2026-07-08",
+      "name": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 50.8,
+      "confirm": 64.3,
+      "signal": 67.3,
+      "mom": {
+        "ret5": 0.0627,
+        "vol_surge": 0.7
+      },
+      "earn_days": null,
+      "consensus": {
+        "buy": 53,
+        "hold": 19,
+        "sell": 0,
+        "consensus": "Buy"
+      },
+      "headlines": [
+        {
+          "title": "アナリストupgrade: Market Perform→Outperform",
+          "summary": "",
+          "pub": "2026-11-12",
+          "provider": "William Blair",
+          "url": "",
+          "dir": 0.6,
+          "conf": 0.7,
+          "type": "格付↑",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
+          "pub": "2026-11-12",
+          "provider": "B of A Securities",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Sector Perform→Sector Perform",
+          "summary": "",
+          "pub": "2026-11-12",
+          "provider": "RBC Capital",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストupgrade: Perform→Outperform",
+          "summary": "",
+          "pub": "2026-11-09",
+          "provider": "Oppenheimer",
+          "url": "",
+          "dir": 0.6,
+          "conf": 0.7,
+          "type": "格付↑",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "NVDA Vs. AMD: Why This Analyst Sees Nvidia Maintaining Its AI Chip Dominance Over AMD",
+          "summary": "Analyst Paul Meeks highlighted Nvidia's link in the broader technology ecosystem and strong demand.",
+          "pub": "2026-12-07T05:15",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-amd-nvidia-its-ai-chip-dominance-jensen-huang-demand/cN5WE0KR9t1",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
       "ticker": "FLYW",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 3,
-      "today_rank": 4,
+      "today_rank": 5,
       "first_seen": "2026-07-08",
       "name": "Flywire Corporation - Voting",
       "sector": "Technology",
@@ -590,7 +673,7 @@
         "ret5": 0.0248,
         "vol_surge": 0.95
       },
-      "earn_days": null,
+      "earn_days": 45,
       "consensus": null,
       "headlines": [
         {
@@ -651,89 +734,6 @@
       ]
     },
     {
-      "ticker": "AMD",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 12,
-      "first_seen": "2026-07-08",
-      "name": "Advanced Micro Devices, Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 47.5,
-      "confirm": 64.3,
-      "signal": 65.8,
-      "mom": {
-        "ret5": 0.0627,
-        "vol_surge": 0.7
-      },
-      "earn_days": null,
-      "consensus": {
-        "buy": 53,
-        "hold": 19,
-        "sell": 0,
-        "consensus": "Buy"
-      },
-      "headlines": [
-        {
-          "title": "アナリストmaintain: Sector Perform→Sector Perform",
-          "summary": "",
-          "pub": "2026-11-12",
-          "provider": "RBC Capital",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストmaintain: Buy→Buy",
-          "summary": "",
-          "pub": "2026-11-12",
-          "provider": "B of A Securities",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストupgrade: Market Perform→Outperform",
-          "summary": "",
-          "pub": "2026-11-12",
-          "provider": "William Blair",
-          "url": "",
-          "dir": 0.6,
-          "conf": 0.7,
-          "type": "格付↑",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "アナリストupgrade: Perform→Outperform",
-          "summary": "",
-          "pub": "2026-11-09",
-          "provider": "Oppenheimer",
-          "url": "",
-          "dir": 0.6,
-          "conf": 0.7,
-          "type": "格付↑",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "Gavin Baker Warns Huawei “May Catch Nvidia” in AI Hardware. That’s a Bigger Threat Than Lost China Sales",
-          "summary": "Key TakeawaysGavin Baker of Atreides Management warned on X that Huawei may catch NVIDIA in AI hardware, and he says stricter US export rules are speeding that up. NVIDIA’s outlook already leaves out China data-center revenue, and Chinese clouds like Alibaba are moving to their own chips.",
-          "pub": "2026-12-06T16:52",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/gavin-baker-warns-huawei-may-catch-nvidia-in-ai-hardware-thats-a-bigger-threat-than-lost-china-sales?ref=yahoofinance&tlnk=yf-261206-mm9rrw56",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
       "ticker": "COUR",
       "tier": "確定",
       "streak": 43,
@@ -760,84 +760,6 @@
           "pub": "2026-12-03T15:10",
           "provider": "Simply Wall St.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/coursera-cour-stock-looks-reasonable-151017670.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "AVGO",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 16,
-      "today_rank": 21,
-      "first_seen": "2026-07-08",
-      "name": "Broadcom Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 51.0,
-      "confirm": 52.1,
-      "signal": 64.0,
-      "mom": {
-        "ret5": 0.0155,
-        "vol_surge": 0.83
-      },
-      "earn_days": 3,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
-          "summary": "Gamestop, Adobe, Planet Labs, and Campbell’s will also report earnings. Economic data releases this week will also include the consumer price index and a survey of small businesses.",
-          "pub": "2026-12-06T19:00",
-          "provider": "Barrons.com",
-          "url": "https://www.barrons.com/articles/fed-interest-rates-home-sales-broadcom-costco-toll-brothers-lululemon-stocks-088711b8?siteid=yhoof2&yptr=yahoo",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Broadcom Inc. (AVGO): Custom AI Chips Are Booming, but the Stock Isn’t",
-          "summary": "We recently published the list, Forget Diversification: Dev Kantesaria Bets Billions on Just These 10 “Compounding Machines”, and Broadcom Inc. ranked 6th. Most investors spread their bets. Dev Kantesaria makes fewer, but more meaningful, selections. The Valley Forge Capital Management founder has b",
-          "pub": "2026-12-06T15:52",
-          "provider": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-custom-ai-155213328.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
-          "summary": "The spotlight will be on several major technology companies, while new macroeconomic updates could offer fresh clues about the economy's direction.",
-          "pub": "2026-12-06T14:21",
-          "provider": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Not Good: TSMC’s C.C. Wei Told Broadcom’s Hock Tan He Has “Other Good Friends.” Broadcom Needs More Wafers",
-          "summary": "Key TakeawaysAt TSMC’s Arizona groundbreaking, CEO C. C.",
-          "pub": "2026-12-06T14:17",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/not-good-tsmcs-c-c-wei-told-broadcoms-hock-tan-he-has-other-good-friends-broadcom-needs-more-wafers?ref=yahoofinance&tlnk=yf-261206-cjv5vcxp",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Broadcom Pairs Fast AI Growth With a Dividend That Keeps Growing",
-          "summary": "A 0.8% yield isn't much on its own, but a payout that rises over time adds up, and it's attached to one of the top chipmakers.",
-          "pub": "2026-12-06T13:50",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/06/broadcom-pairs-fast-ai-growth-with-a-dividend-that-keeps-growing/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -929,7 +851,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 5,
+      "today_rank": 4,
       "first_seen": "2026-07-08",
       "name": "Palantir Technologies Inc.",
       "sector": "Technology",
@@ -1007,6 +929,84 @@
       ]
     },
     {
+      "ticker": "AVGO",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 16,
+      "today_rank": 21,
+      "first_seen": "2026-07-08",
+      "name": "Broadcom Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 43.8,
+      "confirm": 52.1,
+      "signal": 60.7,
+      "mom": {
+        "ret5": 0.0155,
+        "vol_surge": 0.83
+      },
+      "earn_days": 2,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
+          "summary": "The chip designer's best and worst months after its year-end report both were in the past two years.",
+          "pub": "2026-12-07T04:56",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/06/broadcom-reports-dec-9-history-says-what-the-stock-usually-does-the-month-after-its-december-report/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Investors hope Broadcom earnings can right markets",
+          "summary": "Investors have been freaked by recent market tumult and want some reassurance.",
+          "pub": "2026-12-07T04:07",
+          "provider": "TheStreet",
+          "url": "https://www.thestreet.com/investing/broadcom-faces-a-big-ask-from-investors",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "The Best 3 ETFs to Buy for 2027 That Don't Lean on AI Stocks",
+          "summary": "Two of these funds own none of the S&P 500's 10 biggest stocks.",
+          "pub": "2026-12-07T01:33",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/06/the-best-3-etfs-to-buy-for-2027-that-don-t-lean-on-ai-stocks/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+          "summary": "Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off followed concern that OpenAI's slower than expected sales could signal more cautious AI infrastructure spending by major customers. Traders",
+          "pub": "2026-12-06T23:13",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html",
+          "dir": -1.0,
+          "conf": 1.0,
+          "type": "決算ミス",
+          "why": "-決算ミス -急落報道"
+        },
+        {
+          "title": "Nvidia Turned $1,000 Into $62,810 in 10 Years, Even After Falling 42% Since October",
+          "summary": "Key Takeaways$1,000 put into Nvidia 10 years ago is now worth $62,810, against $3,329 in the S&P 500 index, even after a 42% fall since October. AI data centers drove the gain: revenue grew about 46% a year to $215.",
+          "pub": "2026-12-06T22:06",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/nvidia-turned-1000-into-62484-in-10-years-even-after-falling-42-since-october?ref=yahoofinance&tlnk=yf-261206-9wx5hrm6",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
       "ticker": "GENI",
       "tier": "確定",
       "streak": 43,
@@ -1054,17 +1054,97 @@
   ],
   "alert_summary": {
     "5": {
-      "n": 993,
+      "n": 976,
       "hit_rate": 0.46,
-      "avg_excess": -0.0098
+      "avg_excess": -0.0103
     },
     "20": {
-      "n": 894,
+      "n": 877,
       "hit_rate": 0.41,
-      "avg_excess": -0.029
+      "avg_excess": -0.0296
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-12-07",
+      "ticker": "MU",
+      "signal": 71.8,
+      "price": 727.08,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "DDOG",
+      "signal": 70.6,
+      "price": 186.54,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "NEM",
+      "signal": 70.4,
+      "price": 114.43,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "CIEN",
+      "signal": 69.1,
+      "price": 278.01,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "BMY",
+      "signal": 68.7,
+      "price": 64.88,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "WDC",
+      "signal": 68.6,
+      "price": 315.64,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "KGC",
+      "signal": 67.5,
+      "price": 20.25,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "AMD",
+      "signal": 67.3,
+      "price": 451.14,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "FLYW",
+      "signal": 66.9,
+      "price": 24.24,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "AA",
+      "signal": 66.5,
+      "price": 37.18,
+      "spy": 728.0800170898438,
+      "grades": {}
+    },
     {
       "date": "2026-12-06",
       "ticker": "DDOG",
@@ -1144,105 +1224,25 @@
       "price": 37.18,
       "spy": 728.0800170898438,
       "grades": {}
-    },
-    {
-      "date": "2026-12-06",
-      "ticker": "KGC",
-      "signal": 67.5,
-      "price": 20.25,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "DDOG",
-      "signal": 73.3,
-      "price": 186.54,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "MU",
-      "signal": 70.9,
-      "price": 727.08,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "WDC",
-      "signal": 70.1,
-      "price": 315.64,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "NEM",
-      "signal": 69.8,
-      "price": 114.43,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "CIEN",
-      "signal": 68.5,
-      "price": 278.01,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "BMY",
-      "signal": 68.0,
-      "price": 64.88,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "FLYW",
-      "signal": 66.2,
-      "price": 24.24,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "CNQ",
-      "signal": 65.8,
-      "price": 47.1,
-      "spy": 728.0800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-05",
-      "ticker": "PLTR",
-      "signal": 65.0,
-      "price": 177.92,
-      "spy": 728.0800170898438,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.26,
+      "persist": 0.261,
       "news": 0.464,
-      "confirm": 0.276
+      "confirm": 0.275
     },
     "ic": {
-      "persist": -0.083,
+      "persist": -0.078,
       "news": 0.116,
-      "confirm": -0.045
+      "confirm": -0.047
     },
     "multipliers": {
-      "persist": 0.876,
-      "news": 1.174,
-      "confirm": 0.932
+      "persist": 0.883,
+      "news": 1.175,
+      "confirm": 0.929
     },
-    "graded_samples": 3135,
+    "graded_samples": 3105,
     "active": true,
     "min_samples": 10
   },
