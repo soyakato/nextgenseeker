@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-08T18:29:11.584452+00:00",
+  "updated": "2026-12-09T11:24:32.898269+00:00",
   "weights": {
-    "operating_leverage": 15.45,
-    "cost_stickiness": 7.67,
-    "survival_dd": 19.0,
-    "rnd_intensity": 4.5,
-    "contrarian_inflection": 4.25,
-    "capital_momentum": 12.15,
+    "operating_leverage": 15.44,
+    "cost_stickiness": 7.66,
+    "survival_dd": 19.03,
+    "rnd_intensity": 4.48,
+    "contrarian_inflection": 4.24,
+    "capital_momentum": 12.16,
     "holding_trend": 13.28,
-    "earnings_drift": 10.74,
-    "value_yield": 20.42
+    "earnings_drift": 10.77,
+    "value_yield": 20.41
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -23,29 +23,29 @@
     "value_yield": 16
   },
   "multipliers": {
-    "operating_leverage": 1.03,
-    "cost_stickiness": 0.958,
-    "survival_dd": 1.188,
-    "rnd_intensity": 0.899,
-    "contrarian_inflection": 0.85,
-    "capital_momentum": 1.012,
-    "holding_trend": 1.106,
-    "earnings_drift": 0.976,
+    "operating_leverage": 1.029,
+    "cost_stickiness": 0.957,
+    "survival_dd": 1.19,
+    "rnd_intensity": 0.897,
+    "contrarian_inflection": 0.847,
+    "capital_momentum": 1.013,
+    "holding_trend": 1.107,
+    "earnings_drift": 0.979,
     "value_yield": 1.276
   },
   "ic": {
-    "operating_leverage": 0.02,
-    "cost_stickiness": -0.028,
-    "survival_dd": 0.125,
-    "rnd_intensity": -0.067,
-    "contrarian_inflection": -0.1,
-    "capital_momentum": 0.008,
+    "operating_leverage": 0.019,
+    "cost_stickiness": -0.029,
+    "survival_dd": 0.126,
+    "rnd_intensity": -0.069,
+    "contrarian_inflection": -0.102,
+    "capital_momentum": 0.009,
     "holding_trend": 0.071,
-    "earnings_drift": -0.016,
+    "earnings_drift": -0.014,
     "value_yield": 0.184
   },
   "composite_ic": 0.051,
-  "graded_samples": 13168,
+  "graded_samples": 13310,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,16 +53,16 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 154,
+  "cohorts_tracked": 155,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
-    "dominant_sector": "Technology",
+    "dominant_sector": "Energy",
     "dominant_ratio": 0.38,
-    "hhi": 0.25,
+    "hhi": 0.281,
     "top_n": 8,
-    "note": "分散は健全（最大セクターTechnology 38%, HHI 0.25）"
+    "note": "分散は健全（最大セクターEnergy 38%, HHI 0.28）"
   },
-  "recorded_today": false,
-  "graded_events": 0
+  "recorded_today": true,
+  "graded_events": 2
 }
