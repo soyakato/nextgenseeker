@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-09T11:24:32.898269+00:00",
+  "updated": "2026-12-10T03:03:36.434413+00:00",
   "weights": {
     "operating_leverage": 15.44,
     "cost_stickiness": 7.66,
-    "survival_dd": 19.03,
-    "rnd_intensity": 4.48,
-    "contrarian_inflection": 4.24,
-    "capital_momentum": 12.16,
-    "holding_trend": 13.28,
-    "earnings_drift": 10.77,
-    "value_yield": 20.41
+    "survival_dd": 19.07,
+    "rnd_intensity": 4.47,
+    "contrarian_inflection": 4.21,
+    "capital_momentum": 12.17,
+    "holding_trend": 13.29,
+    "earnings_drift": 10.78,
+    "value_yield": 20.44
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -24,28 +24,28 @@
   },
   "multipliers": {
     "operating_leverage": 1.029,
-    "cost_stickiness": 0.957,
-    "survival_dd": 1.19,
-    "rnd_intensity": 0.897,
-    "contrarian_inflection": 0.847,
-    "capital_momentum": 1.013,
-    "holding_trend": 1.107,
-    "earnings_drift": 0.979,
-    "value_yield": 1.276
+    "cost_stickiness": 0.958,
+    "survival_dd": 1.192,
+    "rnd_intensity": 0.894,
+    "contrarian_inflection": 0.842,
+    "capital_momentum": 1.015,
+    "holding_trend": 1.108,
+    "earnings_drift": 0.98,
+    "value_yield": 1.278
   },
   "ic": {
-    "operating_leverage": 0.019,
-    "cost_stickiness": -0.029,
-    "survival_dd": 0.126,
-    "rnd_intensity": -0.069,
-    "contrarian_inflection": -0.102,
-    "capital_momentum": 0.009,
-    "holding_trend": 0.071,
-    "earnings_drift": -0.014,
-    "value_yield": 0.184
+    "operating_leverage": 0.02,
+    "cost_stickiness": -0.028,
+    "survival_dd": 0.128,
+    "rnd_intensity": -0.071,
+    "contrarian_inflection": -0.105,
+    "capital_momentum": 0.01,
+    "holding_trend": 0.072,
+    "earnings_drift": -0.013,
+    "value_yield": 0.185
   },
   "composite_ic": 0.051,
-  "graded_samples": 13310,
+  "graded_samples": 13449,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,15 +53,15 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 155,
+  "cohorts_tracked": 156,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
-    "dominant_sector": "Energy",
-    "dominant_ratio": 0.38,
-    "hhi": 0.281,
+    "dominant_sector": "Healthcare",
+    "dominant_ratio": 0.25,
+    "hhi": 0.219,
     "top_n": 8,
-    "note": "分散は健全（最大セクターEnergy 38%, HHI 0.28）"
+    "note": "分散は健全（最大セクターHealthcare 25%, HHI 0.22）"
   },
   "recorded_today": true,
   "graded_events": 2
