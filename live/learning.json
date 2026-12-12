@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-11T15:08:11.906223+00:00",
+  "updated": "2026-12-12T09:36:04.548823+00:00",
   "weights": {
-    "operating_leverage": 15.45,
+    "operating_leverage": 15.51,
     "cost_stickiness": 7.67,
-    "survival_dd": 19.09,
+    "survival_dd": 19.24,
     "rnd_intensity": 4.46,
-    "contrarian_inflection": 4.19,
-    "capital_momentum": 12.16,
-    "holding_trend": 13.28,
-    "earnings_drift": 10.79,
-    "value_yield": 20.47
+    "contrarian_inflection": 4.14,
+    "capital_momentum": 12.14,
+    "holding_trend": 13.26,
+    "earnings_drift": 10.83,
+    "value_yield": 20.54
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -23,29 +23,29 @@
     "value_yield": 16
   },
   "multipliers": {
-    "operating_leverage": 1.03,
-    "cost_stickiness": 0.958,
-    "survival_dd": 1.193,
+    "operating_leverage": 1.034,
+    "cost_stickiness": 0.959,
+    "survival_dd": 1.203,
     "rnd_intensity": 0.892,
-    "contrarian_inflection": 0.838,
-    "capital_momentum": 1.013,
-    "holding_trend": 1.107,
-    "earnings_drift": 0.981,
-    "value_yield": 1.279
+    "contrarian_inflection": 0.827,
+    "capital_momentum": 1.012,
+    "holding_trend": 1.105,
+    "earnings_drift": 0.984,
+    "value_yield": 1.284
   },
   "ic": {
-    "operating_leverage": 0.02,
-    "cost_stickiness": -0.028,
-    "survival_dd": 0.129,
+    "operating_leverage": 0.023,
+    "cost_stickiness": -0.027,
+    "survival_dd": 0.135,
     "rnd_intensity": -0.072,
-    "contrarian_inflection": -0.108,
-    "capital_momentum": 0.009,
-    "holding_trend": 0.071,
-    "earnings_drift": -0.013,
-    "value_yield": 0.186
+    "contrarian_inflection": -0.115,
+    "capital_momentum": 0.008,
+    "holding_trend": 0.07,
+    "earnings_drift": -0.01,
+    "value_yield": 0.189
   },
-  "composite_ic": 0.051,
-  "graded_samples": 13592,
+  "composite_ic": 0.052,
+  "graded_samples": 14031,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,16 +53,16 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 157,
+  "cohorts_tracked": 158,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
-    "warn": false,
+    "warn": true,
     "dominant_sector": "Energy",
-    "dominant_ratio": 0.25,
-    "hhi": 0.188,
+    "dominant_ratio": 0.5,
+    "hhi": 0.344,
     "top_n": 8,
-    "note": "分散は健全（最大セクターEnergy 25%, HHI 0.19）"
+    "note": "⚠ 上位8銘柄中4が「Energy」に集中（50%）— 過剰適応/テーマ偏りの兆候。一緒に上げ下げする点に注意。"
   },
   "recorded_today": true,
-  "graded_events": 2
+  "graded_events": 6
 }
