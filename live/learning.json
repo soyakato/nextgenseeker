@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-14T14:08:08.496294+00:00",
+  "updated": "2026-12-15T13:57:04.528808+00:00",
   "weights": {
     "operating_leverage": 15.51,
-    "cost_stickiness": 7.67,
+    "cost_stickiness": 7.68,
     "survival_dd": 19.24,
-    "rnd_intensity": 4.46,
-    "contrarian_inflection": 4.14,
-    "capital_momentum": 12.14,
+    "rnd_intensity": 4.45,
+    "contrarian_inflection": 4.13,
+    "capital_momentum": 12.11,
     "holding_trend": 13.26,
-    "earnings_drift": 10.83,
+    "earnings_drift": 10.82,
     "value_yield": 20.54
   },
   "default_weights": {
@@ -24,11 +24,11 @@
   },
   "multipliers": {
     "operating_leverage": 1.034,
-    "cost_stickiness": 0.959,
+    "cost_stickiness": 0.96,
     "survival_dd": 1.203,
-    "rnd_intensity": 0.892,
-    "contrarian_inflection": 0.827,
-    "capital_momentum": 1.012,
+    "rnd_intensity": 0.891,
+    "contrarian_inflection": 0.826,
+    "capital_momentum": 1.009,
     "holding_trend": 1.105,
     "earnings_drift": 0.984,
     "value_yield": 1.284
@@ -37,15 +37,15 @@
     "operating_leverage": 0.023,
     "cost_stickiness": -0.027,
     "survival_dd": 0.135,
-    "rnd_intensity": -0.072,
-    "contrarian_inflection": -0.115,
-    "capital_momentum": 0.008,
+    "rnd_intensity": -0.073,
+    "contrarian_inflection": -0.116,
+    "capital_momentum": 0.006,
     "holding_trend": 0.07,
-    "earnings_drift": -0.01,
+    "earnings_drift": -0.011,
     "value_yield": 0.189
   },
-  "composite_ic": 0.052,
-  "graded_samples": 14031,
+  "composite_ic": 0.051,
+  "graded_samples": 14172,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,7 +53,7 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 160,
+  "cohorts_tracked": 161,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
@@ -64,5 +64,5 @@
     "note": "分散は健全（最大セクターEnergy 38%, HHI 0.25）"
   },
   "recorded_today": true,
-  "graded_events": 0
+  "graded_events": 2
 }
