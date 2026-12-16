@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T13:57:04.528808+00:00",
+  "updated": "2026-12-16T08:34:58.994308+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -7,18 +7,18 @@
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
-      "best_rank": 14,
-      "today_rank": 14,
+      "best_rank": 13,
+      "today_rank": 13,
       "first_seen": "2026-07-08",
       "name": "Broadcom Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 50.0,
-      "confirm": 86.3,
-      "signal": 73.5,
+      "news": 46.9,
+      "confirm": 86.9,
+      "signal": 72.5,
       "mom": {
         "ret5": 0.1222,
-        "vol_surge": 1.42
+        "vol_surge": 1.46
       },
       "earn_days": null,
       "consensus": null,
@@ -36,44 +36,122 @@
           "is_edgar": true
         },
         {
-          "title": "Google Offered to Invest in Nscale If It Bought Google’s AI Chips",
-          "summary": "A cash-strapped AI cloud is suddenly fielding offers from every major chipmaker, and one of them reportedly came with equity attached. Why would Google pay to create its own customer, and who should worry most?",
-          "pub": "2026-12-15T13:37",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/google-offered-to-invest-in-nscale-if-it-bought-googles-ai-chips/",
+          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+          "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
+          "pub": "2026-12-15T14:16",
+          "provider": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+          "dir": 0.8,
+          "conf": 0.8,
+          "type": "決算ビート",
+          "why": "+決算ビート"
+        },
+        {
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+          "pub": "2026-12-16T07:44",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+          "dir": -1.0,
+          "conf": 1.0,
+          "type": "急騰報道",
+          "why": "+急騰報道 -決算ミス -格下げ"
+        },
+        {
+          "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+          "summary": "Wholesale inflation data pressured markets as Nvidia fell to a fresh annual low today, Dec. 15, 2026.",
+          "pub": "2026-12-15T22:38",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-oracle-s-surge-isn-t-enough-to-overcome-sticky-inflation-data/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "US stock futures up as Oracle results boost AI sentiment",
-          "summary": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 15 (Reuters) - US stock index futures rose on Tuesday after Oracle's upbeat revenue forecast eased concerns over AI infrastructure financing that",
-          "pub": "2026-12-15T12:44",
-          "provider": "Reuters",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Is The Whole Stock Market Falling, Or Seven Giants?",
-          "summary": "If you own an S&P 500 fund, it lost about 10% from its high on October 6 to the close on December 14. It's natural to think the whole stock market is sinking. It isn't, at least not evenly. Most of that loss came from seven giant companies tied to artificial intelligence, while more than half of the",
-          "pub": "2026-12-15T12:23",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/spy/articles/634953/is-the-whole-stock-market-falling-or-seven-giants/2026-12-15",
+          "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+          "summary": "Nvidia shares extended their recent decline Tuesday as fresh uncertainty surrounding China chip exports and intensifying competition raised new questions about the AI giant's growth outlook.",
+          "pub": "2026-12-15T22:11",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-why-nvidia-stock-plunged-today-as-amd-and-broadcom-bucked-the-semiconductor-sell-off/",
           "dir": -0.4,
           "conf": 0.4,
           "type": "急落報道",
           "why": "-急落報道"
+        }
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 13,
+      "today_rank": 21,
+      "first_seen": "2026-07-21",
+      "name": "Western Digital Corporation",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 57.8,
+      "confirm": 63.3,
+      "signal": 71.2,
+      "mom": {
+        "ret5": 0.0553,
+        "vol_surge": 0.78
+      },
+      "earn_days": 43,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Sandisk vs. Western Digital: Which Memory Stock Is a Better Buy for 2027?",
+          "summary": "Sandisk pairs high revenue growth with a debt-free balance sheet, while Western Digital relies on its hard disk drive strength in cloud storage.",
+          "pub": "2026-12-15T18:24",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/15/sandisk-vs-western-digital-which-memory-stock-is-a-better-buy-for-2027/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "Jim Cramer: “Estimate Cuts Are Why the Multiple Keeps Shrinking.” Nvidia’s Cheap Stock Just Got Less Cheap",
-          "summary": "Key TakeawaysBank of America and Evercore ISI cut their Nvidia price targets and earnings estimates on Monday. Nvidia’s single-digit forward P/E only protects investors if the earnings estimates hold, and those estimates are now falling.",
-          "pub": "2026-12-15T12:21",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/jim-cramer-estimate-cuts-are-why-the-multiple-keeps-shrinking-nvidias-cheap-stock-just-got-less-cheap?ref=yahoofinance&tlnk=yf-261215-w9w43644",
+          "title": "Chip stocks attempt comeback as Oracle earnings beat lifts AI trade",
+          "summary": "Chip stocks attempted to rebound on Tuesday as Oracle's strong quarterly results provided a jolt of optimism to the battered AI trade.",
+          "pub": "2026-12-15T14:16",
+          "provider": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-edges-higher-as-chip-stocks-attempt-comeback-141649141.html",
+          "dir": 0.8,
+          "conf": 0.8,
+          "type": "決算ビート",
+          "why": "+決算ビート"
+        },
+        {
+          "title": "Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings",
+          "summary": "A two-year restriction just expired, and Micron suddenly has room to buy back a slice of its own stock while shares sit well below their June peak. One investor explains why every dip sends him back to buy more.",
+          "pub": "2026-12-15T17:45",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/15/micron-just-unlocked-a-35-billion-buyback-days-before-december-17-earnings/",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "株主還元",
+          "why": "+株主還元"
+        },
+        {
+          "title": "A 65-Year-Old Who Bought 1,000 Western Digital Shares at $172 Just Watched the Stock Rise 4%. Here’s How Much His Gain Has Grown",
+          "summary": "A hypothetical retiree is sitting on a six-figure windfall from a storage stock that has nearly doubled this year. Before he sells, taxes, Medicare surcharges, and a looming product ramp could change what he keeps.",
+          "pub": "2026-12-15T16:56",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/15/a-65-year-old-who-bought-1000-western-digital-shares-at-172-just-watched-the-stock-rise-4-heres-how-much-his-gain-has-grown/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Western Digital Shares Plummet 55% in 6 Months: Time to Buy?",
+          "summary": "WDC's 55.4% fall contrasts with rising earnings estimates and AI storage demand. Can growth outweigh valuation and technology risks?",
+          "pub": "2026-12-15T15:25",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-shares-plummet-55-152500729.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -87,149 +165,71 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 15,
-      "today_rank": 22,
+      "today_rank": 20,
       "first_seen": "2026-07-08",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 48.3,
-      "confirm": 79.0,
-      "signal": 70.9,
+      "news": 45.8,
+      "confirm": 80.4,
+      "signal": 70.2,
       "mom": {
         "ret5": 0.0907,
-        "vol_surge": 1.12
+        "vol_surge": 1.21
       },
-      "earn_days": 2,
+      "earn_days": 1,
       "consensus": null,
       "headlines": [
         {
-          "title": "Micron Broke Through Its ‘Ceiling.’ Buy, Sell or Hold the Memory Stock Now?",
-          "summary": "Micron blew past the ceiling skeptics saw in March and now trades above Wall Street's old bullish target. With the stock priced for a cycle that may not end, one question decides whether new money gets rewarded.",
-          "pub": "2026-12-15T13:25",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/micron-broke-through-its-ceiling-buy-sell-or-hold-the-memory-stock-now/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Jim Cramer: Semis’ Only Edge May Be “How Hated They Are.” Time to Buy Micron Before Thursday?",
-          "summary": "Key TakeawaysJim Cramer posted that chip stocks’ only edge may be how hated they are, a week after Bernstein downgraded Micron and kept SK hynix at Outperform. Micron traded at 4.",
-          "pub": "2026-12-15T12:51",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/jim-cramer-semis-only-edge-may-be-how-hated-they-are-time-to-buy-micron-before-thursday?ref=yahoofinance&tlnk=yf-261215-73rh9jr2",
-          "dir": -0.6,
-          "conf": 0.6,
-          "type": "格下げ",
-          "why": "-格下げ"
-        },
-        {
-          "title": "Micron Stock’s New Resilience Defies Memory Warning",
-          "summary": "Micron stock was rising despite a forecast for memory-chip prices to drop in 2028.",
-          "pub": "2026-12-15T12:45",
-          "provider": "Barrons.com",
-          "url": "https://www.barrons.com/articles/micron-stock-price-memory-chips-59007bee?siteid=yhoof2&yptr=yahoo",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "US stock futures up as Oracle results boost AI sentiment",
-          "summary": "By Purvi Agarwal and Anjana Jayakrishnan Nair Dec 15 (Reuters) - US stock index futures rose on Tuesday after Oracle's upbeat revenue forecast eased concerns over AI infrastructure financing that",
-          "pub": "2026-12-15T12:44",
-          "provider": "Reuters",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-oracle-results-124422196.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Nvidia Could Get Micronized at This Rate. Here’s Why",
-          "summary": "Nvidia's revenue more than doubled, yet its stock now trades like a memory maker. Material weaknesses, federal probes, and a Thursday testimony could decide whether the AI giant earns back its premium or slips further.",
-          "pub": "2026-12-15T12:43",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/nvidia-could-get-micronized-at-this-rate-heres-why/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "WDC",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 13,
-      "today_rank": 23,
-      "first_seen": "2026-07-21",
-      "name": "Western Digital Corporation",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 51.7,
-      "confirm": 61.5,
-      "signal": 67.8,
-      "mom": {
-        "ret5": 0.0553,
-        "vol_surge": 0.66
-      },
-      "earn_days": 44,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Western Digital Customers Want Deals “All the Way Up to Calendar Year 2031.” Finally, Some Visibility",
-          "summary": "Key TakeawaysWestern Digital CEO Irving Tan said on Dec. 8 that customers are asking for long-term supply agreements that run to calendar 2031.",
-          "pub": "2026-12-15T12:46",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/western-digital-customers-want-deals-all-the-way-up-to-calendar-year-2031-finally-some-visibility?ref=yahoofinance&tlnk=yf-261215-m5wq65rq",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "What Changed For Western Digital Stock, And What Did Not?",
-          "summary": "If you own Western Digital, or nearly bought it, you have watched a hard-drive maker's shares rise about 79% over the past year, counting from the December 12, 2025 close. The S&P 500 returned about 3.5%. Over that time the company has been charging far more for the storage it sells, and its October",
-          "pub": "2026-12-15T11:58",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/wdc/articles/634909/what-changed-for-western-digital-stock-and-what-did-not-2/2026-12-15",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Seagate Stocks Climb 5.18% as Storage Rallies Despite Its CFO's Pricing Warning",
-          "summary": "Hard drive shares rebound with the memory group even as Seagate's finance chief signals this autumn's steep increases are unlikely to repeat.",
-          "pub": "2026-12-14T17:42",
-          "provider": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seagate-stocks-climb-5-18-174225383.html",
-          "dir": 0.3,
-          "conf": 0.3,
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+          "pub": "2026-12-16T07:44",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+          "dir": -1.0,
+          "conf": 1.0,
           "type": "急騰報道",
-          "why": "+急騰報道"
+          "why": "+急騰報道 -決算ミス -格下げ"
         },
         {
-          "title": "Western Digital Stocks Jump 6.99% as a $2 Trillion Memory Forecast Lifts Storage",
-          "summary": "Bank of America raises its 2030 memory market estimate to $2 trillion, arguing next-generation accelerators push memory content per chip to 1,000 gigabytes.",
-          "pub": "2026-12-14T17:34",
-          "provider": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-stocks-jump-6-173423834.html",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
+          "title": "MU, SKHY, SNDK Rise Overnight Ahead Of Micron Earnings: Sam Altman Says AI Could Make ‘Lots Of Cheap RAM’",
+          "summary": "Elon Musk sees signs of cheaper RAM, although Omdia expects DRAM prices to rise another 30% in 2027 before falling in 2028.",
+          "pub": "2026-12-16T05:56",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/mu-skhy-sndk-micron-earnings-sam-altman-ai-cheap-ram/cN56yuvRaRL",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "Hard Drive Price Gains Run 3 to 4 More Quarters, “Then Will Start to Plateau,” Says Western Digital’s CEO",
-          "summary": "Key TakeawaysWestern Digital (WDC) expects hard drive price gains to accelerate for another three to four quarters before slowing. Seagate Technology (STX) could moderate its price increases if component costs decline, following a 33% year-over-year increase in revenue per exabyte.",
-          "pub": "2026-12-14T17:15",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/hard-drive-price-gains-run-3-to-4-more-quarters-then-will-start-to-plateau-says-western-digitals-ceo?ref=yahoofinance&tlnk=yf-261214-hpm7wq7q",
+          "title": "Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test",
+          "summary": "The calls point to growing caution over the sustainability of record sales, amid expectations of strong memory demand and easing prices next year.",
+          "pub": "2026-12-16T05:37",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/micron-results-analysts-cut-price-targets-ahead-of-q1-report-as-memory-boom-faces-durability-test/cN56yQTRaRW",
+          "dir": 0.7,
+          "conf": 0.7,
+          "type": "記録更新",
+          "why": "+記録更新"
+        },
+        {
+          "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+          "summary": "Nvidia and Micron have become a lot more affordable due to the recent correction, and their fundamentals point to a big rebound in 2027.",
+          "pub": "2026-12-16T05:20",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/16/nvidia-vs-micron-which-artificial-intelligence-ai-stock-is-the-better-buy-right-now/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
+          "summary": "Why ASML Holding Is Back In The Spotlight ASML Holding (ENXTAM:ASML) is catching fresh attention after a string of sector calls from major banks and new colour on chipmakers ramping capital spending, which together reshape how investors frame this semiconductor equipment heavyweight. Recent commenta",
+          "pub": "2026-12-16T05:15",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/asml-holding-enxtam-asml-back-051525262.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -243,75 +243,75 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 2,
-      "today_rank": 16,
+      "today_rank": 15,
       "first_seen": "2026-08-08",
       "name": "Datadog, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 51.1,
-      "confirm": 59.8,
-      "signal": 67.1,
+      "news": 52.1,
+      "confirm": 59.2,
+      "signal": 67.6,
       "mom": {
         "ret5": 0.0078,
-        "vol_surge": 1.5
+        "vol_surge": 1.46
       },
       "earn_days": null,
       "consensus": null,
       "headlines": [
         {
-          "title": "Should You Buy Datadog Stock Now Or Wait?",
-          "summary": "Datadog stock has lost about 40% of its value since its October 9 high, though it is still up about 17% over the past year. You can now pay far less than buyers did in early October, but today's price still appears to count on more than Datadog itself has forecast for the quarter ending in December.",
-          "pub": "2026-12-15T12:46",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/ddog/articles/634970/should-you-buy-datadog-stock-now-or-wait/2026-12-15",
+          "title": "Datadog (DDOG) Gets an Unexpected Ally. What Just Happened?",
+          "summary": "Datadog Inc. (NASDAQ:DDOG) is one of the 10 Stocks Stealing the Spotlight. Datadog climbed by 6.27 percent on Tuesday to close at $6.27 apiece, as investors appeared to hunt for bargains following last week’s touch to its lowest price this month. Shares of the company touched the $163 level on Frida",
+          "pub": "2026-12-16T05:20",
+          "provider": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-gets-unexpected-ally-052057777.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Stock Market Today, Dec. 14: S&P 500 Sinks 1% as Oracle Earnings Raise the Stakes for Micron and the AI Trade",
-          "summary": "Wall Street faced renewed selling pressure Monday as investors assessed whether strong AI demand can support lofty valuations and continued infrastructure spending.",
-          "pub": "2026-12-14T22:14",
+          "title": "Datadog Stocks Jump 5.95% as Software Rebound Extends Into a Second Day",
+          "summary": "Shares added to Monday's 6.44% gain with no company announcement, while two executives filed notices of proposed sales.",
+          "pub": "2026-12-15T19:50",
+          "provider": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-stocks-jump-5-95-195045651.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Datadog vs. UiPath: Which Stock Is a Better Buy for 2027?",
+          "summary": "Datadog's 33,500 customers meet UiPath's heavy reliance on top clients, and the two take very different paths to enterprise spending.",
+          "pub": "2026-12-15T16:35",
           "provider": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/14/stock-market-today-dec-14-s-and-p-500-sinks-1-as-oracle-earnings-raise-the-stakes-for-micron-and-the-ai-trade/",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
-        },
-        {
-          "title": "Snowflake (SNOW) Is One of AI’s Clearest Software Winners",
-          "summary": "Snowflake (SNOW) is emerging as one of the clearest software winners, as companies increasingly rely on its platform to manage the data needed to build applications and deploy artificial intelligence (AI) agents. While fears of AI disruption have weighed on traditional software stocks, Snowflake has",
-          "pub": "2026-12-14T21:19",
-          "provider": "TipRanks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/snowflake-snow-one-ai-clearest-211900319.html",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/15/datadog-vs-uipath-which-stock-is-a-better-buy-for-2027/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Datadog Soars 8%, Snowflake Up 5% as Software Stocks Rebound Without Company News",
-          "summary": "Key TakeawaysDatadog shares jumped 8% today with no company news, as Snowflake and other software stocks bounced back from Friday’s sell-off. Datadog guides to about 25% revenue growth this quarter, and analysts expect about 22% a year in 2027 and 2028.",
-          "pub": "2026-12-14T18:24",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/datadog-soars-8-snowflake-up-5-as-software-stocks-rebound-without-company-news?ref=yahoofinance&tlnk=yf-261214-gvvgpmvw",
-          "dir": -0.1,
-          "conf": 0.10000000000000003,
-          "type": "急騰報道",
-          "why": "+急騰報道 -急落報道"
+          "title": "Datadog or Snowflake? The Steadier Software Stock for a Retirement Portfolio.",
+          "summary": "Both stocks have beaten the market in 2026, yet only one fits the needs of someone living off a portfolio. One wins on growth, the other on financial strength, and a retiree has to decide which matters more.",
+          "pub": "2026-12-15T14:04",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/15/datadog-or-snowflake-the-steadier-software-stock-for-a-retirement-portfolio/",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "受注",
+          "why": "+受注"
         },
         {
-          "title": "Cloudflare Soars 7%, Datadog Up 10% as Software Rebounds From a Sell-Off “Divorced From Economics”",
-          "summary": "Key TakeawaysCloudflare shares rose 7% this morning with no news of their own, as Datadog and Snowflake led a software rebound from last week’s AI sell-off. CoreWeave’s $4.",
-          "pub": "2026-12-14T15:31",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/cloudflare-soars-7-datadog-up-10-as-software-rebounds-from-a-sell-off-divorced-from-economics?ref=yahoofinance&tlnk=yf-261214-673w543q",
-          "dir": -0.1,
-          "conf": 0.10000000000000003,
-          "type": "急騰報道",
-          "why": "+急騰報道 -急落報道"
+          "title": "Can Palantir Sustain Its Remarkable Rule of 40 Score of 158%?",
+          "summary": "PLTR's Rule of 40 score hits 158% as AI demand fuels growth and margins expand. Can it sustain the momentum amid competition?",
+          "pub": "2026-12-15T13:49",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-sustain-remarkable-rule-40-134900549.html",
+          "dir": 0.4,
+          "conf": 0.4,
+          "type": "拡大・新製品",
+          "why": "+拡大・新製品"
         }
       ]
     },
@@ -320,20 +320,20 @@
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
-      "best_rank": 26,
-      "today_rank": 26,
+      "best_rank": 25,
+      "today_rank": 25,
       "first_seen": "2026-07-08",
       "name": "Carnival Corporation Ltd.",
       "sector": "Consumer Cyclical",
       "persist": 100,
       "news": 51.6,
-      "confirm": 52.1,
-      "signal": 65.3,
+      "confirm": 53.1,
+      "signal": 65.8,
       "mom": {
         "ret5": 0.0,
-        "vol_surge": 1.14
+        "vol_surge": 1.21
       },
-      "earn_days": 3,
+      "earn_days": 2,
       "consensus": {
         "buy": 30,
         "hold": 17,
@@ -375,104 +375,26 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Is Carnival Stock Cheap For A Reason?",
-          "summary": "Carnival Corporation (CCL) stock trades at about 12 times earnings, while the middle company in the S&P 500 trades near 21. The shares have returned about 4% since December 11, 2025, against about 2% for the index. That could be a good business on sale for your portfolio. But Carnival is barely addi",
-          "pub": "2026-12-15T11:30",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/ccl/articles/634880/is-carnival-stock-cheap-for-a-reason/2026-12-15",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "What Does Carnival (CCL) Face After A $10.1 Million Clean Water Settlement?",
-          "summary": "Carnival (NYSE: CCL) agreed to a US$10.1 million settlement after U.S. authorities found widespread Clean Water Act violations across its U.S. cruise fleet. The EPA and Department of Justice alleged thousands of violations over roughly a decade, leading to mandatory upgrades in monitoring and report",
-          "pub": "2026-12-15T10:07",
+          "title": "How Clean Water Settlement Will Impact Carnival (CCL) Investors",
+          "summary": "Carnival reached a settlement with the U.S. EPA and DOJ over alleged multi year Clean Water Act violations, agreeing to pay a US$10.1 million civil penalty and to undertake a fleet wide remedial program that includes pausing certain wastewater discharges until vessels meet EPA effluent limits. The c",
+          "pub": "2026-12-16T03:14",
           "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/does-carnival-ccl-face-10-100701708.html",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "格上げ",
-          "why": "+格上げ"
-        }
-      ]
-    },
-    {
-      "ticker": "CNQ",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 2,
-      "today_rank": 4,
-      "first_seen": "2026-07-08",
-      "name": "Canadian Natural Resources Limi",
-      "sector": "Energy",
-      "persist": 100,
-      "news": 57.8,
-      "confirm": 36.3,
-      "signal": 64.0,
-      "mom": {
-        "ret5": -0.0611,
-        "vol_surge": 1.31
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Baker Hughes Advances Portfolio Shift With $3.5 Billion Sale to Expro",
-          "summary": "BKR's $3.5 billion SSPS sale to Expro targets financial flexibility and sharper business focus while retaining a stake in offshore growth.",
-          "pub": "2026-12-14T16:40",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/energy/articles/baker-hughes-advances-portfolio-shift-164000497.html",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/clean-water-settlement-impact-carnival-031426805.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Petrobras' P-80 Sets the Stage for Sustained Pre-Salt Oil Growth",
-          "summary": "PBR's P-80 platform advances B??zios expansion, combining 225,000 barrels per day of oil capacity with technologies to enhance capital efficiency.",
-          "pub": "2026-12-14T15:02",
+          "title": "Is It Worth Investing in Carnival (CCL) Based on Wall Street's Bullish Views?",
+          "summary": "The average brokerage recommendation (ABR) for Carnival (CCL) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+          "pub": "2026-12-15T13:30",
           "provider": "Zacks",
-          "url": "https://finance.yahoo.com/energy/articles/petrobras-p-80-sets-stage-150200433.html",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/worth-investing-carnival-ccl-based-133004249.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "SLB & Petrobras Bring Electric Well Control to Brazil's Buzios Field",
-          "summary": "SLB's Buzios deployment simplifies offshore well control, demonstrates efficient installation and strengthens its case for future subsea projects.",
-          "pub": "2026-12-14T11:11",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/energy/articles/slb-petrobras-bring-electric-well-111100391.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "3 Canadian Dividend Stocks With Yields Over 3%",
-          "summary": "With the Bank of England expected to lift rates again to 4.25% in December, cash parked in basic savings is working harder than it used to, yet inflation and tax can still eat into returns. Reliable dividend payers on the London market offer a different route. You get income today plus potential cap",
-          "pub": "2026-12-12T10:11",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-canadian-dividend-stocks-yields-101154878.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Petrobras Strengthens Offshore Support With New DOF Contracts",
-          "summary": "PBR's new offshore vessel contracts with DOF secure specialized subsea support through early 2032, helping the oil giant plan future operations.",
-          "pub": "2026-12-11T14:03",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/energy/articles/petrobras-strengthens-offshore-support-dof-140300210.html",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "受注",
-          "why": "+受注"
         }
       ]
     },
@@ -482,17 +404,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 1,
+      "today_rank": 2,
       "first_seen": "2026-07-08",
       "name": "Palantir Technologies Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 53.1,
-      "confirm": 43.0,
-      "signal": 63.6,
+      "news": 52.2,
+      "confirm": 42.8,
+      "signal": 63.3,
       "mom": {
         "ret5": -0.0094,
-        "vol_surge": 0.72
+        "vol_surge": 0.71
       },
       "earn_days": null,
       "consensus": {
@@ -503,59 +425,59 @@
       },
       "headlines": [
         {
-          "title": "8 Stocks' Growth Is About To Boom For The Next Five Years",
-          "summary": "It's been another great year for S&P 500 revenue growth. But where will the growth show up in the next five years?",
-          "pub": "2026-12-15T12:24",
-          "provider": "Investor's Business Daily",
-          "url": "https://www.investors.com/etfs-and-funds/sectors/sp500-stocks-growth-is-about-to-take-off-for-the-next-five-years/?src=A00220&yptr=yahoo",
+          "title": "Palantir Technologies Inc. (PLTR) Increases Despite Market Slip: Here's What You Need to Know",
+          "summary": "In the most recent trading session, Palantir Technologies Inc. (PLTR) closed at $177.96, indicating a +1.18% shift from the previous trading day.",
+          "pub": "2026-12-15T21:45",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-technologies-inc-pltr-increases-214503022.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "The Win-Win Income Trade On Palantir Stock",
-          "summary": "Palantir Technologies pays no dividend, so owning the stock gives you no income. But there is an easily overlooked way to earn some from it. You sell a cash-secured put, which means you are paid now for agreeing to buy the shares at a much lower price if the stock falls that far. It only makes sense",
-          "pub": "2026-12-15T11:15",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/pltr/articles/634857/the-win-win-income-trade-on-palantir-stock/2026-12-15",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "受注",
-          "why": "+受注"
-        },
-        {
-          "title": "Arms revenue hit record $766B last year, SIPRI says",
-          "summary": "The arms revenue of the world's largest defense contractors rose by nearly 8% in 2025, reaching a record $766 billion, according to the Stockholm International Peace Research Institute.",
-          "pub": "2026-12-15T10:35",
-          "provider": "Axios",
-          "url": "https://www.axios.com/2026/12/15/sipri-defense-contractor-profits-ai-war#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI",
+          "title": "Zacks Investment Ideas feature highlights: Palantir Technologies, Zeta Global and Meta Platforms",
+          "summary": "Palantir, Zeta Global and Meta Platforms could lead the next phase of the AI boom as adoption, monetization and profitability take center stage.",
+          "pub": "2026-12-15T17:37",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-investment-ideas-feature-highlights-173700423.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Palantir Technologies (PLTR) Wins Pentagon Drone Fleet AI Prize Challenge",
-          "summary": "Palantir Technologies (NasdaqGS:PLTR) was selected by the U.S. Department of Defense as a winner in the Autonomous Vehicle Orchestrator prize challenge for drone fleet AI software. The Pentagon award highlights Palantir's role in software for coordinating low cost, multi domain autonomous systems ac",
-          "pub": "2026-12-15T03:12",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-technologies-pltr-wins-pentagon-031258815.html",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "受注",
-          "why": "+受注"
+          "title": "AI Stocks Hit by ‘Perfect Storm’: Dan Ives Says the 'Strong Will Get Stronger' — His 7 Stock Picks",
+          "summary": "Quick Read Wedbush analyst Dan Ives says a combination of political uncertainty, Nvidia-related concerns, data center financing pressures and tighter semiconductor export controls has created a \"perfect storm\" for AI stocks. Despite the sell-off, Ives believes the AI buildout has...",
+          "pub": "2026-12-15T17:30",
+          "provider": "Benzinga",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-stocks-hit-perfect-storm-173006028.html",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
         },
         {
-          "title": "Dan Ives Says Palantir’s AI Play Is About 'Giving Customers The Use Cases'— 'Karp’s Been That Sort Of Flashlight In A Dark Tunnel’",
-          "summary": "In an Interview with CNBC, Dan Ives said Palantir is turning AI into practical business tools as enterprise demand grows.",
-          "pub": "2026-12-15T02:11",
-          "provider": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-palantir-ai-enterprise-use-cases-pltr-stock/cN5UNpJRaG5",
+          "title": "5 Best 10x Stocks to Buy Now",
+          "summary": "Put $10,000 into a stock, watch it grow tenfold, and you are holding $100,000. That is the 10x return almost every investor dreams about, and one winner like it can transform a portfolio. The dream even has a nickname. Former fund manager Peter Lynch popularized “tenbaggers” in his book One Up On Wa",
+          "pub": "2026-12-15T17:13",
+          "provider": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-best-10x-stocks-buy-171356951.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Palantir shares climb on Zeta Global $525 million Tealium deal",
+          "summary": "Zeta Global and Palantir deepen alliance to power agentic AI with real-time customer data",
+          "pub": "2026-12-15T17:04",
+          "provider": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-shares-climb-zeta-global-170430422.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
         }
       ]
     },
@@ -570,14 +492,14 @@
       "name": "Alcoa Corporation",
       "sector": "Basic Materials",
       "persist": 100,
-      "news": 54.6,
-      "confirm": 34.8,
+      "news": 53.3,
+      "confirm": 36.4,
       "signal": 62.1,
       "mom": {
         "ret5": -0.0432,
-        "vol_surge": 0.85
+        "vol_surge": 0.96
       },
-      "earn_days": 37,
+      "earn_days": 36,
       "consensus": null,
       "headlines": [
         {
@@ -591,6 +513,17 @@
           "type": "8-K 8.01",
           "why": "その他の重要イベント（一次情報・機械判定）",
           "is_edgar": true
+        },
+        {
+          "title": "Morgan Stanley Sees Up to 44% Upside in 2 Metals Stocks",
+          "summary": "A brutal commodity selloff may be masking an opportunity.",
+          "pub": "2026-12-15T16:28",
+          "provider": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/morgan-stanley-sees-44-upside-162802799.html",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
         },
         {
           "title": "Wells Fargo pokes holes in copper bull case, cuts ratings on major miners",
@@ -624,17 +557,6 @@
           "conf": 0.4,
           "type": "拡大・新製品",
           "why": "+拡大・新製品"
-        },
-        {
-          "title": "Alcoa (AA) Stock Still Trades Below Fair Value After 37% Fall",
-          "summary": "Alcoa shares have had a rough spell in 2026, and the slide now puts a spotlight squarely on whether the current price makes sense when set against the company's earnings power. With the stock under pressure, the key issue for you as an investor is how that weaker share performance lines up with what",
-          "pub": "2026-12-12T03:14",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/alcoa-aa-stock-still-trades-031410021.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -643,22 +565,100 @@
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 6,
+      "best_rank": 2,
+      "today_rank": 4,
       "first_seen": "2026-08-01",
       "name": "Coursera, Inc.",
       "sector": "Consumer Defensive",
       "persist": 100,
       "news": 50.0,
-      "confirm": 37.3,
-      "signal": 60.7,
+      "confirm": 38.2,
+      "signal": 61.1,
       "mom": {
         "ret5": -0.0314,
-        "vol_surge": 0.78
+        "vol_surge": 0.84
       },
       "earn_days": null,
       "consensus": null,
       "headlines": []
+    },
+    {
+      "ticker": "CNQ",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 2,
+      "today_rank": 3,
+      "first_seen": "2026-07-08",
+      "name": "Canadian Natural Resources Limi",
+      "sector": "Energy",
+      "persist": 100,
+      "news": 51.0,
+      "confirm": 35.6,
+      "signal": 60.9,
+      "mom": {
+        "ret5": -0.0611,
+        "vol_surge": 1.26
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Canadian Natural Resources (TSX:CNQ) Moves Closer To A $13.55 A Share Acquisition",
+          "summary": "Canadian Natural Resources (TSX:CNQ) is moving forward with its planned takeover of Advantage Energy after a circular filing. Advantage Energy has submitted its management information circular outlining terms of the proposed acquisition by Canadian Natural Resources. The circular filing starts the f",
+          "pub": "2026-12-16T08:07",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-natural-resources-tsx-cnq-080759701.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Petrobras Revives Albacora to Unlock More Oil From Mature Assets",
+          "summary": "PBR revives Albacora to boost oil production by at least 30,000 barrels a day while laying the groundwork for long-term growth in the Campos Basin.",
+          "pub": "2026-12-15T15:36",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/energy/articles/petrobras-revives-albacora-unlock-more-153600582.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Chevron Advances Iraq Oilfield Talks: What's Next for the Stock?",
+          "summary": "Chevron's Iraq talks offer access to a major producing oilfield, but investment requirements and contractual terms will determine its financial appeal.",
+          "pub": "2026-12-15T14:02",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/energy/articles/chevron-advances-iraq-oilfield-talks-140200445.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Why Ovintiv Is Betting Big on Canada's Growing Condensate Demand",
+          "summary": "Ovintiv is expanding its Montney footprint as Canada's condensate supply gap and potential oil sands growth create new opportunities for liquids-rich producers.",
+          "pub": "2026-12-15T14:02",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/energy/articles/why-ovintiv-betting-big-canadas-140200419.html",
+          "dir": 0.4,
+          "conf": 0.4,
+          "type": "拡大・新製品",
+          "why": "+拡大・新製品"
+        },
+        {
+          "title": "Baker Hughes Advances Portfolio Shift With $3.5 Billion Sale to Expro",
+          "summary": "BKR's $3.5 billion SSPS sale to Expro targets financial flexibility and sharper business focus while retaining a stake in offshore growth.",
+          "pub": "2026-12-14T16:40",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/energy/articles/baker-hughes-advances-portfolio-shift-164000497.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
     },
     {
       "ticker": "GENI",
@@ -666,21 +666,32 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 6,
-      "today_rank": 15,
+      "today_rank": 14,
       "first_seen": "2026-09-10",
       "name": "Genius Sports Limited",
       "sector": "Communication Services",
       "persist": 100,
-      "news": 50.0,
-      "confirm": 32.7,
-      "signal": 59.4,
+      "news": 51.1,
+      "confirm": 34.3,
+      "signal": 60.6,
       "mom": {
         "ret5": -0.0617,
-        "vol_surge": 1.08
+        "vol_surge": 1.19
       },
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Genius Sports (GENI) Soars on Upbeat Outlook for Predictions Market",
+          "summary": "Genius Sports Ltd. (NYSE:GENI) is one of the 10 Stocks Stealing the Spotlight. Genius Sports grew its share price by 8.68 percent on Tuesday to finish at $5.95 each after posting a highly optimistic outlook for its business, citing the $110 billion growth opportunity from the prediction markets. At",
+          "pub": "2026-12-16T05:34",
+          "provider": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-soars-upbeat-053422546.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
         {
           "title": "Genius Sports (GENI) Stock Sees Modest Fair Value Cut As Analysts Weigh Growth Risks",
           "summary": "The fair value estimate for Genius Sports has shifted from US$10.83 to about US$10.06 per share, which marks a modest recalibration of what analysts see as intrinsic value. This change comes alongside mixed research commentary that balances upside from prediction markets and marketing technology wit",
@@ -700,17 +711,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 2,
+      "today_rank": 5,
       "first_seen": "2026-07-08",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
       "persist": 100,
-      "news": 47.7,
-      "confirm": 32.9,
-      "signal": 58.5,
+      "news": 49.0,
+      "confirm": 35.1,
+      "signal": 59.9,
       "mom": {
         "ret5": -0.1518,
-        "vol_surge": 1.86
+        "vol_surge": 2.01
       },
       "earn_days": null,
       "consensus": null,
@@ -728,44 +739,44 @@
           "is_edgar": true
         },
         {
-          "title": "Is Bristol-Myers Stock Cheap Or Just Shrinking?",
-          "summary": "Bristol Myers Squibb stock fell about 8% on Monday, and at roughly 12 times earnings it looks cheap. We think it's a reasonable buy only if you believe the company's newer drugs can grow faster than its older ones fade. That question matters more to your money than one bad day. The older drugs still",
-          "pub": "2026-12-15T12:19",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/bmy/articles/634934/is-bristol-myers-stock-cheap-or-just-shrinking/2026-12-15",
+          "title": "Stock Market Today, Dec. 15: Pfizer Falls After Issuing 2027 Guidance Below Wall Street Estimates",
+          "summary": "Pfizer shares slid as the company's 2027 forecast came in short, and investors are now looking to the analyst call for detail. Today, Dec. 15, 2026, the stock is weighing a patent-driven hit.",
+          "pub": "2026-12-15T22:58",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/15/stock-market-today-dec-15-pfizer-falls-after-issuing-2027-guidance-below-wall-street-estimates/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Bristol-Myers Squibb Fell 13% This Month: This Wall Street Team Says 40% Gains to Follow in 2027",
-          "summary": "A failed stroke trial erased the blood thinner meant to replace Eliquis, and the stock suffered its worst day in nearly eight years. Yet one analyst still sees a rebound, and the next readouts could decide whether the selloff was an overreaction.",
-          "pub": "2026-12-15T12:15",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/bristol-myers-squibb-fell-13-this-month-this-wall-street-team-says-40-gains-to-follow-in-2027/",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
-        },
-        {
-          "title": "How Risky Is Bristol-Myers Squibb Stock?",
-          "summary": "If you own Bristol Myers Squibb, you may have bought it as one of the steadier stocks in your account. Then on Monday, December 14, it lost 8.4%, its biggest one-day move in a year. The S&P 500 slipped only about 1% that day, so this wasn't a market shock, and a real one would come on top of it. How",
-          "pub": "2026-12-15T11:24",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/bmy/articles/634873/how-risky-is-bristol-myers-squibb-stock/2026-12-15",
+          "title": "Bristol Myers Squibb (BMY) Suffers a Larger Drop Than the General Market: Key Insights",
+          "summary": "Bristol Myers Squibb (BMY) closed at $53.6 in the latest trading session, marking a -2.31% move from the prior day.",
+          "pub": "2026-12-15T21:45",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-bmy-suffers-214505269.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "AstraZeneca agrees to acquire obesity drugmaker Rhythm for $11.2 billion",
-          "summary": "Dec 15 () - AstraZeneca has agreed to buy obesity drugmaker Rhythm Pharmaceuticals for ‌up to $11.2 billion in its second-biggest ‌acquisition, bolstering its rare-disease portfolio and strengthening its position ​in the fast-growing obesity market.",
-          "pub": "2026-12-15T07:14",
-          "provider": "Reuters",
-          "url": "https://finance.yahoo.com/healthcare/articles/astrazeneca-agrees-acquire-obesity-drugmaker-071122472.html",
+          "title": "Pfizer stock drops nearly 5% on 2027 warning, dragging healthcare sector down",
+          "summary": "Patent expirations on several bestselling drugs will cost Pfizer and rivals billions.",
+          "pub": "2026-12-15T21:21",
+          "provider": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/article/pfizer-stock-drops-nearly-5-on-2027-warning-dragging-healthcare-sector-down-212122335.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Why Did Bristol-Myers Squibb Stock Fall?",
+          "summary": "Bristol Myers Squibb (BMY) stock fell 8.4% on Monday, December 14, 2026, after an experimental blood thinner it is developing with Johnson & Johnson failed a late-stage trial. The S&P 500 fell 1.2% the same day. The drug is still being tested, so the failure takes nothing away from what the company",
+          "pub": "2026-12-15T18:58",
+          "provider": "Trefis",
+          "url": "https://www.trefis.com/stock/bmy/articles/635111/why-did-bristol-myers-squibb-stock-fall/2026-12-15",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -779,17 +790,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 9,
+      "today_rank": 10,
       "first_seen": "2026-07-08",
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 49.5,
-      "confirm": 29.1,
-      "signal": 58.3,
+      "news": 48.7,
+      "confirm": 29.4,
+      "signal": 58.2,
       "mom": {
         "ret5": -0.0471,
-        "vol_surge": 0.55
+        "vol_surge": 0.57
       },
       "earn_days": null,
       "consensus": {
@@ -845,39 +856,17 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Price Prediction: AMD Stock Will Hit $500 on This Date",
-          "summary": "AMD just delivered the biggest quarter in its history, yet the stock keeps sliding while the AI trade turns on itself. Our model and Wall Street disagree sharply on what comes next, and the timing of any comeback hinges on three conditions.",
-          "pub": "2026-12-15T13:17",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/price-prediction-amd-stock-will-hit-500-on-this-date/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
+          "title": "NVDA, AVGO, MU, AMD Jump Overnight: China Reportedly Says Trump Is Open To More Chip Exports — Nvidia Misses BofA’s Top 5 For 2027",
+          "summary": "Micron made BofA’s top five alongside Marvell, Coherent and Synopsys despite a price target cut ahead of Thursday’s earnings.",
+          "pub": "2026-12-16T07:44",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-avgo-mu-amd-china-trump-chip-exports-nvidia-misses-bofa-top-5-2027/cNdGbpxRaRp",
+          "dir": -1.0,
+          "conf": 1.0,
+          "type": "急騰報道",
+          "why": "+急騰報道 -決算ミス -格下げ"
         }
       ]
-    },
-    {
-      "ticker": "FLYW",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 3,
-      "today_rank": 5,
-      "first_seen": "2026-07-08",
-      "name": "Flywire Corporation - Voting",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 24.1,
-      "signal": 57.2,
-      "mom": {
-        "ret5": -0.0658,
-        "vol_surge": 0.59
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": []
     },
     {
       "ticker": "KGC",
@@ -885,17 +874,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 12,
-      "today_rank": 25,
+      "today_rank": 23,
       "first_seen": "2026-07-08",
       "name": "Kinross Gold Corporation",
       "sector": "Basic Materials",
       "persist": 100,
       "news": 50.0,
-      "confirm": 23.4,
-      "signal": 57.0,
+      "confirm": 24.1,
+      "signal": 57.4,
       "mom": {
         "ret5": -0.0803,
-        "vol_surge": 0.83
+        "vol_surge": 0.88
       },
       "earn_days": null,
       "consensus": null,
@@ -936,26 +925,59 @@
       ]
     },
     {
+      "ticker": "FLYW",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 3,
+      "today_rank": 6,
+      "first_seen": "2026-07-08",
+      "name": "Flywire Corporation - Voting",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 50.0,
+      "confirm": 23.7,
+      "signal": 57.3,
+      "mom": {
+        "ret5": -0.0658,
+        "vol_surge": 0.56
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": []
+    },
+    {
       "ticker": "NEM",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 5,
-      "today_rank": 10,
+      "today_rank": 11,
       "first_seen": "2026-07-08",
       "name": "Newmont Corporation",
       "sector": "Basic Materials",
       "persist": 100,
       "news": 48.0,
-      "confirm": 22.5,
-      "signal": 55.9,
+      "confirm": 23.1,
+      "signal": 56.2,
       "mom": {
         "ret5": -0.0806,
-        "vol_surge": 0.78
+        "vol_surge": 0.82
       },
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Newmont Is Up 6% in a Year, 23% Off Its August High. Are Precious Metals “the Opportunity of a Generation”?",
+          "summary": "Key TakeawaysNewmont shares are up 6% over the past year but sit 23% below their August high, after gold fell below $3,800 an ounce following the Fed’s Dec. 9 rate hike.",
+          "pub": "2026-12-15T17:20",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/newmont-is-up-10-in-a-year-20-off-its-august-high-are-precious-metals-the-opportunity-of-a-generation?ref=yahoofinance&tlnk=yf-261215-88785phj",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "Gold Miners Promise More Bang Than Gold Itself. Retirees Should Know It Works in Both Directions.",
           "summary": "Three gold stocks and one bullion fund sent retirees in wildly different directions this year, even though they all track the same metal. The reason a miner can outrun gold also explains why it can crash harder.",
@@ -999,34 +1021,63 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Are These 3 Gold and Silver Mining ETFs Worth Buying After the 2026 Sell-Off?",
-          "summary": "Amid Fed rate moves and a tough year for gold and silver prices, GDX, GDXJ, and SIL offer mining-stock ETF options with differing concentration and risk profiles.",
-          "pub": "2026-12-13T14:55",
-          "provider": "MarketBeat",
-          "url": "https://www.marketbeat.com/articles/are-these-3-gold-and-silver-mining-etfs-worth-buying-after-the-2026-sell-off/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
         }
       ]
     }
   ],
   "alert_summary": {
     "5": {
-      "n": 948,
-      "hit_rate": 0.44,
-      "avg_excess": -0.014
+      "n": 936,
+      "hit_rate": 0.43,
+      "avg_excess": -0.0145
     },
     "20": {
-      "n": 815,
+      "n": 803,
       "hit_rate": 0.39,
-      "avg_excess": -0.0342
+      "avg_excess": -0.0344
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-12-16",
+      "ticker": "AVGO",
+      "signal": 72.5,
+      "price": 349.95,
+      "spy": 697.4299926757812,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "WDC",
+      "signal": 71.2,
+      "price": 313.16,
+      "spy": 697.4299926757812,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "MU",
+      "signal": 70.2,
+      "price": 743.26,
+      "spy": 697.4299926757812,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "DDOG",
+      "signal": 67.6,
+      "price": 187.03,
+      "spy": 697.4299926757812,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-16",
+      "ticker": "CCL",
+      "signal": 65.8,
+      "price": 28.31,
+      "spy": 697.4299926757812,
+      "grades": {}
+    },
     {
       "date": "2026-12-15",
       "ticker": "AVGO",
@@ -1146,63 +1197,23 @@
       "price": 333.66,
       "spy": 703.2633056640625,
       "grades": {}
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "MU",
-      "signal": 66.4,
-      "price": 734.77,
-      "spy": 703.2633056640625,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-11",
-      "ticker": "CCL",
-      "signal": 65.2,
-      "price": 30.06,
-      "spy": 703.2633056640625,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-10",
-      "ticker": "PLTR",
-      "signal": 68.3,
-      "price": 188.41,
-      "spy": 724.75,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-10",
-      "ticker": "KGC",
-      "signal": 68.0,
-      "price": 20.24,
-      "spy": 724.75,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-10",
-      "ticker": "MU",
-      "signal": 67.5,
-      "price": 739.08,
-      "spy": 724.75,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.284,
-      "news": 0.454,
-      "confirm": 0.262
+      "persist": 0.287,
+      "news": 0.453,
+      "confirm": 0.26
     },
     "ic": {
-      "persist": -0.026,
-      "news": 0.103,
-      "confirm": -0.075
+      "persist": -0.018,
+      "news": 0.101,
+      "confirm": -0.08
     },
     "multipliers": {
-      "persist": 0.961,
-      "news": 1.154,
-      "confirm": 0.888
+      "persist": 0.973,
+      "news": 1.152,
+      "confirm": 0.879
     },
     "graded_samples": 3105,
     "active": true,
