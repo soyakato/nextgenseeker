@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-16T21:05:03.715570+00:00",
+  "updated": "2026-12-17T05:53:58.754760+00:00",
   "weights": {
-    "operating_leverage": 15.51,
-    "cost_stickiness": 7.68,
-    "survival_dd": 19.27,
-    "rnd_intensity": 4.45,
+    "operating_leverage": 15.52,
+    "cost_stickiness": 7.7,
+    "survival_dd": 19.3,
+    "rnd_intensity": 4.44,
     "contrarian_inflection": 4.12,
-    "capital_momentum": 12.11,
-    "holding_trend": 13.24,
+    "capital_momentum": 12.09,
+    "holding_trend": 13.23,
     "earnings_drift": 10.82,
     "value_yield": 20.55
   },
@@ -23,29 +23,29 @@
     "value_yield": 16
   },
   "multipliers": {
-    "operating_leverage": 1.034,
-    "cost_stickiness": 0.961,
-    "survival_dd": 1.205,
-    "rnd_intensity": 0.889,
-    "contrarian_inflection": 0.825,
-    "capital_momentum": 1.009,
+    "operating_leverage": 1.035,
+    "cost_stickiness": 0.963,
+    "survival_dd": 1.206,
+    "rnd_intensity": 0.888,
+    "contrarian_inflection": 0.824,
+    "capital_momentum": 1.008,
     "holding_trend": 1.103,
     "earnings_drift": 0.984,
     "value_yield": 1.284
   },
   "ic": {
     "operating_leverage": 0.023,
-    "cost_stickiness": -0.026,
-    "survival_dd": 0.136,
-    "rnd_intensity": -0.074,
+    "cost_stickiness": -0.025,
+    "survival_dd": 0.137,
+    "rnd_intensity": -0.075,
     "contrarian_inflection": -0.117,
-    "capital_momentum": 0.006,
+    "capital_momentum": 0.005,
     "holding_trend": 0.069,
     "earnings_drift": -0.011,
-    "value_yield": 0.19
+    "value_yield": 0.189
   },
   "composite_ic": 0.051,
-  "graded_samples": 14315,
+  "graded_samples": 14459,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,16 +53,16 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 162,
+  "cohorts_tracked": 163,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
-    "dominant_sector": "Energy",
-    "dominant_ratio": 0.38,
-    "hhi": 0.25,
+    "dominant_sector": "Healthcare",
+    "dominant_ratio": 0.25,
+    "hhi": 0.188,
     "top_n": 8,
-    "note": "分散は健全（最大セクターEnergy 38%, HHI 0.25）"
+    "note": "分散は健全（最大セクターHealthcare 25%, HHI 0.19）"
   },
-  "recorded_today": false,
-  "graded_events": 0
+  "recorded_today": true,
+  "graded_events": 2
 }
