@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:59:48.943252+00:00",
+  "updated": "2026-12-19T05:14:38.971362+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -8,7 +8,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 3,
+      "today_rank": 5,
       "first_seen": "2026-07-08",
       "name": "Palantir Technologies Inc.",
       "sector": "Technology",
@@ -20,7 +20,7 @@
         "ret5": 0.1359,
         "vol_surge": 1.1
       },
-      "earn_days": 45,
+      "earn_days": 44,
       "consensus": {
         "buy": 17,
         "hold": 9,
@@ -40,9 +40,9 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Dow Jones Futures: Stock Market Keeps Running; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+          "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
           "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-          "pub": "2026-12-18T21:41",
+          "pub": "2026-12-19T02:49",
           "provider": "Investor's Business Daily",
           "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
           "dir": 0.0,
@@ -86,26 +86,132 @@
       ]
     },
     {
+      "ticker": "CCL",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 25,
+      "today_rank": 27,
+      "first_seen": "2026-07-08",
+      "name": "Carnival Corporation Ltd.",
+      "sector": "Consumer Cyclical",
+      "persist": 100,
+      "news": 53.6,
+      "confirm": 83.5,
+      "signal": 74.9,
+      "mom": {
+        "ret5": 0.0608,
+        "vol_surge": 2.02
+      },
+      "earn_days": null,
+      "consensus": {
+        "buy": 30,
+        "hold": 17,
+        "sell": 2,
+        "consensus": "Buy"
+      },
+      "headlines": [
+        {
+          "title": "SEC 8-K提出: 決算発表",
+          "summary": "",
+          "pub": "2026-12-18",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121",
+          "dir": 0.0,
+          "conf": 0.3,
+          "type": "8-K 2.02",
+          "why": "決算発表（一次情報・機械判定）",
+          "is_edgar": true
+        },
+        {
+          "title": "アナリストmaintain: Positive→Positive",
+          "summary": "",
+          "pub": "2026-12-15",
+          "provider": "Susquehanna",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
+          "pub": "2026-12-09",
+          "provider": "TD Cowen",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
+          "pub": "2026-12-08",
+          "provider": "Stifel",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Hold→Hold",
+          "summary": "",
+          "pub": "2026-12-02",
+          "provider": "Truist Securities",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        }
+      ]
+    },
+    {
       "ticker": "WDC",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 13,
-      "today_rank": 16,
+      "today_rank": 19,
       "first_seen": "2026-07-21",
       "name": "Western Digital Corporation",
       "sector": "Technology",
       "persist": 100,
-      "news": 55.2,
-      "confirm": 85.4,
-      "signal": 76.1,
+      "news": 51.8,
+      "confirm": 85.5,
+      "signal": 74.6,
       "mom": {
         "ret5": 0.2014,
-        "vol_surge": 1.36
+        "vol_surge": 1.37
       },
-      "earn_days": 41,
+      "earn_days": 40,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+          "summary": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
+          "pub": "2026-12-18T22:14",
+          "provider": "Barrons.com",
+          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+          "summary": "Micron's record-breaking earnings weren't enough to satisfy Wall Street as slowing growth expectations and signs of pressure in the memory market raised fresh questions about the chipmaker's outlook.",
+          "pub": "2026-12-18T22:06",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
+        },
         {
           "title": "NAND Prices Are “Cracking Extremely Quickly.” Sandisk’s Contract Floors Are About to Earn Their Keep",
           "summary": "Key TakeawaysSandisk shares fell 4% today after another memory maker flagged near-term weakness in NAND and an analyst cut its price target. NAND prices are falling fast, which puts Sandisk’s multiyear contracts and their price floors to their first real test.",
@@ -129,111 +235,89 @@
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Micron’s Gross Margins Aren’t “Necessarily Sustainable” Over Two to Three Years. Then Again, Its Low Multiple Already Prices That In",
-          "summary": "Key TakeawaysMicron guided to an adjusted gross margin of about 87% for its fiscal second quarter, after a record first quarter with $63. 61 billion of revenue.",
-          "pub": "2026-12-18T18:19",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/microns-gross-margins-arent-necessarily-sustainable-over-two-to-three-years-then-again-its-low-multiple-already-prices-that-in?ref=yahoofinance&tlnk=yf-261218-986h82qg",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "summary": "Micron stock tumbles after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-          "pub": "2026-12-18T17:59",
-          "provider": "Barrons.com",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
-        },
-        {
-          "title": "Stanley Druckenmiller Opened a New Western Digital Stake in the Third Quarter. Today It’s Sliding 5% on Micron’s Demand Warning",
-          "summary": "A legendary macro investor bought into a hard drive maker just before a memory giant rattled the whole storage trade. Does the dip look like a bargain, or a warning that the AI spending boom is cooling?",
-          "pub": "2026-12-18T17:58",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/18/stanley-druckenmiller-opened-a-new-western-digital-stake-in-the-third-quarter-today-its-sliding-5-on-microns-demand-warning/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
+          "title": "Western Digital Regains Momentum: With WDC Stock Still Undervalued, Wall Street Sees 65% Rally Ahead",
+          "summary": "Wall Street analysts remain optimistic about WDC stock, anticipating approximately 65% upside over the next 12 months.",
+          "pub": "2026-12-18T18:38",
+          "provider": "Barchart",
+          "url": "https://www.barchart.com/story/news/9354001/western-digital-regains-momentum-with-wdc-stock-still-undervalued-wall-street-sees-65-rally-ahead",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
         }
       ]
     },
     {
-      "ticker": "ANET",
+      "ticker": "APA",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
-      "best_rank": 8,
-      "today_rank": 18,
-      "first_seen": "2026-11-06",
-      "name": "Arista Networks, Inc.",
-      "sector": "Technology",
+      "best_rank": 7,
+      "today_rank": 9,
+      "first_seen": "2026-07-08",
+      "name": "APA Corporation",
+      "sector": "Energy",
       "persist": 100,
-      "news": 53.4,
-      "confirm": 82.5,
-      "signal": 74.6,
+      "news": 64.8,
+      "confirm": 57.6,
+      "signal": 73.4,
       "mom": {
-        "ret5": 0.1933,
-        "vol_surge": 1.17
+        "ret5": 0.0075,
+        "vol_surge": 1.36
       },
       "earn_days": null,
       "consensus": null,
       "headlines": [
         {
-          "title": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing “Encouraging Signs of Life”",
-          "summary": "Key TakeawaysAppLovin jumped 9% today with no company news, as The Trade Desk, Unity Software and Arista Networks rose with a rebound in AI and ad-tech stocks. AppLovin has the best numbers behind its bounce, with third-quarter revenue up 55% and net income up 72%.",
-          "pub": "2026-12-18T20:53",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life?ref=yahoofinance&tlnk=yf-261218-rmg23w9j",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
+          "title": "Equinor & Eni Secure 10-Year Gas Supply Deal for the French Market",
+          "summary": "EQNR's 10-year gas agreement with E strengthens European market access, enhances long-term sales visibility and preserves exposure to market-based pricing.",
+          "pub": "2026-12-18T12:35",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/energy/articles/equinor-eni-secure-10-gas-123500233.html",
+          "dir": 1.0,
+          "conf": 1.0,
+          "type": "契約・提携",
+          "why": "+契約・提携 +受注"
         },
         {
-          "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End",
-          "summary": "A semiconductor rebound is reviving Santa rally hopes. These 3 AI infrastructure stocks offer exposure to power, networking and chipmaking growth in 2027.",
-          "pub": "2026-12-18T19:00",
+          "title": "SLB OneSubsea Wins 6th ExxonMobil Guyana Umbilical Supply Contract",
+          "summary": "SLB's OneSubsea secures its sixth consecutive Guyana umbilical award from ExxonMobil Guyana Limited, strengthening customer ties through the Longtail project.",
+          "pub": "2026-12-17T15:53",
           "provider": "Zacks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/santa-claus-rally-2026-3-190000299.html",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
+          "url": "https://finance.yahoo.com/energy/articles/slb-onesubsea-wins-6th-exxonmobil-155300101.html",
+          "dir": 1.0,
+          "conf": 1.0,
+          "type": "契約・提携",
+          "why": "+契約・提携 +受注"
         },
         {
-          "title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
-          "summary": "Meta Platforms, AppLovin and Arista Networks shares have shown exceptional outperformance amid the recent market rebound.",
-          "pub": "2026-12-18T18:33",
+          "title": "APA vs. FANG: Which Energy Stock Offers More Value Heading Into 2027?",
+          "summary": "APA and FANG offer compelling shareholder return strategies, but differences in cash flow growth, debt and valuation set the two oil stocks apart.",
+          "pub": "2026-12-17T14:10",
           "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-leading-market-183300042.html",
+          "url": "https://finance.yahoo.com/energy/articles/apa-vs-fang-energy-stock-141000378.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Three Stocks Trade In Buy Zones, Including One You Probably Missed",
-          "summary": "Falling oil prices are giving a boost to airline stocks, and Copa Holdings is in buy range.",
-          "pub": "2026-12-18T18:09",
-          "provider": "Investor's Business Daily",
-          "url": "https://www.investors.com/stock-lists/new-highs/copa-airlines-cpa-stock-palo-alto-arista/?src=A00220&yptr=yahoo",
-          "dir": -0.8,
-          "conf": 0.8,
-          "type": "決算ミス",
-          "why": "-決算ミス"
+          "title": "Here's Why APA (APA) is Poised for a Turnaround After Losing 18.8% in 4 Weeks",
+          "summary": "APA (APA) has become technically an oversold stock now, which implies exhaustion of the heavy selling pressure on it. This, combined with strong agreement among Wall Street analysts in revising earnings estimates higher, indicates a potential trend reversal for the stock in the near term.",
+          "pub": "2026-12-16T19:43",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-apa-apa-poised-194325843.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
         },
         {
-          "title": "Lattice Semiconductor Is Up 68% in a Month. Is the Post-Quantum Encryption Push Really That Good?",
-          "summary": "Key TakeawaysLattice Semiconductor stock is up 68% in the past month, most of it after the NSA urged a faster move to post-quantum encryption on Dec. 2.",
-          "pub": "2026-12-18T15:10",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/lattice-semiconductor-is-up-68-in-a-month-is-the-post-quantum-encryption-push-really-that-good?ref=yahoofinance&tlnk=yf-261218-4wjpgmjv",
+          "title": "Are Oils-Energy Stocks Lagging  APA (APA) This Year?",
+          "summary": "Here is how APA (APA) and Permian Resources (PR) have performed compared to their sector so far this year.",
+          "pub": "2026-12-16T19:40",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/oils-energy-stocks-lagging-apa-194047953.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -281,7 +365,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 2,
-      "today_rank": 19,
+      "today_rank": 24,
       "first_seen": "2026-08-08",
       "name": "Datadog, Inc.",
       "sector": "Technology",
@@ -354,91 +438,12 @@
       ]
     },
     {
-      "ticker": "AVGO",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 13,
-      "today_rank": 28,
-      "first_seen": "2026-07-08",
-      "name": "Broadcom Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 46.2,
-      "confirm": 87.7,
-      "signal": 72.6,
-      "mom": {
-        "ret5": 0.1147,
-        "vol_surge": 1.51
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "SEC 8-K提出: 決算発表・その他の重要イベント",
-          "summary": "",
-          "pub": "2026-12-09",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089",
-          "dir": 0.1,
-          "conf": 0.3,
-          "type": "8-K 8.01",
-          "why": "その他の重要イベント（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-          "summary": "Wells Fargo analyst Joseph Quatrochi has named eight semiconductor stocks as its “Top Picks” for 2027. The list includes Advanced Micro Devices (AMD), Broadcom (AVGO), and ASML (ASML), along with five other stocks discussed below. Wells Fargo expects semiconductor industry revenue to grow about 42%",
-          "pub": "2026-12-18T21:15",
-          "provider": "TipRanks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Broadcom vs. SK hynix: Two AI Powerhouses, but One Looks Like a Bargain for 2027",
-          "summary": "Both chipmakers stand to benefit from the next wave of AI investment, but differences in their business models, profitability, and growth expectations could lead to very different returns in 2027.",
-          "pub": "2026-12-18T20:05",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/18/broadcom-vs-sk-hynix-two-ai-powerhouses-but-one-looks-like-a-bargain-for-2027/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "What Explains The Move In Broadcom Stock?",
-          "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer.",
-          "pub": "2026-12-18T19:50",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/avgo/articles/636742/what-explains-the-move-in-broadcom-stock/2026-12-18",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Nvidia “Has Now Been Removed From the Broader Semi-Trade,” per Ted Mortonson. Its Troubles Won’t Sink Broadcom and AMD",
-          "summary": "Key TakeawaysBaird’s Ted Mortonson says Nvidia’s model has changed and the stock now trades apart from the rest of the chip group as investigations into the company widen. Nvidia’s probes and governance questions are its own, so they don’t have to drag down Broadcom or AMD.",
-          "pub": "2026-12-18T18:25",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/nvidia-has-now-been-removed-from-the-broader-semi-trade-per-ted-mortonson-its-troubles-wont-sink-broadcom-and-amd?ref=yahoofinance&tlnk=yf-261218-23m64ffg",
-          "dir": -1.0,
-          "conf": 1.0,
-          "type": "訴訟・調査",
-          "why": "-訴訟・調査 -急落報道"
-        }
-      ]
-    },
-    {
       "ticker": "MU",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 14,
-      "today_rank": 15,
+      "today_rank": 16,
       "first_seen": "2026-07-08",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
@@ -512,6 +517,84 @@
       ]
     },
     {
+      "ticker": "ANET",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 8,
+      "today_rank": 20,
+      "first_seen": "2026-11-06",
+      "name": "Arista Networks, Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 46.7,
+      "confirm": 82.7,
+      "signal": 71.6,
+      "mom": {
+        "ret5": 0.1933,
+        "vol_surge": 1.18
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "What Arista Networks (ANET) Bulls Got Right Before A 76% Jump",
+          "summary": "If you only looked at Arista Networks’s latest quarterly headlines, with record Q3 revenue and fatter net margins, you might assume the share price simply tracked textbook business progress. Investors who held Arista Networks over the past year are up 76.3%, including dividends. If you had been deci",
+          "pub": "2026-12-18T22:11",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-bulls-got-221120138.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Jim Cramer: AI Suppliers From Chips to Gas Turbines “More Than Quadrupled Their Earnings.” The Selloff Ignores That",
+          "summary": "Key TakeawaysJim Cramer said on Mad Money that S&P 500 companies supplying the AI industry, from chips to gas turbines, more than quadrupled their earnings. The selloff in AI stocks looks priced for a profit collapse that hasn’t shown up in earnings or in analysts’ estimates.",
+          "pub": "2026-12-18T21:36",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/jim-cramer-ai-suppliers-from-chips-to-gas-turbines-more-than-quadrupled-their-earnings-the-selloff-ignores-that?ref=yahoofinance&tlnk=yf-261218-grv6qw49",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
+        },
+        {
+          "title": "AppLovin Soars 9%, Trade Desk Up 6% as Zacks Sees AI Stocks Showing “Encouraging Signs of Life”",
+          "summary": "Key TakeawaysAppLovin jumped 9% today with no company news, as The Trade Desk, Unity Software and Arista Networks rose with a rebound in AI and ad-tech stocks. AppLovin has the best numbers behind its bounce, with third-quarter revenue up 55% and net income up 72%.",
+          "pub": "2026-12-18T20:53",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/applovin-soars-9-trade-desk-up-6-as-zacks-sees-ai-stocks-showing-encouraging-signs-of-life?ref=yahoofinance&tlnk=yf-261218-rmg23w9j",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Santa Claus Rally 2026: 3 AI Infrastructure Stocks to Buy Before Year-End",
+          "summary": "A semiconductor rebound is reviving Santa rally hopes. These 3 AI infrastructure stocks offer exposure to power, networking and chipmaking growth in 2027.",
+          "pub": "2026-12-18T19:00",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/santa-claus-rally-2026-3-190000299.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "3 AI Stocks Leading the Market Rebound (META, APP, ANET)",
+          "summary": "Meta Platforms, AppLovin and Arista Networks shares have shown exceptional outperformance amid the recent market rebound.",
+          "pub": "2026-12-18T18:33",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/3-ai-stocks-leading-market-183300042.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
       "ticker": "AMD",
       "tier": "確定",
       "streak": 43,
@@ -522,14 +605,14 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 46.0,
+      "news": 45.3,
       "confirm": 76.0,
-      "signal": 69.5,
+      "signal": 69.2,
       "mom": {
         "ret5": 0.2202,
         "vol_surge": 0.73
       },
-      "earn_days": null,
+      "earn_days": 45,
       "consensus": {
         "buy": 53,
         "hold": 19,
@@ -553,7 +636,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-12-14",
-          "provider": "Rosenblatt",
+          "provider": "B of A Securities",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -564,7 +647,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-12-14",
-          "provider": "B of A Securities",
+          "provider": "Rosenblatt",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -583,11 +666,11 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-          "summary": "Wells Fargo analyst Joseph Quatrochi has named eight semiconductor stocks as its “Top Picks” for 2027. The list includes Advanced Micro Devices (AMD), Broadcom (AVGO), and ASML (ASML), along with five other stocks discussed below. Wells Fargo expects semiconductor industry revenue to grow about 42%",
-          "pub": "2026-12-18T21:15",
-          "provider": "TipRanks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-names-8-semiconductor-211525851.html",
+          "title": "Wells Fargo rethinks AMD, Micron stocks ahead of 2027",
+          "summary": "One sharp reset just split two chip giants.",
+          "pub": "2026-12-19T04:33",
+          "provider": "TheStreet",
+          "url": "https://www.thestreet.com/investing/stocks/wells-fargo-rethinks-amd-micron-stocks-2027",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -607,11 +690,11 @@
       "sector": "Energy",
       "persist": 100,
       "news": 52.2,
-      "confirm": 61.5,
+      "confirm": 61.6,
       "signal": 68.7,
       "mom": {
         "ret5": 0.0138,
-        "vol_surge": 1.49
+        "vol_surge": 1.5
       },
       "earn_days": null,
       "consensus": null,
@@ -679,19 +762,19 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 10,
-      "today_rank": 12,
+      "today_rank": 13,
       "first_seen": "2026-07-08",
       "name": "Alcoa Corporation",
       "sector": "Basic Materials",
       "persist": 100,
-      "news": 49.9,
+      "news": 48.1,
       "confirm": 59.4,
-      "signal": 67.1,
+      "signal": 66.3,
       "mom": {
         "ret5": 0.0109,
         "vol_surge": 1.41
       },
-      "earn_days": 34,
+      "earn_days": 33,
       "consensus": null,
       "headlines": [
         {
@@ -755,61 +838,48 @@
       ]
     },
     {
-      "ticker": "COUR",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 4,
-      "today_rank": 5,
-      "first_seen": "2026-08-01",
-      "name": "Coursera, Inc.",
-      "sector": "Consumer Defensive",
-      "persist": 100,
-      "news": 46.2,
-      "confirm": 56.1,
-      "signal": 64.6,
-      "mom": {
-        "ret5": 0.0217,
-        "vol_surge": 0.97
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "SEC 8-K提出: 役員の退任・選任",
-          "summary": "",
-          "pub": "2026-12-17",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000077",
-          "dir": -0.3,
-          "conf": 0.5,
-          "type": "8-K 5.02",
-          "why": "役員の退任・選任（一次情報・機械判定）",
-          "is_edgar": true
-        }
-      ]
-    },
-    {
       "ticker": "NEM",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 5,
-      "today_rank": 10,
+      "today_rank": 11,
       "first_seen": "2026-07-08",
       "name": "Newmont Corporation",
       "sector": "Basic Materials",
       "persist": 100,
-      "news": 49.0,
-      "confirm": 46.0,
-      "signal": 63.3,
+      "news": 54.0,
+      "confirm": 46.1,
+      "signal": 65.6,
       "mom": {
         "ret5": -0.0189,
-        "vol_surge": 1.11
+        "vol_surge": 1.12
       },
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "A 63-Year-Old Retiree Put $90,000 Into Newmont, Agnico Eagle and Royal Gold for Income. Three Years Later Her Gold Stocks Pay $2,259 a Year and Have More Than Doubled",
+          "summary": "A retiree split $90,000 among three dividend-paying gold stocks at the end of 2023. As of the Dec. 15 close the stake was worth $228,816, and it had paid her $6,064 in cash.",
+          "pub": "2026-12-19T04:21",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/personal-finance/2026/12/18/a-63-year-old-retiree-put-90000-into-newmont-agnico-eagle-and-royal-gold-for-income-three-years-later-her-gold-stocks-pay-2259-a-year-and-have-more-than-doubled/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "A 45-Year-Old Had $50,000 and Three Ways to Own Gold in May 2006. Now 65, the Gold Fund Is Worth About $259,700 and Newmont Stock About $149,700",
+          "summary": "Gold itself, the biggest gold miner and a gold miners fund all grew $50,000 over 20 years, with dividends reinvested, and all three beat inflation.",
+          "pub": "2026-12-18T23:47",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/personal-finance/2026/12/18/a-45-year-old-had-50000-and-three-ways-to-own-gold-in-may-2006-now-65-the-gold-fund-is-worth-about-259700-and-newmont-stock-about-149700/",
+          "dir": 0.8,
+          "conf": 0.8,
+          "type": "決算ビート",
+          "why": "+決算ビート"
+        },
         {
           "title": "Newmont Is Down 23% From Its August High. Is Gold’s Slump “The Opportunity of a Generation”?",
           "summary": "Key TakeawaysNewmont is down 23% from its Aug. 25 high, mostly because gold slid back below $3,800 an ounce after the Fed’s Dec.",
@@ -842,24 +912,48 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "COUR",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 4,
+      "today_rank": 6,
+      "first_seen": "2026-08-01",
+      "name": "Coursera, Inc.",
+      "sector": "Consumer Defensive",
+      "persist": 100,
+      "news": 46.2,
+      "confirm": 56.1,
+      "signal": 64.6,
+      "mom": {
+        "ret5": 0.0217,
+        "vol_surge": 0.97
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "SEC 8-K提出: 役員の退任・選任",
+          "summary": "",
+          "pub": "2026-12-17",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000077",
+          "dir": -0.3,
+          "conf": 0.5,
+          "type": "8-K 5.02",
+          "why": "役員の退任・選任（一次情報・機械判定）",
+          "is_edgar": true
         },
         {
-          "title": "Where Could Newmont Stock Be A Year From Now?",
-          "summary": "Today's big story: Is Google’s $1.2 Trillion Off-Balance-Sheet Bill Alarming.",
-          "pub": "2026-12-17T11:04",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/nem/articles/635719/where-could-newmont-stock-be-a-year-from-now/2026-12-17",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
-          "summary": "NEM's strong liquidity, cash flows and debt reduction support growth projects and shareholder returns as expansion plans advance.",
-          "pub": "2026-12-16T12:14",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/newmonts-strong-liquidity-unlock-growth-121400209.html",
+          "title": "Coursera (COUR) Stock Fair Value Falls After Softer Guidance And Analyst Target Cuts",
+          "summary": "Coursera’s fair value estimate has been marked down from US$5.88 to about US$5.36, an adjustment of roughly 8.8% that captures the latest reset in expectations. This shift lines up with recent analyst commentary, where solid Q3 execution is being weighed against softer Q4 guidance, a reduced 2027 re",
+          "pub": "2026-12-19T00:13",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coursera-cour-stock-fair-value-001325717.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -873,7 +967,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 4,
-      "today_rank": 6,
+      "today_rank": 7,
       "first_seen": "2026-07-08",
       "name": "Flywire Corporation - Voting",
       "sector": "Technology",
@@ -890,83 +984,26 @@
       "headlines": []
     },
     {
-      "ticker": "KGC",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 17,
-      "today_rank": 27,
-      "first_seen": "2026-07-08",
-      "name": "Kinross Gold Corporation",
-      "sector": "Basic Materials",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 38.2,
-      "signal": 61.8,
-      "mom": {
-        "ret5": -0.0392,
-        "vol_surge": 1.0
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Will Newmont's Strong Liquidity Unlock Growth and Shareholder Value?",
-          "summary": "NEM's strong liquidity, cash flows and debt reduction support growth projects and shareholder returns as expansion plans advance.",
-          "pub": "2026-12-16T12:14",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/newmonts-strong-liquidity-unlock-growth-121400209.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "3 Gold Mining Stocks That Turn Gold Production Into Passive Income",
-          "summary": "Gold miners can raise dividends fastest when markets panic, but the same payouts can shrink just as quickly. Three NYSE producers offer very different bargains, and only one has cash cushioning the fall.",
-          "pub": "2026-12-15T12:17",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/15/3-gold-mining-stocks-that-turn-gold-production-into-passive-income/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
       "ticker": "BMY",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 9,
+      "today_rank": 10,
       "first_seen": "2026-07-08",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
       "persist": 100,
-      "news": 40.3,
+      "news": 39.8,
       "confirm": 45.4,
-      "signal": 59.2,
+      "signal": 59.0,
       "mom": {
         "ret5": -0.0821,
         "vol_surge": 2.43
       },
-      "earn_days": null,
+      "earn_days": 45,
       "consensus": null,
       "headlines": [
-        {
-          "title": "SEC 8-K提出: 役員の退任・選任",
-          "summary": "",
-          "pub": "2026-12-04",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/14272/000114036126047053",
-          "dir": -0.3,
-          "conf": 0.5,
-          "type": "8-K 5.02",
-          "why": "役員の退任・選任（一次情報・機械判定）",
-          "is_edgar": true
-        },
         {
           "title": "Bristol Myers Squibb (BMY) Missed The LIBREXIA Stroke Goal, Is It Overvalued Following The Reset?",
           "summary": "Bristol-Myers Squibb (BMY) is back in focus after the Phase 3 LIBREXIA Stroke study for milvexian missed its primary goal, raising fresh questions around life after Eliquis as European exclusivity winds down. The missed LIBREXIA Stroke endpoint landed on a weak tape for Bristol-Myers Squibb, with th",
@@ -1010,23 +1047,130 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        },
+        {
+          "title": "AbbVie vs. Amgen: Which Pharma Giant Is a Steady Revenue Wiinner?",
+          "summary": "AbbVie's revenue topped Amgen's in the comparison window, but Amgen's sales peaked in the quarter ended Sept. 30, 2026, a turn worth watching.",
+          "pub": "2026-12-17T16:40",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/charts/2026/12/17/abbvie-vs-amgen-which-pharma-giant-is-a-steady-revenue-wiinner/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         }
       ]
     }
   ],
   "alert_summary": {
     "5": {
-      "n": 916,
-      "hit_rate": 0.43,
-      "avg_excess": -0.0146
+      "n": 911,
+      "hit_rate": 0.44,
+      "avg_excess": -0.0143
     },
     "20": {
-      "n": 773,
+      "n": 761,
       "hit_rate": 0.39,
-      "avg_excess": -0.0339
+      "avg_excess": -0.0342
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-12-19",
+      "ticker": "PLTR",
+      "signal": 76.2,
+      "price": 204.26,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "CCL",
+      "signal": 74.9,
+      "price": 31.25,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "WDC",
+      "signal": 74.6,
+      "price": 365.1,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "APA",
+      "signal": 73.4,
+      "price": 40.28,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "GENI",
+      "signal": 73.1,
+      "price": 6.46,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "DDOG",
+      "signal": 72.8,
+      "price": 203.12,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "MU",
+      "signal": 71.7,
+      "price": 806.37,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "ANET",
+      "signal": 71.6,
+      "price": 226.2,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "AMD",
+      "signal": 69.2,
+      "price": 512.84,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "CNQ",
+      "signal": 68.7,
+      "price": 44.43,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "AA",
+      "signal": 66.3,
+      "price": 36.12,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-19",
+      "ticker": "NEM",
+      "signal": 65.6,
+      "price": 106.12,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
     {
       "date": "2026-12-18",
       "ticker": "AVGO",
@@ -1090,121 +1234,25 @@
       "price": 194.8,
       "spy": 719.1400146484375,
       "grades": {}
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "COUR",
-      "signal": 65.9,
-      "price": 3.75,
-      "spy": 719.1400146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "AA",
-      "signal": 65.7,
-      "price": 35.3,
-      "spy": 719.1400146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-18",
-      "ticker": "CNQ",
-      "signal": 68.7,
-      "price": 44.43,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "WDC",
-      "signal": 79.0,
-      "price": 347.8,
-      "spy": 696.1500244140625,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "MU",
-      "signal": 77.7,
-      "price": 801.79,
-      "spy": 696.1500244140625,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "AVGO",
-      "signal": 75.9,
-      "price": 360.68,
-      "spy": 696.1500244140625,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "DDOG",
-      "signal": 67.2,
-      "price": 186.3,
-      "spy": 696.1500244140625,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "GENI",
-      "signal": 73.1,
-      "price": 6.12,
-      "spy": 719.1400146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "AMD",
-      "signal": 72.2,
-      "price": 507.18,
-      "spy": 719.1400146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "PLTR",
-      "signal": 72.0,
-      "price": 194.8,
-      "spy": 719.1400146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "CCL",
-      "signal": 66.8,
-      "price": 29.34,
-      "spy": 719.1400146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-17",
-      "ticker": "AA",
-      "signal": 66.6,
-      "price": 35.3,
-      "spy": 719.1400146484375,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.295,
-      "news": 0.451,
-      "confirm": 0.254
+      "persist": 0.308,
+      "news": 0.447,
+      "confirm": 0.246
     },
     "ic": {
-      "persist": 0.001,
-      "news": 0.098,
-      "confirm": -0.091
+      "persist": 0.033,
+      "news": 0.095,
+      "confirm": -0.108
     },
     "multipliers": {
-      "persist": 1.002,
-      "news": 1.147,
-      "confirm": 0.864
+      "persist": 1.05,
+      "news": 1.143,
+      "confirm": 0.838
     },
-    "graded_samples": 3105,
+    "graded_samples": 3165,
     "active": true,
     "min_samples": 10
   },
