@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:14:38.971362+00:00",
+  "updated": "2026-12-19T12:10:30.707798+00:00",
   "weights": {
     "operating_leverage": 15.49,
     "cost_stickiness": 7.8,
@@ -56,13 +56,13 @@
   "cohorts_tracked": 165,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
-    "warn": false,
+    "warn": true,
     "dominant_sector": "Energy",
-    "dominant_ratio": 0.38,
-    "hhi": 0.312,
+    "dominant_ratio": 0.5,
+    "hhi": 0.344,
     "top_n": 8,
-    "note": "分散は健全（最大セクターEnergy 38%, HHI 0.31）"
+    "note": "⚠ 上位8銘柄中4が「Energy」に集中（50%）— 過剰適応/テーマ偏りの兆候。一緒に上げ下げする点に注意。"
   },
-  "recorded_today": true,
-  "graded_events": 6
+  "recorded_today": false,
+  "graded_events": 0
 }
