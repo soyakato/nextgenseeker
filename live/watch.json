@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T21:37:54.769404+00:00",
+  "updated": "2026-12-21T05:42:08.131583+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -91,14 +91,14 @@
       "name": "Western Digital Corporation",
       "sector": "Technology",
       "persist": 100,
-      "news": 53.5,
+      "news": 54.1,
       "confirm": 85.5,
-      "signal": 75.8,
+      "signal": 76.0,
       "mom": {
         "ret5": 0.2014,
         "vol_surge": 1.37
       },
-      "earn_days": 39,
+      "earn_days": 38,
       "consensus": null,
       "headlines": [
         {
@@ -146,15 +146,99 @@
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-          "summary": "Micron stock slides after fiscal first-quarter earnings spark some concerns that growth may be slowing and the demand in memory chips, fueled by AI, has peaked.",
-          "pub": "2026-12-18T22:14",
-          "provider": "Barrons.com",
-          "url": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+          "title": "Stock Market Today, Dec. 18: Micron Stock Finds Its Footing After Post-Earnings Plunge Despite Record Results",
+          "summary": "Micron's record-breaking earnings weren't enough to satisfy Wall Street as slowing growth expectations and signs of pressure in the memory market raised fresh questions about the chipmaker's outlook.",
+          "pub": "2026-12-18T22:06",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/18/stock-market-today-dec-18-micron-stock-finds-its-footing-after-post-earnings-plunge-despite-record-results/",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
+        }
+      ]
+    },
+    {
+      "ticker": "CCL",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 25,
+      "today_rank": 27,
+      "first_seen": "2026-07-08",
+      "name": "Carnival Corporation Ltd.",
+      "sector": "Consumer Cyclical",
+      "persist": 100,
+      "news": 53.6,
+      "confirm": 83.5,
+      "signal": 75.3,
+      "mom": {
+        "ret5": 0.0608,
+        "vol_surge": 2.02
+      },
+      "earn_days": null,
+      "consensus": {
+        "buy": 30,
+        "hold": 17,
+        "sell": 2,
+        "consensus": "Buy"
+      },
+      "headlines": [
+        {
+          "title": "SEC 8-K提出: 決算発表",
+          "summary": "",
+          "pub": "2026-12-18",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121",
+          "dir": 0.0,
+          "conf": 0.3,
+          "type": "8-K 2.02",
+          "why": "決算発表（一次情報・機械判定）",
+          "is_edgar": true
+        },
+        {
+          "title": "アナリストmaintain: Positive→Positive",
+          "summary": "",
+          "pub": "2026-12-15",
+          "provider": "Susquehanna",
+          "url": "",
           "dir": 0.0,
           "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
+          "pub": "2026-12-09",
+          "provider": "TD Cowen",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Buy→Buy",
+          "summary": "",
+          "pub": "2026-12-08",
+          "provider": "Stifel",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "アナリストmaintain: Hold→Hold",
+          "summary": "",
+          "pub": "2026-12-02",
+          "provider": "Truist Securities",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
         }
       ]
     },
@@ -164,7 +248,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 8,
-      "today_rank": 19,
+      "today_rank": 21,
       "first_seen": "2026-11-06",
       "name": "Arista Networks, Inc.",
       "sector": "Technology",
@@ -237,37 +321,32 @@
       ]
     },
     {
-      "ticker": "CCL",
+      "ticker": "MU",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
-      "best_rank": 25,
-      "today_rank": 27,
+      "best_rank": 14,
+      "today_rank": 17,
       "first_seen": "2026-07-08",
-      "name": "Carnival Corporation Ltd.",
-      "sector": "Consumer Cyclical",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
       "persist": 100,
-      "news": 51.3,
-      "confirm": 83.5,
-      "signal": 74.3,
+      "news": 55.5,
+      "confirm": 74.9,
+      "signal": 74.0,
       "mom": {
-        "ret5": 0.0608,
-        "vol_surge": 2.02
+        "ret5": 0.0656,
+        "vol_surge": 1.35
       },
       "earn_days": null,
-      "consensus": {
-        "buy": 30,
-        "hold": 17,
-        "sell": 2,
-        "consensus": "Buy"
-      },
+      "consensus": null,
       "headlines": [
         {
           "title": "SEC 8-K提出: 決算発表",
           "summary": "",
-          "pub": "2026-12-18",
+          "pub": "2026-12-17",
           "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/815097/000081509726000121",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042",
           "dir": 0.0,
           "conf": 0.3,
           "type": "8-K 2.02",
@@ -275,48 +354,48 @@
           "is_edgar": true
         },
         {
-          "title": "アナリストmaintain: Positive→Positive",
-          "summary": "",
-          "pub": "2026-12-15",
-          "provider": "Susquehanna",
-          "url": "",
+          "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+          "summary": "Investing.com -- Asian stocks edged higher on Monday, tracking Wall Street’s recovery as renewed optimism around artificial intelligence supported technology shares, while investors largely looked past fresh US efforts to restrict China’s access to advanced chips.",
+          "pub": "2026-12-21T03:42",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/asian-stocks-rise-ai-optimism-034204998.html",
           "dir": 0.0,
           "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "アナリストmaintain: Buy→Buy",
-          "summary": "",
-          "pub": "2026-12-09",
-          "provider": "TD Cowen",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
+          "title": "Asian stocks start week on front foot to extend rebound",
+          "summary": "Asian stocks rose Monday to build on last week's late rally as investors rediscovered their risk appetite, tracking another strong performance on Wall Street and brushing off US moves to restrict chip exports.After a strong Friday on Wall Street that saw the Nasdaq pile on almost two percent and the",
+          "pub": "2026-12-21T02:38",
+          "provider": "AFP",
+          "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-start-week-front-023847975.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
         },
         {
-          "title": "アナリストmaintain: Buy→Buy",
-          "summary": "",
-          "pub": "2026-12-08",
-          "provider": "Stifel",
-          "url": "",
+          "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+          "summary": "Tesla shares have risen more than 17-fold since Fundstrat first picked the stock at a split-adjusted $23 in January 2019.",
+          "pub": "2026-12-21T02:23",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8",
           "dir": 0.0,
           "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "アナリストmaintain: Hold→Hold",
-          "summary": "",
-          "pub": "2026-12-02",
-          "provider": "Truist Securities",
-          "url": "",
+          "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+          "summary": "SpaceX called off Starship's major test, Nvidia got pulled deeper into Washington's chip fight, and Micron and Oracle served up record numbers with caveats.",
+          "pub": "2026-12-21T02:20",
+          "provider": "Stocktwits",
+          "url": "https://stocktwits.com/news-articles/markets/equity/spcx-nvda-tsla-mu-orcl-why-retail-traders-couldnt-take-their-eyes-off-these-stocks-last-week/cNdfsuBRadF",
           "dir": 0.0,
           "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
+          "type": "一般",
+          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -461,7 +540,7 @@
         "ret5": 0.1359,
         "vol_surge": 1.1
       },
-      "earn_days": 43,
+      "earn_days": 42,
       "consensus": {
         "buy": 17,
         "hold": 9,
@@ -514,94 +593,15 @@
           "why": "+契約・提携 -訴訟・調査"
         },
         {
-          "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-          "summary": "The market has had a powerful three-day advance. CrowdStrike, Tesla and SpaceX lead 17 stocks in buy zones.",
-          "pub": "2026-12-20T14:12",
-          "provider": "Investor's Business Daily",
-          "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+          "title": "Stanley Druckenmiller Hasn’t Returned to Nvidia Yet. But He Just Opened a Position in This High-Growth AI Big Spender.",
+          "summary": "Druckenmiller has invested in many key AI stocks in recent years.",
+          "pub": "2026-12-20T11:05",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/20/stanley-druckenmiller-hasn-t-returned-to-nvidia-yet-but-he-just-opened-a-position-in-this-high-growth-ai-big-spender/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "MU",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 14,
-      "today_rank": 17,
-      "first_seen": "2026-07-08",
-      "name": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 50.5,
-      "confirm": 74.9,
-      "signal": 71.8,
-      "mom": {
-        "ret5": 0.0656,
-        "vol_surge": 1.35
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "SEC 8-K提出: 決算発表",
-          "summary": "",
-          "pub": "2026-12-17",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042",
-          "dir": 0.0,
-          "conf": 0.3,
-          "type": "8-K 2.02",
-          "why": "決算発表（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "Export controls are the new hottest issue in AI: What to watch this week",
-          "summary": "The week before Christmas may have a light calendar, but a volatile — if resurgent — stock market still has a lot on its mind. Here's a preview.",
-          "pub": "2026-12-20T11:00",
-          "provider": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/export-controls-are-the-new-hottest-issue-in-ai-what-to-watch-this-week-110000347.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Investors need to stop chasing the next hot stock in 2027",
-          "summary": "It's back-to-basics time for investors in 2027!",
-          "pub": "2026-12-20T10:30",
-          "provider": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/investors-need-to-stop-chasing-the-next-hot-stock-in-2027-103000242.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust",
-          "summary": "Key TakeawaysBloomberg Intelligence’s Jake Silverman says AI has only stretched the memory cycle, a day after Micron’s CEO said about half of fiscal 2028 volume is already contracted. Micron’s contracts lock in volume for fiscal 2027 and 2028, but most of its revenue still moves with memory prices.",
-          "pub": "2026-12-20T19:21",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/ai-has-just-elongated-the-cycle-for-memory-per-bloomberg-intelligence-micron-hasnt-escaped-the-boom-and-bust?ref=yahoofinance&tlnk=yf-261220-m9h524x9",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "'Holiday lights after all': Wall Street eyes odds of a Santa Claus rally amid recent AI trade shakiness",
-          "summary": "Wall Street strategists are optimistic about a year-end stock market rally as investors look past Nvidia's drama and Micron's forecast, which failed to impress investors.",
-          "pub": "2026-12-20T18:29",
-          "provider": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
         }
       ]
     },
@@ -616,14 +616,14 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 45.5,
+      "news": 49.3,
       "confirm": 76.0,
-      "signal": 69.8,
+      "signal": 71.5,
       "mom": {
         "ret5": 0.2202,
         "vol_surge": 0.73
       },
-      "earn_days": 44,
+      "earn_days": 43,
       "consensus": {
         "buy": 53,
         "hold": 19,
@@ -647,7 +647,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-12-14",
-          "provider": "B of A Securities",
+          "provider": "Rosenblatt",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -658,7 +658,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-12-14",
-          "provider": "Rosenblatt",
+          "provider": "B of A Securities",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -677,15 +677,15 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Chip Stocks Are the Cheapest vs. the Market in 30 Years",
-          "summary": "A Nomura strategist says the selloff has gone too far and sees a buying opportunity, while Bank of America warns of more pain. The fund data tells a messier story, and one catch could matter more than the bounce.",
-          "pub": "2026-12-20T17:13",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/20/chip-stocks-are-the-cheapest-vs-the-market-in-30-years/",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
+          "title": "Morning Bid: Nvidia aims for sleeper hit of the holidays",
+          "summary": "A look at the day ahead in European and global markets from Wayne Cole.",
+          "pub": "2026-12-21T05:33",
+          "provider": "Reuters",
+          "url": "https://finance.yahoo.com/markets/articles/morning-bid-nvidia-aims-sleeper-053348712.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -773,7 +773,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 10,
-      "today_rank": 14,
+      "today_rank": 13,
       "first_seen": "2026-07-08",
       "name": "Alcoa Corporation",
       "sector": "Basic Materials",
@@ -785,7 +785,7 @@
         "ret5": 0.0109,
         "vol_surge": 1.41
       },
-      "earn_days": 32,
+      "earn_days": 31,
       "consensus": null,
       "headlines": [
         {
@@ -854,7 +854,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 5,
-      "today_rank": 13,
+      "today_rank": 12,
       "first_seen": "2026-07-08",
       "name": "Newmont Corporation",
       "sector": "Basic Materials",
@@ -944,7 +944,7 @@
         "ret5": 0.0217,
         "vol_surge": 0.97
       },
-      "earn_days": null,
+      "earn_days": 45,
       "consensus": null,
       "headlines": [
         {
@@ -978,7 +978,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 4,
-      "today_rank": 8,
+      "today_rank": 7,
       "first_seen": "2026-07-08",
       "name": "Flywire Corporation - Voting",
       "sector": "Technology",
@@ -1000,7 +1000,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 12,
+      "today_rank": 11,
       "first_seen": "2026-07-08",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
@@ -1012,15 +1012,15 @@
         "ret5": -0.0821,
         "vol_surge": 2.43
       },
-      "earn_days": 44,
+      "earn_days": 43,
       "consensus": null,
       "headlines": [
         {
-          "title": "Palantir, Fortinet Lead Five Stocks Triggering Buy Points With These Bullish Traits",
-          "summary": "Palantir and Fortinet lead five growth stocks that triggered buy points this past week, with strong relative strength.",
-          "pub": "2026-12-19T13:00",
-          "provider": "Investor's Business Daily",
-          "url": "https://www.investors.com/news/palantir-stock-fortinet-everpure-hinge-buy-points/?src=A00220&yptr=yahoo",
+          "title": "Retirees Who Bought Bristol Myers for the Dividend Just Lost 10% in a Week. Abbvie Holders Got a 5% Raise",
+          "summary": "A failed stroke trial rattled one of the biggest dividend payers in pharma, while its rival quietly lined up a bigger payout. Which income stock deserves a retiree's money depends on a trade-off most yield hunters overlook.",
+          "pub": "2026-12-20T22:07",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/20/retirees-who-bought-bristol-myers-for-the-dividend-just-lost-10-in-a-week-abbvie-holders-got-a-5-raise/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -1075,17 +1075,121 @@
   ],
   "alert_summary": {
     "5": {
-      "n": 898,
+      "n": 887,
       "hit_rate": 0.43,
       "avg_excess": -0.0147
     },
     "20": {
-      "n": 748,
+      "n": 737,
       "hit_rate": 0.39,
-      "avg_excess": -0.0351
+      "avg_excess": -0.035
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-12-21",
+      "ticker": "APA",
+      "signal": 76.1,
+      "price": 40.28,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "WDC",
+      "signal": 76.0,
+      "price": 365.1,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "CCL",
+      "signal": 75.3,
+      "price": 31.25,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "ANET",
+      "signal": 74.6,
+      "price": 226.2,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "MU",
+      "signal": 74.0,
+      "price": 806.37,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "GENI",
+      "signal": 73.6,
+      "price": 6.46,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "DDOG",
+      "signal": 73.3,
+      "price": 203.12,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "PLTR",
+      "signal": 72.7,
+      "price": 204.26,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "AMD",
+      "signal": 71.5,
+      "price": 512.84,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "CNQ",
+      "signal": 69.3,
+      "price": 44.43,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "AA",
+      "signal": 66.9,
+      "price": 36.12,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "NEM",
+      "signal": 66.3,
+      "price": 106.12,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-21",
+      "ticker": "COUR",
+      "signal": 65.2,
+      "price": 3.77,
+      "spy": 727.3900146484375,
+      "grades": {}
+    },
     {
       "date": "2026-12-20",
       "ticker": "CCL",
@@ -1141,129 +1245,25 @@
       "price": 203.12,
       "spy": 727.3900146484375,
       "grades": {}
-    },
-    {
-      "date": "2026-12-20",
-      "ticker": "MU",
-      "signal": 71.4,
-      "price": 806.37,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-20",
-      "ticker": "AMD",
-      "signal": 70.9,
-      "price": 512.84,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-20",
-      "ticker": "CNQ",
-      "signal": 69.3,
-      "price": 44.43,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-20",
-      "ticker": "AA",
-      "signal": 66.8,
-      "price": 36.12,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-20",
-      "ticker": "NEM",
-      "signal": 66.3,
-      "price": 106.12,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-20",
-      "ticker": "COUR",
-      "signal": 65.2,
-      "price": 3.77,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "PLTR",
-      "signal": 76.2,
-      "price": 204.26,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "CCL",
-      "signal": 74.9,
-      "price": 31.25,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "WDC",
-      "signal": 74.6,
-      "price": 365.1,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "APA",
-      "signal": 73.4,
-      "price": 40.28,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "GENI",
-      "signal": 73.1,
-      "price": 6.46,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "DDOG",
-      "signal": 72.8,
-      "price": 203.12,
-      "spy": 727.3900146484375,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-19",
-      "ticker": "MU",
-      "signal": 71.7,
-      "price": 806.37,
-      "spy": 727.3900146484375,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.309,
+      "persist": 0.308,
       "news": 0.445,
-      "confirm": 0.246
+      "confirm": 0.247
     },
     "ic": {
       "persist": 0.037,
-      "news": 0.094,
-      "confirm": -0.107
+      "news": 0.095,
+      "confirm": -0.103
     },
     "multipliers": {
       "persist": 1.055,
-      "news": 1.141,
-      "confirm": 0.84
+      "news": 1.142,
+      "confirm": 0.845
     },
-    "graded_samples": 3135,
+    "graded_samples": 3105,
     "active": true,
     "min_samples": 10
   },
