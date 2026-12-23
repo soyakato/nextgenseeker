@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:17:57.913829+00:00",
+  "updated": "2026-12-23T06:12:58.214121+00:00",
   "horizons": [
     5,
     10,
@@ -9,109 +9,109 @@
   "factors": {
     "operating_leverage": {
       "ic_by_horizon": {
-        "5": 0.002,
-        "10": 0.013,
+        "5": 0.0,
+        "10": 0.012,
         "20": 0.019,
-        "60": 0.032
+        "60": 0.03
       },
       "n_by_horizon": {
-        "5": 10811,
-        "10": 10309,
-        "20": 9107,
-        "60": 5145
+        "5": 10884,
+        "10": 10382,
+        "20": 9318,
+        "60": 5359
       },
-      "mean_ic": 0.017,
-      "min_ic": 0.002,
-      "positive_horizons": 4,
+      "mean_ic": 0.015,
+      "min_ic": 0.0,
+      "positive_horizons": 3,
       "rank": 5
     },
     "cost_stickiness": {
       "ic_by_horizon": {
-        "5": -0.007,
-        "10": -0.018,
-        "20": -0.045,
-        "60": -0.065
+        "5": -0.006,
+        "10": -0.017,
+        "20": -0.035,
+        "60": -0.06
       },
       "n_by_horizon": {
-        "5": 10811,
-        "10": 10309,
-        "20": 9107,
-        "60": 5145
+        "5": 10884,
+        "10": 10382,
+        "20": 9318,
+        "60": 5359
       },
-      "mean_ic": -0.034,
-      "min_ic": -0.065,
+      "mean_ic": -0.03,
+      "min_ic": -0.06,
       "positive_horizons": 0,
       "rank": 7
     },
     "survival_dd": {
       "ic_by_horizon": {
-        "5": 0.072,
-        "10": 0.088,
-        "20": 0.116,
-        "60": 0.209
+        "5": 0.073,
+        "10": 0.087,
+        "20": 0.115,
+        "60": 0.212
       },
       "n_by_horizon": {
-        "5": 10811,
-        "10": 10309,
-        "20": 9107,
-        "60": 5145
+        "5": 10884,
+        "10": 10382,
+        "20": 9318,
+        "60": 5359
       },
-      "mean_ic": 0.121,
-      "min_ic": 0.072,
+      "mean_ic": 0.122,
+      "min_ic": 0.073,
       "positive_horizons": 4,
       "rank": 2
     },
     "rnd_intensity": {
       "ic_by_horizon": {
-        "5": -0.03,
-        "10": -0.042,
-        "20": -0.07,
-        "60": -0.109
+        "5": -0.027,
+        "10": -0.039,
+        "20": -0.063,
+        "60": -0.113
       },
       "n_by_horizon": {
-        "5": 10811,
-        "10": 10309,
-        "20": 9107,
-        "60": 5145
+        "5": 10884,
+        "10": 10382,
+        "20": 9318,
+        "60": 5359
       },
-      "mean_ic": -0.063,
-      "min_ic": -0.109,
+      "mean_ic": -0.06,
+      "min_ic": -0.113,
       "positive_horizons": 0,
       "rank": 8
     },
     "contrarian_inflection": {
       "ic_by_horizon": {
-        "5": -0.013,
-        "10": -0.018,
-        "20": -0.062,
-        "60": -0.247
+        "5": -0.01,
+        "10": -0.015,
+        "20": -0.052,
+        "60": -0.25
       },
       "n_by_horizon": {
-        "5": 10811,
-        "10": 10309,
-        "20": 9107,
-        "60": 5145
+        "5": 10884,
+        "10": 10382,
+        "20": 9318,
+        "60": 5359
       },
-      "mean_ic": -0.085,
-      "min_ic": -0.247,
+      "mean_ic": -0.082,
+      "min_ic": -0.25,
       "positive_horizons": 0,
       "rank": 9
     },
     "capital_momentum": {
       "ic_by_horizon": {
         "5": 0.046,
-        "10": 0.042,
-        "20": 0.05,
-        "60": -0.041
+        "10": 0.041,
+        "20": 0.044,
+        "60": -0.046
       },
       "n_by_horizon": {
-        "5": 10811,
-        "10": 10309,
-        "20": 9107,
-        "60": 5145
+        "5": 10884,
+        "10": 10382,
+        "20": 9318,
+        "60": 5359
       },
-      "mean_ic": 0.024,
-      "min_ic": -0.041,
+      "mean_ic": 0.021,
+      "min_ic": -0.046,
       "positive_horizons": 3,
       "rank": 4
     },
@@ -119,53 +119,53 @@
       "ic_by_horizon": {
         "5": 0.002,
         "10": -0.006,
-        "20": 0.026,
-        "60": 0.183
+        "20": 0.023,
+        "60": 0.178
       },
       "n_by_horizon": {
-        "5": 10638,
-        "10": 10136,
-        "20": 8934,
-        "60": 4972
+        "5": 10711,
+        "10": 10209,
+        "20": 9145,
+        "60": 5186
       },
-      "mean_ic": 0.051,
+      "mean_ic": 0.049,
       "min_ic": -0.006,
       "positive_horizons": 3,
       "rank": 3
     },
     "earnings_drift": {
       "ic_by_horizon": {
-        "5": 0.009,
-        "10": 0.005,
-        "20": 0.0,
-        "60": -0.002
+        "5": 0.01,
+        "10": 0.003,
+        "20": -0.001,
+        "60": -0.0
       },
       "n_by_horizon": {
-        "5": 10638,
-        "10": 10136,
-        "20": 8934,
-        "60": 4972
+        "5": 10711,
+        "10": 10209,
+        "20": 9145,
+        "60": 5186
       },
       "mean_ic": 0.003,
-      "min_ic": -0.002,
+      "min_ic": -0.001,
       "positive_horizons": 2,
       "rank": 6
     },
     "value_yield": {
       "ic_by_horizon": {
-        "5": 0.071,
-        "10": 0.101,
-        "20": 0.151,
+        "5": 0.068,
+        "10": 0.098,
+        "20": 0.141,
         "60": 0.263
       },
       "n_by_horizon": {
-        "5": 10580,
-        "10": 10078,
-        "20": 8876,
-        "60": 4914
+        "5": 10653,
+        "10": 10151,
+        "20": 9087,
+        "60": 5128
       },
-      "mean_ic": 0.146,
-      "min_ic": 0.071,
+      "mean_ic": 0.143,
+      "min_ic": 0.068,
       "positive_horizons": 4,
       "rank": 1
     }
@@ -174,109 +174,109 @@
     "5": {
       "top3": {
         "mean_excess": 0.0016,
-        "win_rate": 0.505,
-        "n_cohorts": 159
+        "win_rate": 0.504,
+        "n_cohorts": 160
       },
       "top5": {
-        "mean_excess": -0.0005,
-        "win_rate": 0.493,
-        "n_cohorts": 159
+        "mean_excess": -0.0006,
+        "win_rate": 0.491,
+        "n_cohorts": 160
       },
       "top10": {
-        "mean_excess": -0.0059,
-        "win_rate": 0.46,
-        "n_cohorts": 159
+        "mean_excess": -0.0058,
+        "win_rate": 0.459,
+        "n_cohorts": 160
       },
       "all": {
-        "mean_excess": -0.0048,
+        "mean_excess": -0.0046,
         "win_rate": 0.473,
-        "n_cohorts": 159
+        "n_cohorts": 160
       },
       "composite_ic": 0.034
     },
     "10": {
       "top3": {
-        "mean_excess": 0.0044,
-        "win_rate": 0.509,
-        "n_cohorts": 152
+        "mean_excess": 0.0037,
+        "win_rate": 0.505,
+        "n_cohorts": 153
       },
       "top5": {
-        "mean_excess": 0.0043,
-        "win_rate": 0.511,
-        "n_cohorts": 152
+        "mean_excess": 0.004,
+        "win_rate": 0.508,
+        "n_cohorts": 153
       },
       "top10": {
-        "mean_excess": -0.0053,
-        "win_rate": 0.477,
-        "n_cohorts": 152
+        "mean_excess": -0.0055,
+        "win_rate": 0.476,
+        "n_cohorts": 153
       },
       "all": {
-        "mean_excess": -0.0101,
+        "mean_excess": -0.01,
         "win_rate": 0.458,
-        "n_cohorts": 152
+        "n_cohorts": 153
       },
-      "composite_ic": 0.052
+      "composite_ic": 0.05
     },
     "20": {
       "top3": {
-        "mean_excess": 0.0048,
-        "win_rate": 0.501,
-        "n_cohorts": 135
+        "mean_excess": 0.0079,
+        "win_rate": 0.507,
+        "n_cohorts": 138
       },
       "top5": {
-        "mean_excess": 0.0028,
-        "win_rate": 0.487,
-        "n_cohorts": 135
+        "mean_excess": 0.005,
+        "win_rate": 0.49,
+        "n_cohorts": 138
       },
       "top10": {
-        "mean_excess": -0.0082,
-        "win_rate": 0.459,
-        "n_cohorts": 135
+        "mean_excess": -0.0056,
+        "win_rate": 0.466,
+        "n_cohorts": 138
       },
       "all": {
-        "mean_excess": -0.0233,
-        "win_rate": 0.435,
-        "n_cohorts": 135
+        "mean_excess": -0.0218,
+        "win_rate": 0.438,
+        "n_cohorts": 138
       },
       "composite_ic": 0.062
     },
     "60": {
       "top3": {
-        "mean_excess": -0.0121,
-        "win_rate": 0.477,
-        "n_cohorts": 79
+        "mean_excess": -0.0126,
+        "win_rate": 0.476,
+        "n_cohorts": 82
       },
       "top5": {
-        "mean_excess": -0.0517,
-        "win_rate": 0.377,
-        "n_cohorts": 79
+        "mean_excess": -0.0541,
+        "win_rate": 0.373,
+        "n_cohorts": 82
       },
       "top10": {
-        "mean_excess": -0.0852,
-        "win_rate": 0.304,
-        "n_cohorts": 79
+        "mean_excess": -0.0858,
+        "win_rate": 0.301,
+        "n_cohorts": 82
       },
       "all": {
-        "mean_excess": -0.0898,
-        "win_rate": 0.302,
-        "n_cohorts": 79
+        "mean_excess": -0.0901,
+        "win_rate": 0.3,
+        "n_cohorts": 82
       },
-      "composite_ic": 0.052
+      "composite_ic": 0.049
     }
   },
   "composite_ic": {
     "5": 0.034,
-    "10": 0.052,
+    "10": 0.05,
     "20": 0.062,
-    "60": 0.052
+    "60": 0.049
   },
   "best_factor": "value_yield",
   "notes": [
-    "分割/併合アーティファクト 80件を除外（対象ティッカー: ACP, AGXI, APH, BBD, BUUU, CABO, CAPR, COUR, CSTE, GETY, GOSS, SITC）",
-    "対象コホート数: 5日=159 / 10日=152 / 20日=135 / 60日=79（全168件・最終取引日 2026-12-18）",
+    "分割/併合アーティファクト 81件を除外（対象ティッカー: ACP, AGXI, APH, BBD, BUUU, CABO, CAPR, COUR, CSTE, GETY, GOSS, SITC）",
+    "対象コホート数: 5日=160 / 10日=153 / 20日=138 / 60日=82（全169件・最終取引日 2026-12-21）",
     "コホートは日次で重複するためサンプルは独立ではない。60日は初期コホートのみで期間バイアスが強い。",
     "ICは重み調整には使わない観測指標（学習本体のICとは別集計）。",
     "価格未取得で採点から漏れたティッカー 2件: CCRN, SKHYV"
   ],
-  "fetched_tickers": 657
+  "fetched_tickers": 661
 }

@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-22T23:08:48.845577+00:00",
+  "updated": "2026-12-23T06:01:35.680356+00:00",
   "weights": {
     "operating_leverage": 15.51,
-    "cost_stickiness": 7.81,
+    "cost_stickiness": 7.82,
     "survival_dd": 19.34,
-    "rnd_intensity": 4.46,
-    "contrarian_inflection": 4.17,
-    "capital_momentum": 11.99,
-    "holding_trend": 13.15,
-    "earnings_drift": 10.85,
-    "value_yield": 20.35
+    "rnd_intensity": 4.45,
+    "contrarian_inflection": 4.18,
+    "capital_momentum": 11.96,
+    "holding_trend": 13.13,
+    "earnings_drift": 10.83,
+    "value_yield": 20.36
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -24,28 +24,28 @@
   },
   "multipliers": {
     "operating_leverage": 1.034,
-    "cost_stickiness": 0.976,
-    "survival_dd": 1.208,
-    "rnd_intensity": 0.892,
-    "contrarian_inflection": 0.834,
-    "capital_momentum": 0.999,
-    "holding_trend": 1.096,
-    "earnings_drift": 0.986,
+    "cost_stickiness": 0.977,
+    "survival_dd": 1.209,
+    "rnd_intensity": 0.89,
+    "contrarian_inflection": 0.837,
+    "capital_momentum": 0.997,
+    "holding_trend": 1.094,
+    "earnings_drift": 0.984,
     "value_yield": 1.272
   },
   "ic": {
-    "operating_leverage": 0.022,
-    "cost_stickiness": -0.016,
+    "operating_leverage": 0.023,
+    "cost_stickiness": -0.015,
     "survival_dd": 0.139,
-    "rnd_intensity": -0.072,
-    "contrarian_inflection": -0.111,
-    "capital_momentum": -0.001,
-    "holding_trend": 0.064,
-    "earnings_drift": -0.009,
-    "value_yield": 0.181
+    "rnd_intensity": -0.074,
+    "contrarian_inflection": -0.109,
+    "capital_momentum": -0.002,
+    "holding_trend": 0.063,
+    "earnings_drift": -0.01,
+    "value_yield": 0.182
   },
   "composite_ic": 0.05,
-  "graded_samples": 15160,
+  "graded_samples": 15304,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,7 +53,7 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 168,
+  "cohorts_tracked": 169,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
@@ -63,6 +63,6 @@
     "top_n": 8,
     "note": "分散は健全（最大セクターTechnology 38%, HHI 0.25）"
   },
-  "recorded_today": false,
-  "graded_events": 0
+  "recorded_today": true,
+  "graded_events": 2
 }
