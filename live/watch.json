@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T22:56:28.780219+00:00",
+  "updated": "2026-12-25T06:01:17.229401+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -8,7 +8,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 7,
-      "today_rank": 9,
+      "today_rank": 10,
       "first_seen": "2026-07-08",
       "name": "APA Corporation",
       "sector": "Energy",
@@ -86,7 +86,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 11,
+      "today_rank": 12,
       "first_seen": "2026-07-08",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
@@ -98,7 +98,7 @@
         "ret5": 0.0482,
         "vol_surge": 0.95
       },
-      "earn_days": 40,
+      "earn_days": 39,
       "consensus": null,
       "headlines": [
         {
@@ -176,7 +176,7 @@
         "ret5": 0.088,
         "vol_surge": 1.34
       },
-      "earn_days": 42,
+      "earn_days": 41,
       "consensus": null,
       "headlines": [
         {
@@ -395,12 +395,92 @@
       ]
     },
     {
+      "ticker": "AA",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 10,
+      "today_rank": 13,
+      "first_seen": "2026-07-08",
+      "name": "Alcoa Corporation",
+      "sector": "Basic Materials",
+      "persist": 100,
+      "news": 53.2,
+      "confirm": 56.8,
+      "signal": 69.1,
+      "mom": {
+        "ret5": 0.0167,
+        "vol_surge": 1.12
+      },
+      "earn_days": 27,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "SEC 8-K提出: その他の重要イベント",
+          "summary": "",
+          "pub": "2026-12-17",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410",
+          "dir": 0.1,
+          "conf": 0.3,
+          "type": "8-K 8.01",
+          "why": "その他の重要イベント（一次情報・機械判定）",
+          "is_edgar": true
+        },
+        {
+          "title": "SEC 8-K提出: その他の重要イベント",
+          "summary": "",
+          "pub": "2026-12-16",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526499474",
+          "dir": 0.1,
+          "conf": 0.3,
+          "type": "8-K 8.01",
+          "why": "その他の重要イベント（一次情報・機械判定）",
+          "is_edgar": true
+        },
+        {
+          "title": "David Einhorn and Another Big Fund Bought Century Aluminum Last Quarter. It’s Down 23% Since. Time to Buy?",
+          "summary": "Key TakeawaysDavid Einhorn’s Greenlight Capital and Sourcerock Group both bought Century Aluminum (CENX:NASDAQ) in the third quarter, and the stock is down 23% from its Sept. 30 price.",
+          "pub": "2026-12-24T12:37",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/century-aluminum-stock-david-einhorn?ref=yahoofinance&tlnk=yf-261224-qq2rw42f",
+          "dir": 0.7,
+          "conf": 0.7,
+          "type": "承認",
+          "why": "+承認"
+        },
+        {
+          "title": "Mining stocks outlook for 2027: Kinross Gold leads on valuation",
+          "summary": "Investing.com -- Miners enter 2027 after a sharp sell-off, with copper miners giving back about 25% after the AI sell-off began in October, and copper, aluminium and gold prices about 20% lower since September.",
+          "pub": "2026-12-21T21:26",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/mining-stocks-outlook-2027-kinross-212609556.html",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "急落報道",
+          "why": "-急落報道"
+        },
+        {
+          "title": "Street Calls of the Week",
+          "summary": "Investing.com -- This is the headline analyst action for each session, with no price moves attached. Friday’s session is still open as of 3:10 PM EST, so more calls may land before the close.",
+          "pub": "2026-12-20T10:30",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103010212.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
       "ticker": "PLTR",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 5,
+      "today_rank": 4,
       "first_seen": "2026-07-08",
       "name": "Palantir Technologies Inc.",
       "sector": "Technology",
@@ -412,7 +492,7 @@
         "ret5": 0.0686,
         "vol_surge": 1.12
       },
-      "earn_days": 39,
+      "earn_days": 38,
       "consensus": {
         "buy": 17,
         "hold": 9,
@@ -478,149 +558,12 @@
       ]
     },
     {
-      "ticker": "AA",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 10,
-      "today_rank": 12,
-      "first_seen": "2026-07-08",
-      "name": "Alcoa Corporation",
-      "sector": "Basic Materials",
-      "persist": 100,
-      "news": 52.8,
-      "confirm": 56.8,
-      "signal": 68.9,
-      "mom": {
-        "ret5": 0.0167,
-        "vol_surge": 1.12
-      },
-      "earn_days": 28,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "SEC 8-K提出: その他の重要イベント",
-          "summary": "",
-          "pub": "2026-12-17",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526500410",
-          "dir": 0.1,
-          "conf": 0.3,
-          "type": "8-K 8.01",
-          "why": "その他の重要イベント（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "SEC 8-K提出: その他の重要イベント",
-          "summary": "",
-          "pub": "2026-12-16",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526499474",
-          "dir": 0.1,
-          "conf": 0.3,
-          "type": "8-K 8.01",
-          "why": "その他の重要イベント（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "SEC 8-K提出: その他の重要イベント",
-          "summary": "",
-          "pub": "2026-12-10",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1675149/000119312526492710",
-          "dir": 0.1,
-          "conf": 0.3,
-          "type": "8-K 8.01",
-          "why": "その他の重要イベント（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "David Einhorn and Another Big Fund Bought Century Aluminum Last Quarter. It’s Down 23% Since. Time to Buy?",
-          "summary": "Key TakeawaysDavid Einhorn’s Greenlight Capital and Sourcerock Group both bought Century Aluminum (CENX:NASDAQ) in the third quarter, and the stock is down 23% from its Sept. 30 price.",
-          "pub": "2026-12-24T12:37",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/century-aluminum-stock-david-einhorn?ref=yahoofinance&tlnk=yf-261224-qq2rw42f",
-          "dir": 0.7,
-          "conf": 0.7,
-          "type": "承認",
-          "why": "+承認"
-        },
-        {
-          "title": "Mining stocks outlook for 2027: Kinross Gold leads on valuation",
-          "summary": "Investing.com -- Miners enter 2027 after a sharp sell-off, with copper miners giving back about 25% after the AI sell-off began in October, and copper, aluminium and gold prices about 20% lower since September.",
-          "pub": "2026-12-21T21:26",
-          "provider": "Investing.com",
-          "url": "https://finance.yahoo.com/markets/commodities/articles/mining-stocks-outlook-2027-kinross-212609556.html",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
-        }
-      ]
-    },
-    {
-      "ticker": "AG",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 16,
-      "today_rank": 19,
-      "first_seen": "2026-11-08",
-      "name": "First Majestic Silver Corp.",
-      "sector": "Basic Materials",
-      "persist": 100,
-      "news": 52.5,
-      "confirm": 56.5,
-      "signal": 68.7,
-      "mom": {
-        "ret5": 0.0252,
-        "vol_surge": 0.93
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Bought Silver at January’s Peak? The SLV ETF Is Down 65% Since",
-          "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far from breakeven.",
-          "pub": "2026-12-23T21:57",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Yukon Metals Corp. Reconstitutes Board of Directors, Appoints New Directors and Interim CEO (CSE:YMC)",
-          "summary": "VANCOUVER, BC, December 22, 2026 — Leads & Copy — Yukon Metals Corp. has announced the reconstitution of its Board of Directors, with the immediate resignation of its four existing directors and the appointment of Keith Neumeyer, Neil MacRae, Raymond Polman, and Dan Wilton as new directors...",
-          "pub": "2026-12-22T16:04",
-          "provider": "CanadianMarkets.news",
-          "url": "https://canadianmarkets.news/yukon-metals-corp-reconstitutes-board-of-directors-appoints-new-directors-and-interim-ceo-cseymc/",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "経営陣退任",
-          "why": "-経営陣退任"
-        },
-        {
-          "title": "Endeavour Silver (TSX:EDR) Stock Still Looks Cheap As Its 348% Run Continues",
-          "summary": "Endeavour Silver has ridden a very strong three year share price run, helped recently by a takeover deal that could reshape its future cash generation. With the stock last closing at US$11.93 and a large acquisition premium now on the table, the live question is whether the current price is supporte",
-          "pub": "2026-12-18T02:17",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/endeavour-silver-tsx-edr-stock-021757373.html",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "契約・提携",
-          "why": "+契約・提携"
-        }
-      ]
-    },
-    {
       "ticker": "NEM",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
       "best_rank": 5,
-      "today_rank": 10,
+      "today_rank": 11,
       "first_seen": "2026-07-08",
       "name": "Newmont Corporation",
       "sector": "Basic Materials",
@@ -635,6 +578,17 @@
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
+          "summary": "Newmont gained a lift as gold prices moved back above $3,600 an ounce after four consecutive down sessions had pressured the metal. The move in bullion highlights how closely Newmont's operating fortunes remain tied to gold pricing even as cost and margin questions linger. We will now look at how th",
+          "pub": "2026-12-25T05:11",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/commodities/articles/gold-price-rebound-could-game-051140571.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "Gold Stocks Investors Are Screening As Newmont And Barrick Track Bullion Demand",
           "summary": "Gold is back in the spotlight as governments lean on debt, central banks quietly add bullion, and big investment banks talk up multi year targets that pull attention away from high flying risk trades. Investors sense that safe havens and real assets might matter more again and few want to be late if",
@@ -678,17 +632,51 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
+        }
+      ]
+    },
+    {
+      "ticker": "AG",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 16,
+      "today_rank": 20,
+      "first_seen": "2026-11-08",
+      "name": "First Majestic Silver Corp.",
+      "sector": "Basic Materials",
+      "persist": 100,
+      "news": 48.0,
+      "confirm": 56.5,
+      "signal": 66.7,
+      "mom": {
+        "ret5": 0.0252,
+        "vol_surge": 0.93
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
         {
-          "title": "Is Newmont Stock Cheap Or Are Its Profits Peaking?",
-          "summary": "Newmont stock costs about 12 times the company's earnings over the past year, against about 21 times for the median company in the S&P 500. The shares have also lost about 14% since late September, counting dividends, while the S&P 500 lost about 5%. A gold miner this cheap is either a strong busine",
-          "pub": "2026-12-23T12:10",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/nem/articles/637893/is-newmont-stock-cheap-or-are-its-profits-peaking/2026-12-23",
+          "title": "Bought Silver at January’s Peak? The SLV ETF Is Down 65% Since",
+          "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far from breakeven.",
+          "pub": "2026-12-23T21:57",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Yukon Metals Corp. Reconstitutes Board of Directors, Appoints New Directors and Interim CEO (CSE:YMC)",
+          "summary": "VANCOUVER, BC, December 22, 2026 — Leads & Copy — Yukon Metals Corp. has announced the reconstitution of its Board of Directors, with the immediate resignation of its four existing directors and the appointment of Keith Neumeyer, Neil MacRae, Raymond Polman, and Dan Wilton as new directors...",
+          "pub": "2026-12-22T16:04",
+          "provider": "CanadianMarkets.news",
+          "url": "https://canadianmarkets.news/yukon-metals-corp-reconstitutes-board-of-directors-appoints-new-directors-and-interim-ceo-cseymc/",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "経営陣退任",
+          "why": "-経営陣退任"
         }
       ]
     },
@@ -698,7 +686,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 4,
-      "today_rank": 8,
+      "today_rank": 9,
       "first_seen": "2026-07-08",
       "name": "Flywire Corporation - Voting",
       "sector": "Technology",
@@ -720,7 +708,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 13,
-      "today_rank": 13,
+      "today_rank": 14,
       "first_seen": "2026-07-21",
       "name": "Western Digital Corporation",
       "sector": "Technology",
@@ -732,7 +720,7 @@
         "ret5": -0.0533,
         "vol_surge": 0.99
       },
-      "earn_days": 35,
+      "earn_days": 34,
       "consensus": null,
       "headlines": [
         {
@@ -876,7 +864,7 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 6,
+      "today_rank": 8,
       "first_seen": "2026-07-08",
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
@@ -888,7 +876,7 @@
         "ret5": -0.0514,
         "vol_surge": 0.58
       },
-      "earn_days": 40,
+      "earn_days": 39,
       "consensus": {
         "buy": 53,
         "hold": 19,
@@ -911,7 +899,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-12-14",
-          "provider": "B of A Securities",
+          "provider": "Rosenblatt",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -922,7 +910,7 @@
           "title": "アナリストmaintain: Buy→Buy",
           "summary": "",
           "pub": "2026-12-14",
-          "provider": "Rosenblatt",
+          "provider": "B of A Securities",
           "url": "",
           "dir": 0.0,
           "conf": 0.15,
@@ -959,14 +947,14 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 14,
-      "today_rank": 15,
+      "today_rank": 16,
       "first_seen": "2026-07-08",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 50.5,
+      "news": 50.0,
       "confirm": 18.1,
-      "signal": 58.4,
+      "signal": 58.1,
       "mom": {
         "ret5": -0.1159,
         "vol_surge": 0.87
@@ -998,15 +986,15 @@
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
-          "summary": "Moderna, memory, and cybersecurity stocks soared in 2026, while software, fintech, and crypto names sank.",
-          "pub": "2026-12-24T13:00",
-          "provider": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/modernas-700-moonshot-and-nvidias-12-trillion-free-fall-are-making-2026-the-stock-markets-wildest-ride-in-years-130000242.html",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
+          "title": "Do Longer Contracts Make Micron Stock a Buy?",
+          "summary": "The memory chipmaker's long-term supply agreements may offer less protection than investors think.",
+          "pub": "2026-12-25T05:37",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/25/do-longer-contracts-make-micron-stock-a-buy/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
           "title": "This Analyst Picks Bloom Energy As His ‘Single Best Idea’ For 2027, Broadcom ‘Safest’ Bet",
@@ -1035,17 +1023,105 @@
   ],
   "alert_summary": {
     "5": {
-      "n": 876,
+      "n": 872,
       "hit_rate": 0.44,
-      "avg_excess": -0.0137
+      "avg_excess": -0.0136
     },
     "20": {
-      "n": 712,
+      "n": 703,
       "hit_rate": 0.39,
-      "avg_excess": -0.0349
+      "avg_excess": -0.0356
     }
   },
   "alerts_recent": [
+    {
+      "date": "2026-12-25",
+      "ticker": "APA",
+      "signal": 78.4,
+      "price": 41.91,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "BMY",
+      "signal": 76.1,
+      "price": 56.53,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "COUR",
+      "signal": 72.8,
+      "price": 4.08,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "ANET",
+      "signal": 72.8,
+      "price": 234.54,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "GENI",
+      "signal": 72.2,
+      "price": 6.73,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "CNQ",
+      "signal": 69.2,
+      "price": 46.1,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "AA",
+      "signal": 69.1,
+      "price": 35.89,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "PLTR",
+      "signal": 69.0,
+      "price": 208.16,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "NEM",
+      "signal": 68.1,
+      "price": 108.69,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "AG",
+      "signal": 66.7,
+      "price": 11.41,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-25",
+      "ticker": "FLYW",
+      "signal": 66.0,
+      "price": 22.22,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
     {
       "date": "2026-12-24",
       "ticker": "APA",
@@ -1117,111 +1193,23 @@
       "price": 36.07,
       "spy": 734.4400024414062,
       "grades": {}
-    },
-    {
-      "date": "2026-12-24",
-      "ticker": "NEM",
-      "signal": 71.2,
-      "price": 107.8,
-      "spy": 734.4400024414062,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-24",
-      "ticker": "AMD",
-      "signal": 70.1,
-      "price": 487.62,
-      "spy": 734.4400024414062,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-24",
-      "ticker": "CNQ",
-      "signal": 70.0,
-      "price": 45.82,
-      "spy": 734.4400024414062,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-24",
-      "ticker": "DDOG",
-      "signal": 69.1,
-      "price": 195.2,
-      "spy": 734.4400024414062,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-24",
-      "ticker": "FLYW",
-      "signal": 66.0,
-      "price": 22.22,
-      "spy": 740.22998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-23",
-      "ticker": "APA",
-      "signal": 79.7,
-      "price": 41.36,
-      "spy": 731.47998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-23",
-      "ticker": "WDC",
-      "signal": 77.9,
-      "price": 351.5,
-      "spy": 731.47998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-23",
-      "ticker": "ANET",
-      "signal": 76.4,
-      "price": 226.3,
-      "spy": 731.47998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-23",
-      "ticker": "MU",
-      "signal": 74.0,
-      "price": 773.915,
-      "spy": 731.47998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-23",
-      "ticker": "PLTR",
-      "signal": 73.8,
-      "price": 205.75,
-      "spy": 731.47998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-23",
-      "ticker": "DDOG",
-      "signal": 73.4,
-      "price": 196.45,
-      "spy": 731.47998046875,
-      "grades": {}
     }
   ],
   "composition": {
     "composition": {
-      "persist": 0.319,
-      "news": 0.436,
-      "confirm": 0.246
+      "persist": 0.322,
+      "news": 0.433,
+      "confirm": 0.245
     },
     "ic": {
-      "persist": 0.065,
-      "news": 0.084,
-      "confirm": -0.103
+      "persist": 0.072,
+      "news": 0.078,
+      "confirm": -0.106
     },
     "multipliers": {
-      "persist": 1.098,
-      "news": 1.126,
-      "confirm": 0.846
+      "persist": 1.108,
+      "news": 1.117,
+      "confirm": 0.841
     },
     "graded_samples": 3105,
     "active": true,
