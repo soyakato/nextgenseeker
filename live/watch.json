@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T13:49:11.847226+00:00",
+  "updated": "2026-12-25T22:56:42.293960+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -13,9 +13,9 @@
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
       "persist": 100,
-      "news": 65.5,
+      "news": 68.6,
       "confirm": 63.7,
-      "signal": 76.2,
+      "signal": 77.5,
       "mom": {
         "ret5": 0.0482,
         "vol_surge": 0.95
@@ -23,6 +23,17 @@
       "earn_days": 39,
       "consensus": null,
       "headlines": [
+        {
+          "title": "The FDA Gives Moderna’s Cancer Vaccine Priority Review. After the S&P 500’s Best Run of 2026, Is It Priced In?",
+          "summary": "Key TakeawaysThe FDA accepted Merck and Moderna’s filing for their personalized melanoma vaccine with priority review, with a decision due by June 28, 2027. If approved, the vaccine would compete with Bristol Myers Squibb’s Opdivo for patients whose melanoma has been surgically removed.",
+          "pub": "2026-12-25T11:11",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/the-fda-gives-modernas-cancer-vaccine-priority-review-after-the-sp-500s-best-run-of-2026-is-it-priced-in?ref=yahoofinance&tlnk=yf-261225-m847qfmj",
+          "dir": 0.7,
+          "conf": 0.7,
+          "type": "承認",
+          "why": "+承認"
+        },
         {
           "title": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
           "summary": "Bristol-Myers Squibb’s latest clinical setback rattled investors, but its generous dividend and attractive valuation may offer income hunters a reason to look closer.",
@@ -62,17 +73,6 @@
           "pub": "2026-12-23T13:50",
           "provider": "Zacks",
           "url": "https://finance.yahoo.com/healthcare/articles/3-under-10-drug-stocks-135000501.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Should You Buy Cheap BMY Stock At This Price?",
-          "summary": "Bristol Myers Squibb stock costs about 12 times the company's earnings over the past year, while the median S&P 500 company costs about 21 times. The shares have also lost about 7% since late September, counting dividends, more than the S&P 500's drop of about 5%. Is this a sound drug business on sa",
-          "pub": "2026-12-23T13:10",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/bmy/articles/637896/should-you-buy-cheap-bmy-stock-at-this-price/2026-12-23",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -159,6 +159,89 @@
       ]
     },
     {
+      "ticker": "PLTR",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 1,
+      "today_rank": 2,
+      "first_seen": "2026-07-08",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 54.0,
+      "confirm": 72.4,
+      "signal": 73.3,
+      "mom": {
+        "ret5": 0.0686,
+        "vol_surge": 1.12
+      },
+      "earn_days": 38,
+      "consensus": {
+        "buy": 17,
+        "hold": 9,
+        "sell": 3,
+        "consensus": "Buy"
+      },
+      "headlines": [
+        {
+          "title": "アナリストmaintain: Outperform→Outperform",
+          "summary": "",
+          "pub": "2026-12-16",
+          "provider": "Mizuho",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "Michael Burry is buying a chip supplier to Google",
+          "summary": "Burry’s latest buy works behind the scenes for some of tech’s biggest spenders. He thinks the market is missing where its sales are headed.",
+          "pub": "2026-12-25T18:47",
+          "provider": "TheStreet",
+          "url": "https://www.thestreet.com/investing/michael-burry-buying-broadcom-google-chip-supplier",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+          "summary": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+          "pub": "2026-12-25T16:28",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
+          "summary": "PD vs. PLTR: Which Stock Is the Better Value Option?",
+          "pub": "2026-12-25T15:40",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Peter Thiel Bought $122 Million of Palantir Stock 5 Weeks Ago. He’s Up $55 Million",
+          "summary": "The paper gain looks like a masterstroke, but the date was not chosen the way it appears. A preset plan, a much bigger sale earlier in the year, and a quiet warning in the contract numbers complicate the story.",
+          "pub": "2026-12-25T14:52",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/peter-thiel-bought-122-million-of-palantir-stock-5-weeks-ago-hes-up-55-million/",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
+        }
+      ]
+    },
+    {
       "ticker": "COUR",
       "tier": "確定",
       "streak": 43,
@@ -238,134 +321,6 @@
       ]
     },
     {
-      "ticker": "GENI",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 6,
-      "today_rank": 21,
-      "first_seen": "2026-09-10",
-      "name": "Genius Sports Limited",
-      "sector": "Communication Services",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 75.3,
-      "signal": 72.3,
-      "mom": {
-        "ret5": 0.0997,
-        "vol_surge": 0.69
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Flutter vs DraftKings vs Churchill Downs: how the numbers compare",
-          "summary": "Investing.com -- US gambling stocks are being priced on legal risk, not growth. Sentiment is clearly split.",
-          "pub": "2026-12-23T20:54",
-          "provider": "Investing.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flutter-vs-draftkings-vs-churchill-205445377.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Genius Sports (GENI) Stock Looks Rich As Shares Fell 40% Over A Year",
-          "summary": "Genius Sports has seen a sharp reset in its share price over the past year, and that swing puts a spotlight on a simple question. Is the current valuation supported by the revenue the business is generating today and is expected to deliver over time. The stock is down 40.2% over the past year, which",
-          "pub": "2026-12-20T04:12",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-looks-041250335.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 3,
-      "first_seen": "2026-07-08",
-      "name": "Palantir Technologies Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 50.7,
-      "confirm": 72.4,
-      "signal": 71.9,
-      "mom": {
-        "ret5": 0.0686,
-        "vol_surge": 1.12
-      },
-      "earn_days": 38,
-      "consensus": {
-        "buy": 17,
-        "hold": 9,
-        "sell": 3,
-        "consensus": "Buy"
-      },
-      "headlines": [
-        {
-          "title": "アナリストmaintain: Outperform→Outperform",
-          "summary": "",
-          "pub": "2026-12-16",
-          "provider": "Mizuho",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "Palantir’s Cult Premium vs. Western Digital’s 69.2% Margin—One of These Multiples Is Fiction",
-          "summary": "Two AI winners posted blowout quarters, yet Wall Street prices one like a legend and the other like a cyclical bust. A closer look at contracts, pricing power, and one suspicious margin shows which valuation is built on shakier ground.",
-          "pub": "2026-12-25T13:27",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/palantirs-cult-premium-vs-western-digitals-69-2-margin-one-of-these-multiples-is-fiction/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Palantir (PLTR) Backs Customer Specific AI Models With Data Sovereignty",
-          "summary": "Palantir Technologies (NasdaqGS:PLTR) expanded its collaboration with Zeta Global and Tealium to focus on customer-specific AI models. The trio will combine Palantir Foundry with Tealium's real-time customer data tools and Zeta's proprietary intelligence for tailored model training. Enterprise clien",
-          "pub": "2026-12-25T07:08",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/palantir-pltr-backs-customer-specific-070837429.html",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "契約・提携",
-          "why": "+契約・提携"
-        },
-        {
-          "title": "Palantir Stock Hinges On Contracts, Not Sales Growth",
-          "summary": "The case for Palantir Technologies stock usually starts with how fast American companies are buying its AI software. That part holds up. In the quarter that ended in September, Palantir's U.S. commercial revenue grew 148% from a year earlier and passed its U.S. government revenue for the first time.",
-          "pub": "2026-12-24T19:45",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/pltr/articles/638434/palantir-stock-hinges-on-contracts-not-sales-growth/2026-12-24",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Stanley Druckenmiller Dumped Palantir Stock Earlier in the Artificial Intelligence (AI) Revolution. Here's Why He Just Bought It Back.",
-          "summary": "Stanley Druckenmiller is buying Palantir stock again, and a closer look at the company's accelerating growth and valuation trajectory offers some clues as to why.",
-          "pub": "2026-12-24T18:20",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/24/stanley-druckenmiller-dumped-palantir-stock-earlier-in-the-artificial-intelligence-ai-revolution-here-s-why-he-just-bought-it-back/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
       "ticker": "ANET",
       "tier": "確定",
       "streak": 43,
@@ -376,9 +331,9 @@
       "name": "Arista Networks, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 51.7,
+      "news": 53.4,
       "confirm": 69.7,
-      "signal": 71.7,
+      "signal": 72.4,
       "mom": {
         "ret5": 0.0677,
         "vol_surge": 0.96
@@ -386,6 +341,17 @@
       "earn_days": null,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Arista Networks (ANET) Just Gave Investors Something To Think About",
+          "summary": "Arista Networks (ANET) is back in focus after upbeat commentary on AI enabled networking, with management calling for substantial revenue gains tied to data center upgrades and cybersecurity heavy campus demand. Recent trading has been explosive, with Arista Networks posting a 39.14% 1 month share p",
+          "pub": "2026-12-25T18:06",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/arista-networks-anet-just-gave-180643989.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "格上げ",
+          "why": "+格上げ"
+        },
         {
           "title": "An Nvidia Director Sold $1.39 Billion of Stock in 2026, and His Timing Was Nearly Perfect",
           "summary": "One board member unloaded millions of shares at prices the stock has not seen since, and he never said why. Now the shares sit far below his sale prices while the company's revenue keeps climbing. What does the gap really mean?",
@@ -429,13 +395,47 @@
           "conf": 0.3,
           "type": "急騰報道",
           "why": "+急騰報道"
+        }
+      ]
+    },
+    {
+      "ticker": "GENI",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 6,
+      "today_rank": 21,
+      "first_seen": "2026-09-10",
+      "name": "Genius Sports Limited",
+      "sector": "Communication Services",
+      "persist": 100,
+      "news": 50.0,
+      "confirm": 75.3,
+      "signal": 72.3,
+      "mom": {
+        "ret5": 0.0997,
+        "vol_surge": 0.69
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Flutter vs DraftKings vs Churchill Downs: how the numbers compare",
+          "summary": "Investing.com -- US gambling stocks are being priced on legal risk, not growth. Sentiment is clearly split.",
+          "pub": "2026-12-23T20:54",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flutter-vs-draftkings-vs-churchill-205445377.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "Brokers Suggest Investing in Arista Networks (ANET): Read This Before Placing a Bet",
-          "summary": "The average brokerage recommendation (ABR) for Arista Networks (ANET) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
-          "pub": "2026-12-24T13:30",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/brokers-suggest-investing-arista-networks-133003975.html",
+          "title": "Genius Sports (GENI) Stock Looks Rich As Shares Fell 40% Over A Year",
+          "summary": "Genius Sports has seen a sharp reset in its share price over the past year, and that swing puts a spotlight on a simple question. Is the current valuation supported by the revenue the business is generating today and is expected to deliver over time. The stock is down 40.2% over the past year, which",
+          "pub": "2026-12-20T04:12",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/genius-sports-geni-stock-looks-041250335.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -713,9 +713,9 @@
       "name": "Western Digital Corporation",
       "sector": "Technology",
       "persist": 100,
-      "news": 53.0,
+      "news": 55.1,
       "confirm": 33.9,
-      "signal": 63.4,
+      "signal": 64.4,
       "mom": {
         "ret5": -0.0533,
         "vol_surge": 0.99
@@ -723,6 +723,28 @@
       "earn_days": 34,
       "consensus": null,
       "headlines": [
+        {
+          "title": "SanDisk Is Down 9% in a Week Even After a 195% Run This Year as Wall Street Splits on Memory. Can SNDK Stock Hit $100 in 2027?",
+          "summary": "SanDisk has crushed the market this year, yet a Wells Fargo cut, a lukewarm Micron forecast, and Jim Cramer's pick of a rival have jolted shareholders. Whether the memory rally survives 2027 may hinge on one number in the next earnings report.",
+          "pub": "2026-12-25T15:09",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/sandisk-is-down-9-in-a-week-even-after-a-195-run-this-year-as-wall-street-splits-on-memory-can-sndk-stock-hit-100-in-2027/",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Opinion: Buy “the Best Memory,” Not the Whole AI Basket, per Stuart Kaiser. So Which Memory Stock Makes the Cut?",
+          "summary": "Key TakeawaysCiti’s Stuart Kaiser sees 2027 as a stock picker’s market, where AI investors need to own the best memory stock instead of buying broadly. Micron, Sandisk and SK hynix all had gross margins of 85% or more in their latest quarters, so none of them wins on margins.",
+          "pub": "2026-12-25T14:37",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-buy-the-best-memory-not-the-whole-ai-basket-per-stuart-kaiser-so-which-memory-stock-makes-the-cut?ref=yahoofinance&tlnk=yf-261225-wpx68qhr",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "受注",
+          "why": "+受注"
+        },
         {
           "title": "Palantir’s Cult Premium vs. Western Digital’s 69.2% Margin—One of These Multiples Is Fiction",
           "summary": "Two AI winners posted blowout quarters, yet Wall Street prices one like a legend and the other like a cyclical bust. A closer look at contracts, pricing power, and one suspicious margin shows which valuation is built on shakier ground.",
@@ -751,28 +773,6 @@
           "pub": "2026-12-24T16:30",
           "provider": "Trefis",
           "url": "https://www.trefis.com/stock/sndk/articles/638437/is-it-too-early-to-buy-sandisk-stock/2026-12-24",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Micron Has Soared 171% This Year, but Memory Fears Linger. What Will It Take to Get MU Stock Back to $800?",
-          "summary": "Micron posted record results and a blowout forecast, yet the stock slid under a level it held just a week ago. Bulls cite sold-out supply, bears sense a peak, and one date in 2027 could decide who wins.",
-          "pub": "2026-12-24T15:56",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/24/micron-has-soared-171-this-year-but-memory-fears-linger-what-will-it-take-to-get-mu-stock-back-to-800/",
-          "dir": 0.8,
-          "conf": 0.8,
-          "type": "受注",
-          "why": "+受注 +急騰報道"
-        },
-        {
-          "title": "SMCI or WDC: Which Is the Better Value Stock Right Now?",
-          "summary": "SMCI vs. WDC: Which Stock Is the Better Value Option?",
-          "pub": "2026-12-24T15:40",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/smci-wdc-better-value-stock-154005807.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -869,7 +869,7 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 51.5,
+      "news": 51.4,
       "confirm": 28.3,
       "signal": 61.4,
       "mom": {
@@ -929,11 +929,11 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "AMD vs. Nvidia: 1 Metric Shows the Better Buy for 2027",
-          "summary": "Is AMD really worth 3 times the price of Nvidia?",
-          "pub": "2026-12-25T12:37",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/25/amd-vs-nvidia-1-metric-shows-the-better-buy-for-2027/",
+          "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
+          "summary": "AMD's data center business is booming, yet a unanimous House vote and a Commerce Secretary's warning put its China revenue in the crosshairs. Three specific milestones could decide whether this volatile stock earns a bigger position or a hard second look.",
+          "pub": "2026-12-25T17:47",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -952,9 +952,9 @@
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 51.0,
+      "news": 54.6,
       "confirm": 18.1,
-      "signal": 58.7,
+      "signal": 60.3,
       "mom": {
         "ret5": -0.1159,
         "vol_surge": 0.87
@@ -975,48 +975,48 @@
           "is_edgar": true
         },
         {
-          "title": "AI Chips Today - Nvidia Shifts Payment Terms Amid Financial Scrutiny",
-          "summary": "Recent developments in the AI chip market have seen significant changes in financial practices among major players, with Nvidia reportedly offering extended payment terms to key clients like Amazon and Meta for their high-end AI chips. These terms have granted up to 364 days for payments from Amazon",
-          "pub": "2026-12-25T11:37",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/ai-chips-today-nvidia-shifts-113715784.html",
+          "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
+          "summary": "The AI-driven memory boom is still going. Here's what Micron's latest results, customer deals, and low valuation could mean for long-term investors.",
+          "pub": "2026-12-25T19:26",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Nvidia and Micron Can't Make AI Chips Without These 2 Growth Stocks. Here's Why They Could Soar in 2027.",
-          "summary": "Two companies that check AI chips for flaws could be among the biggest winners as chipmakers spend more in 2027.",
-          "pub": "2026-12-25T10:29",
+          "title": "The 3 Best Stocks to Buy Before the New Year",
+          "summary": "The AI trade should come roaring back in 2027.",
+          "pub": "2026-12-25T18:49",
           "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/25/nvidia-and-micron-can-t-make-ai-chips-without-these-2-growth-stocks-here-s-why-they-could-soar-in-2027/",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
+          "url": "https://www.fool.com/investing/2026/12/25/the-3-best-stocks-to-buy-before-the-new-year/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "Opinion: 2027 Brings “a Supply Chain Squeeze Unlike Anything We’ve Seen Yet,” per Beth Kindig. Micron’s Pricing Power Gets Stronger",
-          "summary": "Key TakeawaysI/O Fund’s Beth Kindig predicts an unprecedented supply squeeze in 2027 as Nvidia, Google and AMD build far larger AI systems. Micron is sold out of HBM for 2027, and its CEO says any extra HBM sells above its 2027 contract prices.",
-          "pub": "2026-12-25T10:20",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/opinion-2027-brings-a-supply-chain-squeeze-unlike-anything-weve-seen-yet-per-beth-kindig-microns-pricing-power-gets-stronger?ref=yahoofinance&tlnk=yf-261225-x9mfrrvv",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "契約・提携",
-          "why": "+契約・提携"
+          "title": "Strategist Warns the S&P 500 Could Fall 15% Back to Its March Lows",
+          "summary": "The index just ripped higher in seven sessions, yet one veteran strategist sees a trap forming: rising rates, a stalling economy, and earnings that hinge on two chipmakers. Her case has a surprising twist for 2027.",
+          "pub": "2026-12-25T18:32",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/strategist-warns-the-sp-500-could-fall-15-back-to-its-march-lows/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         },
         {
-          "title": "Falling P/Es Mean Stocks “Tend to Miss or Disappoint,” per Michael Batnick. Micron’s Shrinking Multiple Is a Warning",
-          "summary": "Key TakeawaysMicron’s non-GAAP EPS jumped 737% in a record fiscal first quarter, yet the stock trades at 4. 0x forward earnings.",
-          "pub": "2026-12-25T07:22",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/falling-p-es-mean-stocks-tend-to-miss-or-disappoint-per-michael-batnick-microns-shrinking-multiple-is-a-warning?ref=yahoofinance&tlnk=yf-261225-cxc6x2j7",
-          "dir": -0.5,
-          "conf": 0.5,
-          "type": "急騰報道",
-          "why": "+急騰報道 -決算ミス"
+          "title": "The AI Memory Bottleneck Could Create a Bigger Opportunity for Rambus",
+          "summary": "As AI inference strains server memory bandwidth, one little-known chipmaker sits between processors and every module. After a record quarter and a sharp monthly rebound, the stock still trails its high, and supply risks could change the picture.",
+          "pub": "2026-12-25T16:33",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/25/the-ai-memory-bottleneck-could-create-a-bigger-opportunity-for-rambus/",
+          "dir": 0.7,
+          "conf": 0.7,
+          "type": "記録更新",
+          "why": "+記録更新"
         }
       ]
     }
