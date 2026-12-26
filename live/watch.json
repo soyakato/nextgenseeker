@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:54:38.790815+00:00",
+  "updated": "2026-12-26T13:05:43.034072+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -15,7 +15,7 @@
       "persist": 100,
       "news": 68.6,
       "confirm": 63.7,
-      "signal": 77.5,
+      "signal": 77.7,
       "mom": {
         "ret5": 0.0482,
         "vol_surge": 0.95
@@ -93,7 +93,7 @@
       "persist": 100,
       "news": 60.0,
       "confirm": 70.8,
-      "signal": 75.5,
+      "signal": 75.7,
       "mom": {
         "ret5": 0.0708,
         "vol_surge": 0.97
@@ -169,9 +169,9 @@
       "name": "Palantir Technologies Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 54.0,
+      "news": 53.1,
       "confirm": 72.4,
-      "signal": 73.3,
+      "signal": 73.1,
       "mom": {
         "ret5": 0.0686,
         "vol_surge": 1.12
@@ -194,6 +194,17 @@
           "conf": 0.15,
           "type": "格付",
           "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?",
+          "summary": "Key TakeawaysPalantir grew revenue 96% in the third quarter of 2026, up from 13% growth in the second quarter of 2023, a turnaround SaaStr’s Jason Lemkin credits to CEO Alex Karp. To justify its premium, the stock needs the 55% revenue growth analysts expect for 2027, a big step down from today’s pa",
+          "pub": "2026-12-26T05:42",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/palantirs-alex-karp-refounded-his-company-lifting-growth-to-nearly-100-can-it-justify-the-premium?ref=yahoofinance&tlnk=yf-261226-gpw92x8r",
+          "dir": -0.4,
+          "conf": 0.4,
+          "type": "経営陣退任",
+          "why": "-経営陣退任"
         },
         {
           "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
@@ -227,17 +238,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "PD or PLTR: Which Is the Better Value Stock Right Now?",
-          "summary": "PD vs. PLTR: Which Stock Is the Better Value Option?",
-          "pub": "2026-12-25T15:40",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pd-pltr-better-value-stock-154003746.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -254,7 +254,7 @@
       "persist": 100,
       "news": 47.5,
       "confirm": 81.5,
-      "signal": 72.7,
+      "signal": 72.9,
       "mom": {
         "ret5": 0.088,
         "vol_surge": 1.34
@@ -333,7 +333,7 @@
       "persist": 100,
       "news": 53.4,
       "confirm": 69.7,
-      "signal": 72.4,
+      "signal": 72.6,
       "mom": {
         "ret5": 0.0677,
         "vol_surge": 0.96
@@ -411,7 +411,7 @@
       "persist": 100,
       "news": 50.0,
       "confirm": 75.3,
-      "signal": 72.3,
+      "signal": 72.4,
       "mom": {
         "ret5": 0.0997,
         "vol_surge": 0.69
@@ -456,7 +456,7 @@
       "persist": 100,
       "news": 50.0,
       "confirm": 62.8,
-      "signal": 69.2,
+      "signal": 69.4,
       "mom": {
         "ret5": 0.0607,
         "vol_surge": 0.64
@@ -490,7 +490,7 @@
       "persist": 100,
       "news": 53.2,
       "confirm": 56.8,
-      "signal": 69.2,
+      "signal": 69.3,
       "mom": {
         "ret5": 0.0167,
         "vol_surge": 1.12
@@ -570,7 +570,7 @@
       "persist": 100,
       "news": 49.0,
       "confirm": 58.5,
-      "signal": 67.8,
+      "signal": 67.9,
       "mom": {
         "ret5": 0.038,
         "vol_surge": 0.81
@@ -636,6 +636,40 @@
       ]
     },
     {
+      "ticker": "FLYW",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 4,
+      "today_rank": 7,
+      "first_seen": "2026-07-08",
+      "name": "Flywire Corporation - Voting",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 53.1,
+      "confirm": 50.2,
+      "signal": 67.7,
+      "mom": {
+        "ret5": 0.0146,
+        "vol_surge": 0.72
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "The Bet Flywire (FLYW) Holders Made",
+          "summary": "Flywire spent 2026 landing concrete wins, from Penn State handing over all tuition payments to new hotel portfolios running on its software and rails. Holding Flywire from the start of the year would have returned 59.9%, including dividends. If you had been weighing a position back on 1 January, wha",
+          "pub": "2026-12-26T08:05",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bet-flywire-flyw-holders-made-080533740.html",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "受注",
+          "why": "+受注"
+        }
+      ]
+    },
+    {
       "ticker": "AG",
       "tier": "確定",
       "streak": 43,
@@ -648,7 +682,7 @@
       "persist": 100,
       "news": 48.0,
       "confirm": 56.5,
-      "signal": 66.8,
+      "signal": 67.0,
       "mom": {
         "ret5": 0.0252,
         "vol_surge": 0.93
@@ -681,28 +715,6 @@
       ]
     },
     {
-      "ticker": "FLYW",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 4,
-      "today_rank": 7,
-      "first_seen": "2026-07-08",
-      "name": "Flywire Corporation - Voting",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 50.2,
-      "signal": 66.1,
-      "mom": {
-        "ret5": 0.0146,
-        "vol_surge": 0.72
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": []
-    },
-    {
       "ticker": "WDC",
       "tier": "確定",
       "streak": 43,
@@ -715,7 +727,7 @@
       "persist": 100,
       "news": 56.1,
       "confirm": 33.9,
-      "signal": 64.8,
+      "signal": 65.0,
       "mom": {
         "ret5": -0.0533,
         "vol_surge": 0.99
@@ -793,7 +805,7 @@
       "persist": 100,
       "news": 49.0,
       "confirm": 37.7,
-      "signal": 62.7,
+      "signal": 62.9,
       "mom": {
         "ret5": -0.0219,
         "vol_surge": 0.62
@@ -869,9 +881,9 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 50.8,
+      "news": 48.9,
       "confirm": 28.3,
-      "signal": 61.1,
+      "signal": 60.5,
       "mom": {
         "ret5": -0.0514,
         "vol_surge": 0.58
@@ -929,15 +941,15 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
-          "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
-          "pub": "2026-12-25T21:02",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "急落報道",
-          "why": "-急落報道"
+          "title": "Advanced Micro Devices (AMD), Why Is Fresh Attention Building Around It?",
+          "summary": "Advanced Micro Devices (AMD) stock is back in focus after Panmnesia announced a collaboration that pairs its PCIe 6.4 CXL 3.2 Fusion Switch with AMD EPYC processors for AI data center memory expansion. Recent trading has been choppy. Advanced Micro Devices shares have pulled back with a 7 day share",
+          "pub": "2026-12-26T12:06",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/advanced-micro-devices-amd-why-120603720.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
         }
       ]
     },
@@ -952,9 +964,9 @@
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 54.1,
+      "news": 46.8,
       "confirm": 18.1,
-      "signal": 60.0,
+      "signal": 57.2,
       "mom": {
         "ret5": -0.1159,
         "vol_surge": 0.87
@@ -975,44 +987,44 @@
           "is_edgar": true
         },
         {
-          "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
-          "summary": "Quick Read Elon Musk’s net worth is approaching $1 trillion again as investors look past uncertainty surrounding a potential Tesla-SpaceX merger and refocus on the value of his business empire. The rebound highlights how closely Musk’s fortune is tied to...",
-          "pub": "2026-12-26T02:30",
-          "provider": "Benzinga",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musks-net-worth-nears-023007112.html",
+          "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
+          "summary": "Key TakeawaysJosh Brown said on CNBC’s Halftime Report on Dec. 24 that the excess profits at Micron and Dell are really the hyperscalers’ spending.",
+          "pub": "2026-12-26T12:21",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/hyperscaler-profits-are-flowing-into-the-microns-and-the-sandisks-per-josh-brown-their-capex-plans-are-the-real-guidance?ref=yahoofinance&tlnk=yf-261226-j2h5j69g",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Micron Technology (MU) Commits $3 Billion To Secure Rare Earth Supplies",
-          "summary": "Micron Technology (NasdaqGS:MU) announced a US$3b program to secure rare earth materials for chip production in response to rising U.S. China trade frictions. The initiative focuses on locking in long term supply for critical inputs used across Micron's existing memory products and planned capacity",
-          "pub": "2026-12-26T02:06",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/articles/micron-technology-mu-commits-3-020605029.html",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "受注",
-          "why": "+受注"
-        },
-        {
-          "title": "Three of 2025’s Best S&P 500 Stocks Doubled Again in 2026",
-          "summary": "Micron, Western Digital and Seagate doubled again while most of last year's winners kept climbing, yet buyers from June are sitting on steep losses. The profits behind these runs hinge on one fragile variable, and the next earnings reports may show whether it holds.",
-          "pub": "2026-12-25T20:02",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/25/three-of-2025s-best-sp-500-stocks-doubled-again-in-2026/",
+          "title": "Big Tech’s Buybacks Have Collapsed This Year. That Cash Is “Flowing Into the Microns,” per Josh Brown",
+          "summary": "Key TakeawaysAmazon, Alphabet, Microsoft, Meta and Oracle bought back $26. 4 billion of stock in the first nine months of 2026, down almost 75% from 2025, according to Deutsche Bank’s figures.",
+          "pub": "2026-12-26T12:20",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/big-techs-buybacks-have-collapsed-this-year-that-cash-is-flowing-into-the-microns-per-josh-brown?ref=yahoofinance&tlnk=yf-261226-m5hcxq2x",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Micron Is Up 225% in the Past Year. Has the Window to Buy the Stock Closed?",
-          "summary": "The AI-driven memory boom is still going. Here's what Micron's latest results, customer deals, and low valuation could mean for long-term investors.",
-          "pub": "2026-12-25T19:26",
+          "title": "Got $1,000? 2 Magnificent AI Stocks to Buy Before 2027.",
+          "summary": "Both stocks sit below their highs while the companies behind them keep growing.",
+          "pub": "2026-12-26T12:20",
           "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/25/micron-is-up-225-in-the-past-year-has-the-window-to-buy-the-stock-closed/",
+          "url": "https://www.fool.com/investing/2026/12/26/got-1000-2-magnificent-ai-stocks-to-buy-before-2027/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.",
+          "summary": "The market and Micron's management team have a different outlook.",
+          "pub": "2026-12-26T08:20",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/26/micron-s-stock-fell-after-earnings-here-s-why-it-could-be-a-buying-opportunity/",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -1123,6 +1135,14 @@
       "grades": {}
     },
     {
+      "date": "2026-12-26",
+      "ticker": "WDC",
+      "signal": 65.0,
+      "price": 359.77,
+      "spy": 740.22998046875,
+      "grades": {}
+    },
+    {
       "date": "2026-12-25",
       "ticker": "APA",
       "signal": 78.4,
@@ -1183,14 +1203,6 @@
       "ticker": "PLTR",
       "signal": 69.0,
       "price": 208.16,
-      "spy": 740.22998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-25",
-      "ticker": "NEM",
-      "signal": 68.1,
-      "price": 108.69,
       "spy": 740.22998046875,
       "grades": {}
     }
