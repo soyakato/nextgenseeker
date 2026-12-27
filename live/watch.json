@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T05:47:06.292534+00:00",
+  "updated": "2026-12-27T13:19:20.149512+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -13,9 +13,9 @@
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
       "persist": 100,
-      "news": 68.6,
+      "news": 64.6,
       "confirm": 63.7,
-      "signal": 77.7,
+      "signal": 75.9,
       "mom": {
         "ret5": 0.0482,
         "vol_surge": 0.95
@@ -23,6 +23,17 @@
       "earn_days": 37,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Merck Just Raised Its Dividend but the Drug Behind Nearly Half Its Revenue Faces a 2028 Patent Cliff",
+          "summary": "Merck keeps handing shareholders bigger checks while its biggest moneymaker counts down to generic competition. Can the cash machine fund payouts through the squeeze, or will the pipeline need to rescue income investors first?",
+          "pub": "2026-12-27T13:07",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/27/merck-just-raised-its-dividend-but-the-drug-behind-nearly-half-its-revenue-faces-a-2028-patent-cliff/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "The FDA Gives Moderna’s Cancer Vaccine Priority Review. After the S&P 500’s Best Run of 2026, Is It Priced In?",
           "summary": "Key TakeawaysThe FDA accepted Merck and Moderna’s filing for their personalized melanoma vaccine with priority review, with a decision due by June 28, 2027. If approved, the vaccine would compete with Bristol Myers Squibb’s Opdivo for patients whose melanoma has been surgically removed.",
@@ -66,17 +77,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "3 Under-$10 Drug Stocks Wall Street Analysts Recommend Buying for 2027",
-          "summary": "Three low-priced biotech stocks pair promising drug programs with bullish analyst ratings heading into 2027.",
-          "pub": "2026-12-23T13:50",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/healthcare/articles/3-under-10-drug-stocks-135000501.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -93,7 +93,7 @@
       "persist": 100,
       "news": 60.0,
       "confirm": 70.8,
-      "signal": 75.7,
+      "signal": 75.6,
       "mom": {
         "ret5": 0.0708,
         "vol_surge": 0.97
@@ -171,7 +171,7 @@
       "persist": 100,
       "news": 47.5,
       "confirm": 81.5,
-      "signal": 72.9,
+      "signal": 72.7,
       "mom": {
         "ret5": 0.088,
         "vol_surge": 1.34
@@ -250,7 +250,7 @@
       "persist": 100,
       "news": 53.4,
       "confirm": 69.7,
-      "signal": 72.6,
+      "signal": 72.4,
       "mom": {
         "ret5": 0.0677,
         "vol_surge": 0.96
@@ -258,6 +258,17 @@
       "earn_days": 44,
       "consensus": null,
       "headlines": [
+        {
+          "title": "100% of Wall Street Analysts Agree: This AI Stock Is a Buy Heading Into 2027",
+          "summary": "As hyperscalers plan to increase spending, a larger percentage of sales go to this key equipment maker.",
+          "pub": "2026-12-27T11:40",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/27/100-of-wall-street-analysts-agree-this-ai-stock-is-a-buy-heading-into-2027/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
         {
           "title": "Opinion: The Street Is “Massively Mispricing” Microsoft’s 2027 Growth, per Dan Niles. Time to Buy?",
           "summary": "Key TakeawaysDan Niles says the Street is “massively mispricing” Microsoft’s 2027 growth, a week after JPMorgan named Microsoft and Palantir among its top picks for 2027. Consensus expects about 19% revenue growth in fiscal 2027, matching the pace Microsoft just posted as Azure growth sped up to 48%",
@@ -301,17 +312,6 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Cisco Stock Has Surged 73% in 2026 but Its Dividend Grew Just 2.4%",
-          "summary": "Cisco's share price has soared while its payout crawls forward, leaving income investors with a puzzle. Can a Dow networking giant with a sliver of yield still earn a place in a retirement portfolio, and what are the risks hiding behind the AI boom?",
-          "pub": "2026-12-24T17:47",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/24/cisco-stock-has-surged-73-in-2026-but-its-dividend-grew-just-2-4/",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
         }
       ]
     },
@@ -328,7 +328,7 @@
       "persist": 100,
       "news": 50.0,
       "confirm": 75.3,
-      "signal": 72.4,
+      "signal": 72.3,
       "mom": {
         "ret5": 0.0997,
         "vol_surge": 0.69
@@ -362,7 +362,7 @@
       "persist": 100,
       "news": 50.5,
       "confirm": 72.4,
-      "signal": 72.0,
+      "signal": 71.8,
       "mom": {
         "ret5": 0.0686,
         "vol_surge": 1.12
@@ -433,40 +433,6 @@
       ]
     },
     {
-      "ticker": "CNQ",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 1,
-      "first_seen": "2026-07-08",
-      "name": "Canadian Natural Resources Limi",
-      "sector": "Energy",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 62.8,
-      "signal": 69.4,
-      "mom": {
-        "ret5": 0.0607,
-        "vol_surge": 0.64
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
-          "summary": "Oil and gas exploration stocks are back in the spotlight as the Iran war keeps energy markets on edge and recent Brent moves shake investor expectations. Soaring profit forecasts for Western producers create a rare window where cash flows and risk may be pulling in opposite directions. This article",
-          "pub": "2026-12-24T12:10",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/3-oil-stocks-retail-investors-121026329.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
       "ticker": "AA",
       "tier": "確定",
       "streak": 43,
@@ -477,9 +443,9 @@
       "name": "Alcoa Corporation",
       "sector": "Basic Materials",
       "persist": 100,
-      "news": 53.2,
+      "news": 53.8,
       "confirm": 56.8,
-      "signal": 69.3,
+      "signal": 69.5,
       "mom": {
         "ret5": 0.0167,
         "vol_surge": 1.12
@@ -532,13 +498,36 @@
           "conf": 0.4,
           "type": "急落報道",
           "why": "-急落報道"
-        },
+        }
+      ]
+    },
+    {
+      "ticker": "CNQ",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 1,
+      "today_rank": 1,
+      "first_seen": "2026-07-08",
+      "name": "Canadian Natural Resources Limi",
+      "sector": "Energy",
+      "persist": 100,
+      "news": 50.0,
+      "confirm": 62.8,
+      "signal": 69.3,
+      "mom": {
+        "ret5": 0.0607,
+        "vol_surge": 0.64
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
         {
-          "title": "Street Calls of the Week",
-          "summary": "Investing.com -- This is the headline analyst action for each session, with no price moves attached. Friday’s session is still open as of 3:10 PM EST, so more calls may land before the close.",
-          "pub": "2026-12-20T10:30",
-          "provider": "Investing.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/street-calls-week-103010212.html",
+          "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
+          "summary": "Oil and gas exploration stocks are back in the spotlight as the Iran war keeps energy markets on edge and recent Brent moves shake investor expectations. Soaring profit forecasts for Western producers create a rare window where cash flows and risk may be pulling in opposite directions. This article",
+          "pub": "2026-12-24T12:10",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/energy/articles/3-oil-stocks-retail-investors-121026329.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -559,7 +548,7 @@
       "persist": 100,
       "news": 49.0,
       "confirm": 58.5,
-      "signal": 67.9,
+      "signal": 67.8,
       "mom": {
         "ret5": 0.038,
         "vol_surge": 0.81
@@ -637,7 +626,7 @@
       "persist": 100,
       "news": 53.1,
       "confirm": 50.2,
-      "signal": 67.7,
+      "signal": 67.6,
       "mom": {
         "ret5": 0.0146,
         "vol_surge": 0.72
@@ -671,7 +660,7 @@
       "persist": 100,
       "news": 48.0,
       "confirm": 56.5,
-      "signal": 67.0,
+      "signal": 66.9,
       "mom": {
         "ret5": 0.0252,
         "vol_surge": 0.93
@@ -716,7 +705,7 @@
       "persist": 100,
       "news": 56.1,
       "confirm": 33.9,
-      "signal": 65.0,
+      "signal": 64.9,
       "mom": {
         "ret5": -0.0533,
         "vol_surge": 0.99
@@ -794,7 +783,7 @@
       "persist": 100,
       "news": 49.0,
       "confirm": 37.7,
-      "signal": 62.9,
+      "signal": 62.8,
       "mom": {
         "ret5": -0.0219,
         "vol_surge": 0.62
@@ -860,85 +849,6 @@
       ]
     },
     {
-      "ticker": "MU",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 14,
-      "today_rank": 14,
-      "first_seen": "2026-07-08",
-      "name": "Micron Technology, Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 54.9,
-      "confirm": 18.1,
-      "signal": 60.7,
-      "mom": {
-        "ret5": -0.1159,
-        "vol_surge": 0.87
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "SEC 8-K提出: 決算発表",
-          "summary": "",
-          "pub": "2026-12-17",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042",
-          "dir": 0.0,
-          "conf": 0.3,
-          "type": "8-K 2.02",
-          "why": "決算発表（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
-          "summary": "Key TakeawaysMicron Technology (MU) reported record quarterly revenue of $63. 61 billion, but its shares fell 6.",
-          "pub": "2026-12-27T01:52",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "“The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate",
-          "summary": "Key TakeawaysMicron Technology (MU) repurchased 25 million shares for $19. 12 billion in seven trading days, leaving $52.",
-          "pub": "2026-12-26T23:58",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/the-company-is-paying-you-to-wait-microns-buyback-lets-holders-sit-through-the-cycle-debate?ref=yahoofinance&tlnk=yf-261226-mp6x6jj7",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "株主還元",
-          "why": "+株主還元"
-        },
-        {
-          "title": "Micron Stock Is Up More Than 160% in 2026. Should You Wait Until January to Sell?",
-          "summary": "A few extra days of owning the memory chip stock could make a big difference in how much some investors owe in taxes.",
-          "pub": "2026-12-26T21:47",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/26/micron-stock-is-up-more-than-160-in-2026-should-you-wait-until-january-to-sell/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Micron Has Rallied in 2026. Here’s How High MU Stock Can Go in 2027.",
-          "summary": "Despite its substantial share price appreciation in 2026, Micron’s valuation appears relatively inexpensive.",
-          "pub": "2026-12-26T18:30",
-          "provider": "Barchart",
-          "url": "https://www.barchart.com/story/news/9443904/micron-has-rallied-in-2026-heres-how-high-mu-stock-can-go-in-2027",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
-        }
-      ]
-    },
-    {
       "ticker": "AMD",
       "tier": "確定",
       "streak": 43,
@@ -949,9 +859,9 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 48.5,
+      "news": 49.2,
       "confirm": 28.3,
-      "signal": 60.4,
+      "signal": 60.6,
       "mom": {
         "ret5": -0.0514,
         "vol_surge": 0.58
@@ -1009,15 +919,94 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "Taiwan Semiconductor (TSMC) Makes Chips for Nvidia, AMD, Apple, and Broadcom. Here's Why That's a Superpower.",
-          "summary": "Taiwan Semiconductor might be the best AI stock you can buy.",
-          "pub": "2026-12-26T20:35",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/26/taiwan-semiconductor-tsmc-makes-chips-for-nvidia-amd-apple-and-broadcom-here-s-why-that-s-a-superpower/",
+          "title": "“Another 100x” in AI Compute Over 4 to 5 Years, Says AMD CEO Lisa Su. Time to Buy AMD?",
+          "summary": "Key TakeawaysAMD CEO Lisa Su’s call for “another 100x” in AI compute over four to five years came back around on Christmas Day, with AMD stock up 125% in 2026. 100x more compute won’t bring 100x more revenue: analysts expect AMD’s revenue to grow about 4x from 2025 to 2028.",
+          "pub": "2026-12-27T09:10",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/another-100x-in-ai-compute-over-4-to-5-years-says-amd-ceo-lisa-su-time-to-buy-amd?ref=yahoofinance&tlnk=yf-261227-r5v3xm2v",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "MU",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 14,
+      "today_rank": 14,
+      "first_seen": "2026-07-08",
+      "name": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 52.1,
+      "confirm": 18.1,
+      "signal": 59.4,
+      "mom": {
+        "ret5": -0.1159,
+        "vol_surge": 0.87
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "SEC 8-K提出: 決算発表",
+          "summary": "",
+          "pub": "2026-12-17",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042",
+          "dir": 0.0,
+          "conf": 0.3,
+          "type": "8-K 2.02",
+          "why": "決算発表（一次情報・機械判定）",
+          "is_edgar": true
+        },
+        {
+          "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
+          "summary": "Be opportunistic on stocks in 2027, pros warn.",
+          "pub": "2026-12-27T12:00",
+          "provider": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/the-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "A US Chip Blockade Invites China’s “Chokehold on Rare Earths.” Micron’s $3 Billion Supply-Chain Plan Looks Like Smart Insurance",
+          "summary": "Key TakeawaysMicron Technology (MU) plans to invest up to $3 billion in its domestic supply chain as China considers retaliatory restrictions on rare-earth exports. SK hynix (SKHY) operates memory manufacturing facilities in China, while Lam Research (LRCX) generated 35% of its September-quarter rev",
+          "pub": "2026-12-27T11:25",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/a-us-chip-blockade-invites-chinas-chokehold-on-rare-earths-microns-3-billion-supply-chain-plan-looks-like-smart-insurance?ref=yahoofinance&tlnk=yf-261227-xx878p3x",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Micron’s “Great Earnings” Went Unrewarded Under AI Spending “Scrutiny.” Oracle’s 24% Week Says Memory Is the Real Worry",
+          "summary": "Key TakeawaysMicron Technology (MU) reported record quarterly revenue of $63. 61 billion, but its shares fell 6.",
+          "pub": "2026-12-27T01:52",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/microns-great-earnings-went-unrewarded-under-ai-spending-scrutiny-oracles-24-week-says-memory-is-the-real-worry?ref=yahoofinance&tlnk=yf-261226-9fh9qr69",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "“The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate",
+          "summary": "Key TakeawaysMicron Technology (MU) repurchased 25 million shares for $19. 12 billion in seven trading days, leaving $52.",
+          "pub": "2026-12-26T23:58",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/the-company-is-paying-you-to-wait-microns-buyback-lets-holders-sit-through-the-cycle-debate?ref=yahoofinance&tlnk=yf-261226-mp6x6jj7",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "株主還元",
+          "why": "+株主還元"
         }
       ]
     }
