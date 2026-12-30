@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T06:30:30.421905+00:00",
+  "updated": "2026-12-30T19:33:18.714584+00:00",
   "judge_source": "rule-based",
   "signals": [
     {
@@ -8,17 +8,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 6,
-      "today_rank": 10,
+      "today_rank": 12,
       "first_seen": "2026-07-08",
       "name": "APA Corporation",
       "sector": "Energy",
       "persist": 100,
       "news": 62.5,
-      "confirm": 60.5,
-      "signal": 74.2,
+      "confirm": 53.8,
+      "signal": 72.7,
       "mom": {
-        "ret5": 0.0561,
-        "vol_surge": 0.58
+        "ret5": 0.039,
+        "vol_surge": 0.47
       },
       "earn_days": null,
       "consensus": null,
@@ -81,71 +81,48 @@
       ]
     },
     {
-      "ticker": "CNQ",
+      "ticker": "ANET",
       "tier": "確定",
       "streak": 43,
       "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 2,
-      "first_seen": "2026-07-08",
-      "name": "Canadian Natural Resources Limi",
-      "sector": "Energy",
+      "best_rank": 11,
+      "today_rank": 20,
+      "first_seen": "2026-11-06",
+      "name": "Arista Networks, Inc.",
+      "sector": "Technology",
       "persist": 100,
-      "news": 50.0,
-      "confirm": 53.8,
-      "signal": 67.2,
+      "news": 56.2,
+      "confirm": 50.9,
+      "signal": 69.3,
       "mom": {
-        "ret5": 0.0381,
-        "vol_surge": 0.49
+        "ret5": 0.0265,
+        "vol_surge": 0.53
       },
-      "earn_days": null,
+      "earn_days": 41,
       "consensus": null,
       "headlines": [
         {
-          "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
-          "summary": "Imperial Oil led gains among major energy companies, rising 2.59% to C$171.95, while Canadian Natural Resources climbed 1.36% to C$66.93 and Cenovus Energy added 0.82% to C$38.09. Methanex gained 1.77% to C$89.15, while Northland Power advanced 1.54% to C$25.06.",
-          "pub": "2026-12-29T20:20",
-          "provider": "Investing.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-movers-oil-shares-202009112.html",
+          "title": "Arista Stock Prices In Growth Management Expects To Slow",
+          "summary": "The case for buying Arista Networks starts with its results. The company makes the switches that move data inside AI data centers, and its sales grew 58.5% from a year earlier in the quarter that ended in September. What gives a buyer pause is the price you pay for that growth, at a time when manage",
+          "pub": "2026-12-30T16:40",
+          "provider": "Trefis",
+          "url": "https://www.trefis.com/stock/anet/articles/640149/arista-stock-prices-in-growth-management-expects-to-slow/2026-12-30",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
-          "summary": "Oil and gas exploration stocks are back in the spotlight as the Iran war keeps energy markets on edge and recent Brent moves shake investor expectations. Soaring profit forecasts for Western producers create a rare window where cash flows and risk may be pulling in opposite directions. This article",
-          "pub": "2026-12-24T12:10",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/3-oil-stocks-retail-investors-121026329.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "ANET",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 11,
-      "today_rank": 18,
-      "first_seen": "2026-11-06",
-      "name": "Arista Networks, Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 53.2,
-      "confirm": 47.0,
-      "signal": 66.9,
-      "mom": {
-        "ret5": 0.0089,
-        "vol_surge": 0.62
-      },
-      "earn_days": 41,
-      "consensus": null,
-      "headlines": [
+          "title": "Your Arista Gain Now Depends On Beating Forecasts",
+          "summary": "The easy reading of Arista Networks right now is that everything lines up. On November 3, management said it was increasing its revenue outlook for the year, and the stock has climbed about 42% since then while the S&P 500 slipped about 2%. But you now pay more for each dollar of Arista's sales than",
+          "pub": "2026-12-30T16:25",
+          "provider": "Trefis",
+          "url": "https://www.trefis.com/stock/anet/articles/640232/arista-networks-stock-now-needs-its-outlook-to-hold/2026-12-30",
+          "dir": 0.8,
+          "conf": 0.8,
+          "type": "決算ビート",
+          "why": "+決算ビート"
+        },
         {
           "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
           "summary": "Key TakeawaysTreasury Secretary Scott Bessent says real business fixed investment grew at an 11. 4% annualized rate through the third quarter of 2026.",
@@ -178,28 +155,279 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "DDOG",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 2,
+      "today_rank": 18,
+      "first_seen": "2026-08-08",
+      "name": "Datadog, Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 56.6,
+      "confirm": 47.3,
+      "signal": 68.6,
+      "mom": {
+        "ret5": 0.0244,
+        "vol_surge": 0.32
+      },
+      "earn_days": 43,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "CrowdStrike and Datadog surge as SaaSpocalypse 2.0 leaves Salesforce and ServiceNow in the dust: Chart of the Day",
+          "summary": "AI is sorting software stocks into winners and losers, and the old guard is on the wrong side.",
+          "pub": "2026-12-30T11:00",
+          "provider": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/crowdstrike-and-datadog-surge-as-saaspocalypse-20-leaves-salesforce-and-servicenow-in-the-dust-chart-of-the-day-160133356.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
         },
         {
-          "title": "Cloud AI Today - Oman Boosts AI Adoption With Omantel-Dyna Partnership",
-          "summary": "Omantel has partnered with Dyna.Ai to accelerate the adoption of enterprise AI solutions across Oman. This strategic collaboration aims to enhance customer experience, improve operational efficiency, and drive business growth by integrating advanced AI solutions into existing enterprise workflows. W",
-          "pub": "2026-12-29T12:37",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/cloud-ai-today-oman-boosts-123724458.html",
+          "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
+          "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?",
+          "pub": "2026-12-30T17:50",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html",
           "dir": 0.6,
           "conf": 0.6,
           "type": "契約・提携",
           "why": "+契約・提携"
         },
         {
-          "title": "Analysts Can’t Get Enough of Arista Networks. It’s Wall Street’s Favorite S&P 500 Stock for 2027.",
-          "summary": "Arista Networks enters 2027 with unanimous “Buy” ratings and forecasts for $7 billion in AI networking revenue. But a demanding valuation suggests investors may be better off waiting for a pullback.",
-          "pub": "2026-12-29T12:30",
-          "provider": "Barchart",
-          "url": "https://www.barchart.com/story/news/9463499/analysts-cant-get-enough-of-arista-networks-its-wall-streets-favorite-s-p-500-stock-for-2027",
+          "title": "Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More",
+          "summary": "Four straight quarters of accelerating growth pulled Snowflake out of the doghouse, yet a deep GAAP loss and a lofty valuation leave almost no room for error. Does the AI bet justify the price, or is the rally running ahead of reality?",
+          "pub": "2026-12-30T16:33",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/snowflake-was-left-for-dead-now-its-up-40-in-2026-and-our-model-sees-46-more/",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Wall Street Analysts Predict a 41.56% Upside in Datadog (DDOG): Here's  What You Should Know",
+          "summary": "The mean of analysts' price targets for Datadog (DDOG) points to a 41.6% upside in the stock. While this highly sought-after metric has not proven reasonably effective, strong agreement among analysts in raising earnings estimates does indicate an upside in the stock.",
+          "pub": "2026-12-30T13:55",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-analysts-predict-41-135501110.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
+        },
+        {
+          "title": "Is Datadog (DDOG) a Buy as Wall Street Analysts Look Optimistic?",
+          "summary": "The average brokerage recommendation (ABR) for Datadog (DDOG) is equivalent to a Buy. The overly optimistic recommendations of Wall Street analysts make the effectiveness of this highly sought-after metric questionable. So, is it worth buying the stock?",
+          "pub": "2026-12-30T13:30",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-ddog-buy-wall-street-133003904.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 13,
+      "today_rank": 19,
+      "first_seen": "2026-07-21",
+      "name": "Western Digital Corporation",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 59.9,
+      "confirm": 40.0,
+      "signal": 68.3,
+      "mom": {
+        "ret5": -0.0087,
+        "vol_surge": 0.51
+      },
+      "earn_days": 29,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "TrendForce Sees NAND Prices Falling 3% to 8% and a 2027 Oversupply. Sandisk Feels It Before Micron’s AI Memory Does",
+          "summary": "Key TakeawaysTrendForce expects NAND contract prices to fall 3% to 8% in the first quarter of 2027 and sees an oversupply that year, while DRAM prices keep rising. Sandisk, a pure flash maker, gets more than half its revenue from the PC, phone and consumer storage where prices are expected to fall.",
+          "pub": "2026-12-30T16:11",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/trendforce-sees-nand-prices-falling-3-to-8-and-a-2027-oversupply-sandisk-feels-it-before-microns-ai-memory-does?ref=yahoofinance&tlnk=yf-261230-g6hhqw7m",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
+        },
+        {
+          "title": "‘Its Shares Could Rebound the Most in the Sector,’ Says Shinhan’s Kim Hyung-tae. SK Hynix Has Fallen 30% Since July. Here’s What It Means for a 60-Year-Old With $150,000 in SK Hynix",
+          "summary": "A Shinhan analyst says SK Hynix could bounce harder than any memory rival, but only if the company delivers on one specific promise. For investors nearing retirement, the stakes of waiting on it are steep.",
+          "pub": "2026-12-30T15:54",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/its-shares-could-rebound-the-most-in-the-sector-says-shinhans-kim-hyung-tae-sk-hynix-has-fallen-30-since-july-heres-what-it-means-for-a-60-year-old-with-150000-in-sk-hynix/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Western Digital Is Down 56% From Its June High. What Will It Take to Get Back to $790?",
+          "summary": "Key TakeawaysWestern Digital is down 56% from its June high because the AI hardware trade unwound and flash-price fears hit Sandisk and Micron, even though its own quarters beat estimates. Revenue rose 55% in the quarter to Oct.",
+          "pub": "2026-12-30T15:52",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/western-digital-is-down-55-from-its-june-high-what-will-it-take-to-get-back-to-790?ref=yahoofinance&tlnk=yf-261230-qjmpp28h",
+          "dir": 0.8,
+          "conf": 0.8,
+          "type": "決算ビート",
+          "why": "+決算ビート"
+        },
+        {
+          "title": "“Memory Is on Sale”: Sandisk Is Up 183% in a Year, Yet Far Below Its June High. Time to Buy?",
+          "summary": "Key TakeawaysSandisk stock is up 183% over the past year but trades 71% below its June high, as fears of falling NAND prices weigh on Micron and Western Digital too. Fiscal first-quarter revenue rose 378% to $11.",
+          "pub": "2026-12-30T14:08",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/memory-is-on-sale-sandisk-is-up-183-in-a-year-yet-far-below-its-june-high-time-to-buy?ref=yahoofinance&tlnk=yf-261230-wh2hfwxg",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Should You Be Worried About Micron Stock Now?",
+          "summary": "The case for Micron Technology stock is that AI data centers want all the memory chips it can make, and its latest quarter backs that up with record revenue and earnings. That case also needs the rest of the business to hold up, and Micron's own management now says one part of it is slipping. Which",
+          "pub": "2026-12-30T13:20",
+          "provider": "Trefis",
+          "url": "https://www.trefis.com/stock/mu/articles/640181/should-you-be-worried-about-micron-stock-now/2026-12-30",
+          "dir": 0.7,
+          "conf": 0.7,
+          "type": "記録更新",
+          "why": "+記録更新"
+        }
+      ]
+    },
+    {
+      "ticker": "PLTR",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 1,
+      "today_rank": 3,
+      "first_seen": "2026-07-08",
+      "name": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 53.0,
+      "confirm": 48.6,
+      "signal": 67.3,
+      "mom": {
+        "ret5": 0.0143,
+        "vol_surge": 0.62
+      },
+      "earn_days": 33,
+      "consensus": {
+        "buy": 17,
+        "hold": 9,
+        "sell": 3,
+        "consensus": "Buy"
+      },
+      "headlines": [
+        {
+          "title": "アナリストmaintain: Outperform→Outperform",
+          "summary": "",
+          "pub": "2026-12-16",
+          "provider": "Mizuho",
+          "url": "",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "格付",
+          "why": "格付イベント（機械判定）"
+        },
+        {
+          "title": "After the Rally, I'd Buy This Artificial Intelligence (AI) Stock and Hold It Forever",
+          "summary": "My $220 price target looked pretty awful for a while. What matters more is what sovereign AI could mean over the next decade.",
+          "pub": "2026-12-30T18:07",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/30/after-the-rally-id-buy-this-artificial-intelligence-ai-stock-and-hold-it-forever/",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Bill Ackman Warns of Growing AI Cybersecurity Threat",
+          "summary": "The billionaire investor wants security executives to work together against increasingly sophisticated cyberattacks.",
+          "pub": "2026-12-30T18:02",
+          "provider": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/bill-ackman-warns-growing-ai-180240705.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "What Do Palantir's Contract Liabilities Reveal About Future Growth?",
+          "summary": "PLTR's contract liabilities are rising even as revenues from its opening balance account for a smaller share of sales. What does this mean for growth?",
+          "pub": "2026-12-30T17:50",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-contract-liabilities-reveal-future-175000693.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
+        },
+        {
+          "title": "Prediction: This Will Be Palantir's Stock Price at the End of 2027",
+          "summary": "The AI data analytics stock is making a comeback.",
+          "pub": "2026-12-30T15:59",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/30/prediction-this-will-be-palantirs-stock-price-at-the-end-of-2027/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "FLYW",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 4,
+      "today_rank": 9,
+      "first_seen": "2026-07-08",
+      "name": "Flywire Corporation - Voting",
+      "sector": "Technology",
+      "persist": 100,
+      "news": 53.1,
+      "confirm": 45.2,
+      "signal": 66.5,
+      "mom": {
+        "ret5": -0.0096,
+        "vol_surge": 0.87
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "The Bet Flywire (FLYW) Holders Made",
+          "summary": "Flywire spent 2026 landing concrete wins, from Penn State handing over all tuition payments to new hotel portfolios running on its software and rails. Holding Flywire from the start of the year would have returned 59.9%, including dividends. If you had been weighing a position back on 1 January, wha",
+          "pub": "2026-12-26T08:05",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bet-flywire-flyw-holders-made-080533740.html",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "受注",
+          "why": "+受注"
         }
       ]
     },
@@ -209,21 +437,54 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 1,
-      "today_rank": 12,
+      "today_rank": 13,
       "first_seen": "2026-07-08",
       "name": "Bristol-Myers Squibb Company",
       "sector": "Healthcare",
       "persist": 100,
-      "news": 52.1,
-      "confirm": 46.8,
-      "signal": 66.4,
+      "news": 54.2,
+      "confirm": 42.3,
+      "signal": 66.3,
       "mom": {
-        "ret5": 0.0118,
-        "vol_surge": 0.55
+        "ret5": 0.0013,
+        "vol_surge": 0.46
       },
       "earn_days": 34,
       "consensus": null,
       "headlines": [
+        {
+          "title": "Bristol Myers Pays an 80% Bigger Dividend Yield but AbbVie Just Raised Its Payout 6 Times as Fast",
+          "summary": "Bristol Myers wins on yield, valuation, and payout coverage, yet its board just signaled caution with a token raise. Two drugmakers, two opposite dividend messages, and one retirement paycheck that may depend on what happens after Eliquis loses exclusivity.",
+          "pub": "2026-12-30T13:18",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/bristol-myers-pays-an-80-bigger-dividend-yield-but-abbvie-just-raised-its-payout-6-times-as-fast/",
+          "dir": 0.5,
+          "conf": 0.5,
+          "type": "受注",
+          "why": "+受注"
+        },
+        {
+          "title": "Bristol Myers Squibb Company (BMY) is Attracting Investor Attention: Here is What You Should Know",
+          "summary": "Bristol Myers (BMY) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
+          "pub": "2026-12-30T13:00",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bristol-myers-squibb-company-bmy-130004154.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Your BMY Shares Lean On One Drug",
+          "summary": "Most people who own Bristol Myers Squibb see a drugmaker that has started growing again, and its sales did rise about 7% in the three months to September. The number that should worry a holder sits inside that total: $4.7 billion of those sales came from one heart drug, Eliquis, whose sales jumped 2",
+          "pub": "2026-12-30T12:45",
+          "provider": "Trefis",
+          "url": "https://www.trefis.com/stock/bmy/articles/640237/your-bmy-shares-lean-on-one-drug/2026-12-30",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
         {
           "title": "Pharma’s “Major Patent Cliff” Puts $500 Billion of Revenue at Risk by 2032. Expect J&J to Go Shopping",
           "summary": "Key TakeawaysMore than $500 billion of worldwide drug sales could face generic competition between 2026 and 2032, according to Evaluate’s forecasts. Analysts expect Pfizer’s revenue to fall to $55.",
@@ -245,39 +506,51 @@
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
-        },
+        }
+      ]
+    },
+    {
+      "ticker": "CNQ",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 1,
+      "today_rank": 2,
+      "first_seen": "2026-07-08",
+      "name": "Canadian Natural Resources Limi",
+      "sector": "Energy",
+      "persist": 100,
+      "news": 50.0,
+      "confirm": 44.7,
+      "signal": 65.1,
+      "mom": {
+        "ret5": 0.0104,
+        "vol_surge": 0.44
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
         {
-          "title": "Big Pharma Is Making a $162 Billion Bet on China. Washington May Be About to Pull the Plug.",
-          "summary": "Patent cliffs are threatening hundreds of billions in drug sales, and American pharmaceutical giants have found a fast, cheap fix overseas. Lawmakers now eye that escape route, and the fallout could hit drugmakers and the biotech startups they undercut.",
-          "pub": "2026-12-29T16:35",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/29/big-pharma-is-making-a-162-billion-bet-on-china-washington-may-be-about-to-pull-the-plug/",
+          "title": "Canadian stock movers: oil shares climb as gold miners and cannabis names retreat",
+          "summary": "Imperial Oil led gains among major energy companies, rising 2.59% to C$171.95, while Canadian Natural Resources climbed 1.36% to C$66.93 and Cenovus Energy added 0.82% to C$38.09. Methanex gained 1.77% to C$89.15, while Northland Power advanced 1.54% to C$25.06.",
+          "pub": "2026-12-29T20:20",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/canadian-stock-movers-oil-shares-202009112.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
           "why": "特定イベント検出なし"
         },
         {
-          "title": "Bristol-Myers Stock: The Dividend Cushion Has Thinned",
-          "summary": "Bristol Myers Squibb looks like the kind of stock you buy to be paid while you wait. At Monday's close it pays about 4.4% a year in dividends, against 2.3% for a typical high-dividend stock fund, and the company announced another dividend increase on Dec 8. For anyone buying it for that income, the",
-          "pub": "2026-12-29T15:10",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/bmy/articles/639801/bristol-myers-stock-the-dividend-cushion-has-thinned/2026-12-29",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "株主還元",
-          "why": "+株主還元"
-        },
-        {
-          "title": "ERAS Stock Gains 29.3% in Three Months: What's Driving the Rally?",
-          "summary": "Erasca's 29.3% three-month rally follows strong ERAS-0015 results, pipeline expansion and a $460 million offering.",
-          "pub": "2026-12-29T15:01",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/healthcare/articles/eras-stock-gains-29-3-150100586.html",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
+          "title": "3 Oil Stocks Retail Investors Are Watching As Brent Prices Swing",
+          "summary": "Oil and gas exploration stocks are back in the spotlight as the Iran war keeps energy markets on edge and recent Brent moves shake investor expectations. Soaring profit forecasts for Western producers create a rare window where cash flows and risk may be pulling in opposite directions. This article",
+          "pub": "2026-12-24T12:10",
+          "provider": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/energy/articles/3-oil-stocks-retail-investors-121026329.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
         }
       ]
     },
@@ -287,17 +560,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 10,
-      "today_rank": 15,
+      "today_rank": 16,
       "first_seen": "2026-07-08",
       "name": "Alcoa Corporation",
       "sector": "Basic Materials",
       "persist": 100,
-      "news": 55.1,
-      "confirm": 39.1,
-      "signal": 65.8,
+      "news": 54.4,
+      "confirm": 31.6,
+      "signal": 63.9,
       "mom": {
-        "ret5": -0.0232,
-        "vol_surge": 0.74
+        "ret5": -0.0487,
+        "vol_surge": 0.75
       },
       "earn_days": 22,
       "consensus": null,
@@ -327,6 +600,17 @@
           "is_edgar": true
         },
         {
+          "title": "Will Strength in A&T Segment Continue to Drive Constellium's Growth?",
+          "summary": "CSTM's Aerospace & Transportation segment is gaining momentum as rising shipments and elevated aluminum prices support growth.",
+          "pub": "2026-12-30T14:24",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/strength-t-segment-continue-drive-142400181.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
           "title": "Alcoa's Alumina Segment Gains Momentum: Will It Sustain?",
           "summary": "AA's Alumina segment gains momentum on recovering production and higher prices, with strategic acquisitions aimed at strengthening its asset portfolio.",
           "pub": "2026-12-29T13:13",
@@ -351,515 +635,6 @@
       ]
     },
     {
-      "ticker": "FLYW",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 4,
-      "today_rank": 9,
-      "first_seen": "2026-07-08",
-      "name": "Flywire Corporation - Voting",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 53.1,
-      "confirm": 42.0,
-      "signal": 65.7,
-      "mom": {
-        "ret5": -0.0246,
-        "vol_surge": 0.96
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "The Bet Flywire (FLYW) Holders Made",
-          "summary": "Flywire spent 2026 landing concrete wins, from Penn State handing over all tuition payments to new hotel portfolios running on its software and rails. Holding Flywire from the start of the year would have returned 59.9%, including dividends. If you had been weighing a position back on 1 January, wha",
-          "pub": "2026-12-26T08:05",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bet-flywire-flyw-holders-made-080533740.html",
-          "dir": 0.5,
-          "conf": 0.5,
-          "type": "受注",
-          "why": "+受注"
-        }
-      ]
-    },
-    {
-      "ticker": "PLTR",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 1,
-      "today_rank": 4,
-      "first_seen": "2026-07-08",
-      "name": "Palantir Technologies Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 48.1,
-      "confirm": 47.2,
-      "signal": 64.8,
-      "mom": {
-        "ret5": 0.0072,
-        "vol_surge": 0.67
-      },
-      "earn_days": 33,
-      "consensus": {
-        "buy": 17,
-        "hold": 9,
-        "sell": 3,
-        "consensus": "Buy"
-      },
-      "headlines": [
-        {
-          "title": "アナリストmaintain: Outperform→Outperform",
-          "summary": "",
-          "pub": "2026-12-16",
-          "provider": "Mizuho",
-          "url": "",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "格付",
-          "why": "格付イベント（機械判定）"
-        },
-        {
-          "title": "One AI Stock to Buy in 2027 and Hold for Five Years",
-          "summary": "This tech giant is well-positioned to leverage the AI race to reach greater heights.",
-          "pub": "2026-12-30T00:20",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/29/one-ai-stock-to-buy-in-2027-and-hold-for-five-years/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Michael Burry Is Shorting Palantir Stock Again at a $500 Billion Valuation",
-          "summary": "Shares rise 1.10% and trade close to where Burry placed his bet, as revenue growth outruns new contract signings.",
-          "pub": "2026-12-29T21:04",
-          "provider": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorting-palantir-stock-210447974.html",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "契約・提携",
-          "why": "+契約・提携"
-        },
-        {
-          "title": "Michael Burry Sends a Chilling Warning for Nvidia Stock Investors",
-          "summary": "Michael Burry Waits to Strike as AI Rally Danger Builds",
-          "pub": "2026-12-29T18:40",
-          "provider": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-sends-chilling-warning-184045481.html",
-          "dir": 0.3,
-          "conf": 0.3,
-          "type": "急騰報道",
-          "why": "+急騰報道"
-        },
-        {
-          "title": "Michael Burry Says the AI Bubble Is Busted, Warns on Nvidia and Shorts Palantir (PLTR) Again",
-          "summary": "“The Big Short” investor Michael Burry believes the AI bubble has burst. He warns that funding problems tied to Nvidia (NVDA) could bring forward the peak in AI spending. Burry has also renewed his short position in Palantir (PLTR), calling its nearly $500 billion valuation “laughable.” His Palantir",
-          "pub": "2026-12-29T17:32",
-          "provider": "TipRanks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-says-ai-bubble-173201946.html",
-          "dir": -0.4,
-          "conf": 0.4,
-          "type": "空売り・過大評価",
-          "why": "-空売り・過大評価"
-        }
-      ]
-    },
-    {
-      "ticker": "WDC",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 13,
-      "today_rank": 17,
-      "first_seen": "2026-07-21",
-      "name": "Western Digital Corporation",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 56.2,
-      "confirm": 31.7,
-      "signal": 64.5,
-      "mom": {
-        "ret5": -0.0425,
-        "vol_surge": 0.63
-      },
-      "earn_days": 29,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Western Digital (WDC) Suffers a Larger Drop Than the General Market: Key Insights",
-          "summary": "In the latest trading session, Western Digital (WDC) closed at $350.91, marking a -2.11% move from the previous day.",
-          "pub": "2026-12-29T21:50",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-suffers-larger-215005373.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Pricing Power Might Change The Case For Investing In Western Digital Stock (WDC)",
-          "summary": "Western Digital reported strong recent revenue and earnings results, with cloud and hyperscale buyers paying higher prices per terabyte for high capacity drives in a tight supply environment. The business now leans heavily on data center customers whose urgent AI storage needs support pricing power,",
-          "pub": "2026-12-29T19:20",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/pricing-power-might-change-case-192014592.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "5 Memory Stocks Are Down 39% to 70% From Their Highs. Which Is the Best Buy Now?",
-          "summary": "Key TakeawaysSandisk, Western Digital, Seagate, Micron and SK hynix are 39% to 70% below their 52-week highs. Micron trades under 4x forward earnings and Sandisk under 3x, a sign the market sees peak earnings even as analysts’ estimates keep rising.",
-          "pub": "2026-12-29T19:08",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/5-memory-stocks-are-down-39-to-70-from-their-highs-which-is-the-best-buy-now?ref=yahoofinance&tlnk=yf-261229-67r8756j",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "ARM vs. Western Digital: Steady Revenue Expansion Against Hyper-Growth Sales",
-          "summary": "Western Digital's revenue topped ARM's in all of the last eight quarters, though the two companies serve very different markets.",
-          "pub": "2026-12-29T18:55",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/coverage/charts/2026/12/29/arm-vs-western-digital-steady-revenue-expansion-against-hyper-growth-sales/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "SanDisk Nearly Tripled in 2026. Can It Survive the New Chip Curbs?",
-          "summary": "Record revenue, a 377% sales surge, and a $15.5 billion buyback could not stop SanDisk shares from sliding as a 331-0 House vote reshaped the chip landscape. One quirk of its contracts may explain why our model still sees opportunity.",
-          "pub": "2026-12-29T16:33",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/29/sandisk-nearly-tripled-in-2026-can-it-survive-the-new-chip-curbs/",
-          "dir": 1.0,
-          "conf": 1.0,
-          "type": "株主還元",
-          "why": "+株主還元 +記録更新 +拡大・新製品"
-        }
-      ]
-    },
-    {
-      "ticker": "NEM",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 5,
-      "today_rank": 11,
-      "first_seen": "2026-07-08",
-      "name": "Newmont Corporation",
-      "sector": "Basic Materials",
-      "persist": 100,
-      "news": 49.0,
-      "confirm": 40.4,
-      "signal": 63.5,
-      "mom": {
-        "ret5": -0.003,
-        "vol_surge": 0.42
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Newmont Corporation (NEM) Falls More Steeply Than Broader Market: What Investors Need to Know",
-          "summary": "In the closing of the recent trading day, Newmont Corporation (NEM) stood at $106.37, denoting a -1.49% move from the preceding trading day.",
-          "pub": "2026-12-29T21:50",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-corporation-nem-falls-more-215004229.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Can Seabee Fuel SSR Mining's Production Upside in the Quarters Ahead?",
-          "summary": "SSRM's Seabee mine posts a strong third quarter, but can higher grades and investment sustain production growth?",
-          "pub": "2026-12-29T13:37",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/seabee-fuel-ssr-minings-production-133700381.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Stanley Druckenmiller and 3 Other Big Funds Bought Barrick Mining. It’s 35% Below Its High. Bargain or Trap?",
-          "summary": "Key TakeawaysStanley Druckenmiller’s family office started new positions in Barrick Mining, Newmont and Agnico Eagle Mines last quarter, and three other big funds added to Barrick. Barrick is down 14% since Sept.",
-          "pub": "2026-12-29T07:20",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/stanley-druckenmiller-and-3-other-big-funds-bought-barrick-mining-its-36-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261229-973vm4gr",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
-          "summary": "Gold is on pace for its worst year since 2013, and a bond market payout is luring investors away. One gold miner is still outrunning its peers, but a single number in its next guidance could change that.",
-          "pub": "2026-12-28T14:39",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/28/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-5/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Gold Hit a Record Near $5,600 in January and Has Fallen by About a Third Since. These 2 ETFs Let a Retiree Own a Little Without a Safe",
-          "summary": "Gold's wild ride this year shook plenty of retirees, yet the appeal of a small diversifier hasn't vanished. Two funds promise exposure without the dealer or the safe, but one comes with a tax twist and the other swings much harder.",
-          "pub": "2026-12-27T21:33",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/etf/2026/12/27/gold-hit-a-record-near-5600-in-january-and-has-fallen-by-about-a-third-since-these-2-etfs-let-a-retiree-own-a-little-without-a-safe/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "AG",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 16,
-      "today_rank": 21,
-      "first_seen": "2026-11-08",
-      "name": "First Majestic Silver Corp.",
-      "sector": "Basic Materials",
-      "persist": 100,
-      "news": 54.5,
-      "confirm": 28.2,
-      "signal": 62.9,
-      "mom": {
-        "ret5": -0.0522,
-        "vol_surge": 0.59
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
-          "summary": "Running a mining business is a numbers game, and the most important number could be all-in sustaining costs.",
-          "pub": "2026-12-30T04:05",
-          "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/29/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-lowest-costs-heading-into-2027/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Hecla Stock Fell With Silver. Will Its Cash Follow?",
-          "summary": "Most people who ask whether Hecla Mining stock will go up are really asking where silver goes next. Over the past year the two have moved almost as one: Hecla's shares fell about 42%, and the iShares Silver Trust, a fund that holds silver, fell by about the same. Hecla's cash held up: in the three m",
-          "pub": "2026-12-29T12:45",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/hl/articles/639766/hecla-stock-fell-with-silver-its-cash-did-not/2026-12-29",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "First Majestic to Buy Endeavour in $2.6 Billion Silver Deal",
-          "summary": "",
-          "pub": "2026-12-28T13:35",
-          "provider": "NYSE",
-          "url": "https://finance.yahoo.com/video/first-majestic-buy-endeavour-2-133549532.html",
-          "dir": 0.6,
-          "conf": 0.6,
-          "type": "契約・提携",
-          "why": "+契約・提携"
-        },
-        {
-          "title": "Bought Silver at January’s Peak? The SLV ETF Is Down 65% Since",
-          "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far from breakeven.",
-          "pub": "2026-12-23T21:57",
-          "provider": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "GENI",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 6,
-      "today_rank": 22,
-      "first_seen": "2026-09-10",
-      "name": "Genius Sports Limited",
-      "sector": "Communication Services",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 32.4,
-      "signal": 62.0,
-      "mom": {
-        "ret5": -0.0338,
-        "vol_surge": 0.5
-      },
-      "earn_days": null,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "Flutter vs DraftKings vs Churchill Downs: how the numbers compare",
-          "summary": "Investing.com -- US gambling stocks are being priced on legal risk, not growth. Sentiment is clearly split.",
-          "pub": "2026-12-23T20:54",
-          "provider": "Investing.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/flutter-vs-draftkings-vs-churchill-205445377.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "DDOG",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 2,
-      "today_rank": 16,
-      "first_seen": "2026-08-08",
-      "name": "Datadog, Inc.",
-      "sector": "Technology",
-      "persist": 100,
-      "news": 50.0,
-      "confirm": 26.9,
-      "signal": 60.7,
-      "mom": {
-        "ret5": -0.0446,
-        "vol_surge": 0.35
-      },
-      "earn_days": 43,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "“Now It’s Time to Rein It In” on AI Spending, Says ServiceNow’s CFO. That’s a Problem for Anthropic",
-          "summary": "Key TakeawaysServiceNow CFO Gina Mastantuono says enterprises have moved past “token maxing” and are now matching cheaper models to each task. That’s a problem for Anthropic, whose quarterly revenue growth Barclays estimates slowed to about 14% in the fourth quarter, from about 47% in the third.",
-          "pub": "2026-12-29T15:07",
-          "provider": "TIKR",
-          "url": "https://www.tikr.com/blog/now-its-time-to-rein-it-in-on-ai-spending-says-servicenows-cfo-thats-a-problem-for-anthropic?ref=yahoofinance&tlnk=yf-261229-5vrp5756",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Datadog, Inc. (DDOG) is Attracting Investor Attention: Here is What You Should Know",
-          "summary": "Datadog (DDOG) has been one of the stocks most watched by Zacks.com users lately. So, it is worth exploring what lies ahead for the stock.",
-          "pub": "2026-12-29T13:00",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/datadog-inc-ddog-attracting-investor-130005671.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "The Single Most Important Metric For Datadog (DDOG) Stock",
-          "summary": "The single most important number for Datadog stock is how fast revenue from its customers outside AI is growing. You may still see Datadog as a bet on a few big AI customers. The stock is about a third below its October 9 high, and the company's own forecast shows growth slowing in the three months",
-          "pub": "2026-12-28T16:25",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/ddog/articles/639163/the-single-most-important-metric-for-datadog-ddog-stock/2026-12-28",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "3 AI Software Stocks Investors Are Watching As Chip Controls Reshape Demand",
-          "summary": "Fresh criminal charges against Megaspeed and rising scrutiny on Nvidia’s chip flows to China are forcing investors to rethink how AI infrastructure gets built, funded and supplied. Supply chains are being rewired in real time, and capital tends to follow those shifts. This article walks through thre",
-          "pub": "2026-12-28T08:05",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-software-stocks-investors-080550790.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "ServiceNow Lost Half Its Value, Not Its Customers",
-          "summary": "ServiceNow is the kind of stock people own for its steady subscriptions. Big companies pay for its software by the seat, and its renewal rate was 98% in the quarter that ended in September. The risk worth watching is that those companies could pay differently once AI does more of their work. Sales a",
-          "pub": "2026-12-24T16:15",
-          "provider": "Trefis",
-          "url": "https://www.trefis.com/stock/now/articles/638405/servicenow-lost-half-its-value-not-its-customers/2026-12-24",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
-      "ticker": "COUR",
-      "tier": "確定",
-      "streak": 43,
-      "appearances": 15,
-      "best_rank": 3,
-      "today_rank": 6,
-      "first_seen": "2026-08-01",
-      "name": "Coursera, Inc.",
-      "sector": "Consumer Defensive",
-      "persist": 100,
-      "news": 46.2,
-      "confirm": 32.6,
-      "signal": 60.4,
-      "mom": {
-        "ret5": -0.056,
-        "vol_surge": 0.96
-      },
-      "earn_days": 36,
-      "consensus": null,
-      "headlines": [
-        {
-          "title": "SEC 8-K提出: 役員の退任・選任",
-          "summary": "",
-          "pub": "2026-12-17",
-          "provider": "SEC EDGAR",
-          "url": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000077",
-          "dir": -0.3,
-          "conf": 0.5,
-          "type": "8-K 5.02",
-          "why": "役員の退任・選任（一次情報・機械判定）",
-          "is_edgar": true
-        },
-        {
-          "title": "Duolingo Stock Gains 50% in 6 Months: Should You Buy, Hold or Fold?",
-          "summary": "DUOL's user growth and recovering bookings support expansion, while falling earnings estimates and higher costs challenge its premium valuation.",
-          "pub": "2026-12-29T13:56",
-          "provider": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/duolingo-stock-gains-50-6-135600479.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Coursera Inc. (COUR) is Up There as One of the Most Favored Penny Stocks for Hedge Funds",
-          "summary": "We just published the list of the 10 Best NYSE Penny Stocks to Buy According to Hedge Funds and Coursera Inc. (NYSE:COUR) ranked 6th on this list. The term “Penny Stocks” carries a certain reputation. It is usually associated with thinly traded, over-the-counter names, which are mostly promoted by s",
-          "pub": "2026-12-23T23:14",
-          "provider": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coursera-inc-cour-one-most-231449592.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        }
-      ]
-    },
-    {
       "ticker": "AMD",
       "tier": "確定",
       "streak": 43,
@@ -870,12 +645,12 @@
       "name": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 49.3,
-      "confirm": 25.0,
-      "signal": 59.9,
+      "news": 50.4,
+      "confirm": 36.7,
+      "signal": 63.3,
       "mom": {
-        "ret5": -0.0554,
-        "vol_surge": 0.44
+        "ret5": -0.0119,
+        "vol_surge": 0.35
       },
       "earn_days": 34,
       "consensus": {
@@ -930,11 +705,269 @@
           "why": "格付イベント（機械判定）"
         },
         {
-          "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
-          "summary": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027.",
-          "pub": "2026-12-30T03:24",
-          "provider": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn",
+          "title": "The China Bill “Stops Almost Any Export of Any Advanced Microchip.” Nvidia Holders Should Model China at Zero",
+          "summary": "Key TakeawaysA chip export bill becomes law on Jan. 1 without President Trump’s signature, and author Stephen Witt says it stops almost any advanced chip from reaching China.",
+          "pub": "2026-12-30T18:24",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/the-china-bill-stops-almost-any-export-of-any-advanced-microchip-nvidia-holders-should-model-china-at-zero?ref=yahoofinance&tlnk=yf-261230-8m8pp424",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "AG",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 16,
+      "today_rank": 23,
+      "first_seen": "2026-11-08",
+      "name": "First Majestic Silver Corp.",
+      "sector": "Basic Materials",
+      "persist": 100,
+      "news": 53.6,
+      "confirm": 30.5,
+      "signal": 63.2,
+      "mom": {
+        "ret5": -0.0424,
+        "vol_surge": 0.55
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Endeavour Silver Is Down 47% From Its January High. What Will It Take to Get Back to $15?",
+          "summary": "Key TakeawaysEndeavour Silver is down 47% from its January high, even after jumping 16% when First Majestic Silver agreed on Dec. 16 to buy it in a $2.",
+          "pub": "2026-12-30T16:38",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/endeavour-silver-is-down-45-from-its-january-high-what-will-it-take-to-get-back-to-15?ref=yahoofinance&tlnk=yf-261230-pp86rmpg",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Hecla, Pan American, or First Majestic: Which Silver Miner Has the Lowest Costs Heading Into 2027?",
+          "summary": "Running a mining business is a numbers game, and the most important number could be all-in sustaining costs.",
+          "pub": "2026-12-30T04:05",
+          "provider": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/29/hecla-pan-american-or-first-majestic-which-silver-miner-has-the-lowest-costs-heading-into-2027/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Hecla Stock Fell With Silver. Will Its Cash Follow?",
+          "summary": "Most people who ask whether Hecla Mining stock will go up are really asking where silver goes next. Over the past year the two have moved almost as one: Hecla's shares fell about 42%, and the iShares Silver Trust, a fund that holds silver, fell by about the same. Hecla's cash held up: in the three m",
+          "pub": "2026-12-29T12:45",
+          "provider": "Trefis",
+          "url": "https://www.trefis.com/stock/hl/articles/639766/hecla-stock-fell-with-silver-its-cash-did-not/2026-12-29",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "First Majestic to Buy Endeavour in $2.6 Billion Silver Deal",
+          "summary": "",
+          "pub": "2026-12-28T13:35",
+          "provider": "NYSE",
+          "url": "https://finance.yahoo.com/video/first-majestic-buy-endeavour-2-133549532.html",
+          "dir": 0.6,
+          "conf": 0.6,
+          "type": "契約・提携",
+          "why": "+契約・提携"
+        },
+        {
+          "title": "Bought Silver at January’s Peak? The SLV ETF Is Down 65% Since",
+          "summary": "One Friday in January erased more than a quarter of SLV's value in a single session, and the Fed is still tightening. Even the most optimistic bank forecast for silver leaves January's buyers far from breakeven.",
+          "pub": "2026-12-23T21:57",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/23/bought-silver-at-januarys-peak-the-slv-etf-is-down-65-since/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "GENI",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 6,
+      "today_rank": 25,
+      "first_seen": "2026-09-10",
+      "name": "Genius Sports Limited",
+      "sector": "Communication Services",
+      "persist": 100,
+      "news": 50.0,
+      "confirm": 36.6,
+      "signal": 63.1,
+      "mom": {
+        "ret5": -0.0191,
+        "vol_surge": 0.49
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Flutter vs DraftKings vs Churchill Downs: how the numbers compare",
+          "summary": "Investing.com -- US gambling stocks are being priced on legal risk, not growth. Sentiment is clearly split.",
+          "pub": "2026-12-23T20:54",
+          "provider": "Investing.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/flutter-vs-draftkings-vs-churchill-205445377.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "NEM",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 5,
+      "today_rank": 11,
+      "first_seen": "2026-07-08",
+      "name": "Newmont Corporation",
+      "sector": "Basic Materials",
+      "persist": 100,
+      "news": 49.0,
+      "confirm": 35.7,
+      "signal": 62.5,
+      "mom": {
+        "ret5": -0.0147,
+        "vol_surge": 0.34
+      },
+      "earn_days": null,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "Newmont vs. AppLovin: Gold-Miner Hedge vs. Whale 13F Darling—Pick Your 2027 Shock Absorber",
+          "summary": "A gold miner and an ad-tech powerhouse both just posted huge cash flows, and both promise to steady a portfolio into 2027. One of them swings like a tech stock, and the other leans on a price it no longer controls.",
+          "pub": "2026-12-30T13:45",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/30/newmont-vs-applovin-gold-miner-hedge-vs-whale-13f-darling-pick-your-2027-shock-absorber/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Newmont Corporation (NEM) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "summary": "In the closing of the recent trading day, Newmont Corporation (NEM) stood at $106.37, denoting a -1.49% move from the preceding trading day.",
+          "pub": "2026-12-29T21:50",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/newmont-corporation-nem-falls-more-215004229.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Can Seabee Fuel SSR Mining's Production Upside in the Quarters Ahead?",
+          "summary": "SSRM's Seabee mine posts a strong third quarter, but can higher grades and investment sustain production growth?",
+          "pub": "2026-12-29T13:37",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/seabee-fuel-ssr-minings-production-133700381.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Stanley Druckenmiller and 3 Other Big Funds Bought Barrick Mining. It’s 35% Below Its High. Bargain or Trap?",
+          "summary": "Key TakeawaysStanley Druckenmiller’s family office started new positions in Barrick Mining, Newmont and Agnico Eagle Mines last quarter, and three other big funds added to Barrick. Barrick is down 14% since Sept.",
+          "pub": "2026-12-29T07:20",
+          "provider": "TIKR",
+          "url": "https://www.tikr.com/blog/stanley-druckenmiller-and-3-other-big-funds-bought-barrick-mining-its-36-below-its-high-bargain-or-trap?ref=yahoofinance&tlnk=yf-261229-973vm4gr",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move",
+          "summary": "Gold is on pace for its worst year since 2013, and a bond market payout is luring investors away. One gold miner is still outrunning its peers, but a single number in its next guidance could change that.",
+          "pub": "2026-12-28T14:39",
+          "provider": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/28/gold-prices-today-what-investors-need-to-know-about-golds-latest-move-5/",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        }
+      ]
+    },
+    {
+      "ticker": "COUR",
+      "tier": "確定",
+      "streak": 43,
+      "appearances": 15,
+      "best_rank": 3,
+      "today_rank": 8,
+      "first_seen": "2026-08-01",
+      "name": "Coursera, Inc.",
+      "sector": "Consumer Defensive",
+      "persist": 100,
+      "news": 47.0,
+      "confirm": 21.6,
+      "signal": 58.2,
+      "mom": {
+        "ret5": -0.0797,
+        "vol_surge": 0.7
+      },
+      "earn_days": 36,
+      "consensus": null,
+      "headlines": [
+        {
+          "title": "SEC 8-K提出: 役員の退任・選任",
+          "summary": "",
+          "pub": "2026-12-17",
+          "provider": "SEC EDGAR",
+          "url": "https://www.sec.gov/Archives/edgar/data/1651562/000165156226000077",
+          "dir": -0.3,
+          "conf": 0.5,
+          "type": "8-K 5.02",
+          "why": "役員の退任・選任（一次情報・機械判定）",
+          "is_edgar": true
+        },
+        {
+          "title": "Can Stride Use AI to Personalize Learning and Lift Student Retention?",
+          "summary": "LRN's AI opportunity depends on whether platform improvements can reverse enrollment declines and strengthen student retention.",
+          "pub": "2026-12-30T11:22",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/stride-ai-personalize-learning-lift-112200559.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Duolingo Stock Gains 50% in 6 Months: Should You Buy, Hold or Fold?",
+          "summary": "DUOL's user growth and recovering bookings support expansion, while falling earnings estimates and higher costs challenge its premium valuation.",
+          "pub": "2026-12-29T13:56",
+          "provider": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/duolingo-stock-gains-50-6-135600479.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Coursera Inc. (COUR) is Up There as One of the Most Favored Penny Stocks for Hedge Funds",
+          "summary": "We just published the list of the 10 Best NYSE Penny Stocks to Buy According to Hedge Funds and Coursera Inc. (NYSE:COUR) ranked 6th on this list. The term “Penny Stocks” carries a certain reputation. It is usually associated with thinly traded, over-the-counter names, which are mostly promoted by s",
+          "pub": "2026-12-23T23:14",
+          "provider": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/coursera-inc-cour-one-most-231449592.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -948,17 +981,17 @@
       "streak": 43,
       "appearances": 15,
       "best_rank": 13,
-      "today_rank": 13,
+      "today_rank": 14,
       "first_seen": "2026-07-08",
       "name": "Micron Technology, Inc.",
       "sector": "Technology",
       "persist": 100,
-      "news": 50.0,
-      "confirm": 14.0,
-      "signal": 57.6,
+      "news": 51.4,
+      "confirm": 13.2,
+      "signal": 58.1,
       "mom": {
-        "ret5": -0.1094,
-        "vol_surge": 0.6
+        "ret5": -0.1009,
+        "vol_surge": 0.55
       },
       "earn_days": null,
       "consensus": null,
@@ -976,44 +1009,44 @@
           "is_edgar": true
         },
         {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq decline as Micron leads chip stocks lower, Treasury yields rise",
-          "summary": "The stock market stayed relatively quiet despite US hostilities with Iran, AI concerns, and geopolitical rumblings.",
-          "pub": "2026-12-29T12:39",
+          "title": "Apple's memory costs are surging — why that's a warning for Micron and Samsung",
+          "summary": "Apple is paying up and stockpiling parts. The last time its inventory jumped like this, Micron's stock was cut in half.",
+          "pub": "2026-12-30T17:49",
           "provider": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
+          "url": "https://finance.yahoo.com/markets/article/apples-memory-costs-are-surging--why-thats-a-warning-for-micron-and-samsung-174907768.html",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
         },
         {
-          "title": "Micron (MU) Stock Sees Fair Value Cut As Analysts Weigh AI Demand And Margin Risks",
-          "summary": "The assessed fair value estimate for Micron Technology moved from US$1,394.58 to US$1,287.37, an adjustment of about 8% that has sharpened attention on where current price targets sit. Analysts link these lower targets to a more mixed story around AI driven memory demand, DRAM pricing, long term agr",
-          "pub": "2026-12-30T03:08",
-          "provider": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-stock-sees-fair-030826183.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Micron Technology (MU) Keeps Declining. Here’s What’s Happening",
-          "summary": "Micron Technology Inc. (NASDAQ:MU) is one of the 10 Stocks Getting Dumped as 2026 Comes to a Close. Micron Technology extended its losses to a 7th straight session on Tuesday, losing another 4.54 percent to close at $712.35 apiece, as investors disposed of positions following its ex-dividend date, w",
-          "pub": "2026-12-30T02:38",
-          "provider": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html",
-          "dir": 0.0,
-          "conf": 0.15,
-          "type": "一般",
-          "why": "特定イベント検出なし"
-        },
-        {
-          "title": "Prediction: A $1,000 Investment in Sandisk and Micron Will Be Worth This Much by the End of 2027",
-          "summary": "Can Micron and Sandisk sustain their bull run over the coming year?",
-          "pub": "2026-12-30T00:20",
+          "title": "2 Stocks to Buy Before They Soar in 2027",
+          "summary": "The market's pricing and what Sandisk and Micron's management teams are saying are at odds.",
+          "pub": "2026-12-30T19:20",
           "provider": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd1-000-investment-in-sandisk-and-micron-will-be-worth-this-much-by-the-end-of-2027/",
+          "url": "https://www.fool.com/investing/2026/12/30/2-stocks-to-buy-before-they-soar-in-2027/",
+          "dir": 0.3,
+          "conf": 0.3,
+          "type": "急騰報道",
+          "why": "+急騰報道"
+        },
+        {
+          "title": "Micron (MU) Sold Out of High-Bandwidth Memory for 2027. What If Prices Keep Rising?",
+          "summary": "Micron Technology, Inc. (NASDAQ:MU) ranks ninth among the 10 Hedge Fund Favorites With the Most Upside if They Return to Their 2026 Highs in 2027. Another memory stock, the one at No. 1 on our list, shows how hard it can be to break even. One share cost $2,335 at the close on June 25. […]",
+          "pub": "2026-12-30T19:02",
+          "provider": "Insider Monkey",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/micron-mu-sold-high-bandwidth-190207457.html",
+          "dir": 0.0,
+          "conf": 0.15,
+          "type": "一般",
+          "why": "特定イベント検出なし"
+        },
+        {
+          "title": "Stock market factors are converging for a 'sloppier mess' in 2027, strategist warns",
+          "summary": "The AI trade could get ugly in 2027, according to Future Standard chief market strategist Troy Gayeski.",
+          "pub": "2026-12-30T18:11",
+          "provider": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/stock-market-factors-are-converging-for-a-sloppier-mess-in-2027-strategist-warns-181153852.html",
           "dir": 0.0,
           "conf": 0.15,
           "type": "一般",
@@ -1081,6 +1114,30 @@
       "signal": 65.7,
       "price": 21.8,
       "spy": 736.27001953125,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "DDOG",
+      "signal": 68.6,
+      "price": 200.8,
+      "spy": 727.531982421875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "WDC",
+      "signal": 68.3,
+      "price": 348.46,
+      "spy": 727.531982421875,
+      "grades": {}
+    },
+    {
+      "date": "2026-12-30",
+      "ticker": "PLTR",
+      "signal": 67.3,
+      "price": 208.88,
+      "spy": 727.531982421875,
       "grades": {}
     },
     {
@@ -1169,30 +1226,6 @@
       "signal": 65.2,
       "price": 358.47,
       "spy": 738.5800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-29",
-      "ticker": "AG",
-      "signal": 65.2,
-      "price": 11.25,
-      "spy": 738.5800170898438,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-28",
-      "ticker": "BMY",
-      "signal": 75.9,
-      "price": 56.53,
-      "spy": 740.22998046875,
-      "grades": {}
-    },
-    {
-      "date": "2026-12-28",
-      "ticker": "APA",
-      "signal": 75.6,
-      "price": 41.91,
-      "spy": 740.22998046875,
       "grades": {}
     }
   ],
