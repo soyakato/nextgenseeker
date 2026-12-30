@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29T19:58:42.199013+00:00",
+  "updated": "2026-12-30T06:30:30.421905+00:00",
   "weights": {
-    "operating_leverage": 15.43,
+    "operating_leverage": 15.41,
     "cost_stickiness": 7.88,
     "survival_dd": 19.36,
     "rnd_intensity": 4.41,
     "contrarian_inflection": 4.23,
-    "capital_momentum": 11.89,
-    "holding_trend": 12.99,
+    "capital_momentum": 11.9,
+    "holding_trend": 12.97,
     "earnings_drift": 10.84,
-    "value_yield": 20.26
+    "value_yield": 20.25
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -23,29 +23,29 @@
     "value_yield": 16
   },
   "multipliers": {
-    "operating_leverage": 1.029,
+    "operating_leverage": 1.027,
     "cost_stickiness": 0.985,
     "survival_dd": 1.21,
-    "rnd_intensity": 0.883,
-    "contrarian_inflection": 0.846,
+    "rnd_intensity": 0.882,
+    "contrarian_inflection": 0.845,
     "capital_momentum": 0.991,
-    "holding_trend": 1.082,
-    "earnings_drift": 0.986,
-    "value_yield": 1.266
+    "holding_trend": 1.081,
+    "earnings_drift": 0.985,
+    "value_yield": 1.265
   },
   "ic": {
-    "operating_leverage": 0.019,
+    "operating_leverage": 0.018,
     "cost_stickiness": -0.01,
     "survival_dd": 0.14,
-    "rnd_intensity": -0.078,
+    "rnd_intensity": -0.079,
     "contrarian_inflection": -0.103,
     "capital_momentum": -0.006,
-    "holding_trend": 0.055,
+    "holding_trend": 0.054,
     "earnings_drift": -0.01,
-    "value_yield": 0.178
+    "value_yield": 0.177
   },
-  "composite_ic": 0.046,
-  "graded_samples": 16156,
+  "composite_ic": 0.045,
+  "graded_samples": 16296,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,7 +53,7 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 175,
+  "cohorts_tracked": 176,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
@@ -63,6 +63,6 @@
     "top_n": 8,
     "note": "分散は健全（最大セクターEnergy 38%, HHI 0.31）"
   },
-  "recorded_today": false,
-  "graded_events": 0
+  "recorded_today": true,
+  "graded_events": 2
 }
