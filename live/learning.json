@@ -1,15 +1,15 @@
 {
-  "updated": "2027-01-01T19:53:02.057860+00:00",
+  "updated": "2027-01-02T06:19:24.649653+00:00",
   "weights": {
-    "operating_leverage": 15.37,
-    "cost_stickiness": 7.89,
-    "survival_dd": 19.41,
-    "rnd_intensity": 4.4,
-    "contrarian_inflection": 4.2,
-    "capital_momentum": 11.95,
-    "holding_trend": 12.95,
-    "earnings_drift": 10.83,
-    "value_yield": 20.24
+    "operating_leverage": 15.34,
+    "cost_stickiness": 7.91,
+    "survival_dd": 19.4,
+    "rnd_intensity": 4.39,
+    "contrarian_inflection": 4.19,
+    "capital_momentum": 11.97,
+    "holding_trend": 12.9,
+    "earnings_drift": 10.79,
+    "value_yield": 20.26
   },
   "default_weights": {
     "operating_leverage": 15,
@@ -23,29 +23,29 @@
     "value_yield": 16
   },
   "multipliers": {
-    "operating_leverage": 1.025,
-    "cost_stickiness": 0.987,
+    "operating_leverage": 1.023,
+    "cost_stickiness": 0.989,
     "survival_dd": 1.213,
-    "rnd_intensity": 0.881,
-    "contrarian_inflection": 0.841,
-    "capital_momentum": 0.996,
-    "holding_trend": 1.079,
-    "earnings_drift": 0.985,
-    "value_yield": 1.265
+    "rnd_intensity": 0.878,
+    "contrarian_inflection": 0.838,
+    "capital_momentum": 0.998,
+    "holding_trend": 1.075,
+    "earnings_drift": 0.981,
+    "value_yield": 1.266
   },
   "ic": {
-    "operating_leverage": 0.016,
-    "cost_stickiness": -0.009,
+    "operating_leverage": 0.015,
+    "cost_stickiness": -0.008,
     "survival_dd": 0.142,
-    "rnd_intensity": -0.079,
-    "contrarian_inflection": -0.106,
-    "capital_momentum": -0.003,
-    "holding_trend": 0.053,
-    "earnings_drift": -0.01,
-    "value_yield": 0.177
+    "rnd_intensity": -0.081,
+    "contrarian_inflection": -0.108,
+    "capital_momentum": -0.002,
+    "holding_trend": 0.05,
+    "earnings_drift": -0.013,
+    "value_yield": 0.178
   },
-  "composite_ic": 0.044,
-  "graded_samples": 16575,
+  "composite_ic": 0.042,
+  "graded_samples": 17000,
   "active": true,
   "min_samples": 12,
   "horizons": [
@@ -53,7 +53,7 @@
     60
   ],
   "forget_days": 180,
-  "cohorts_tracked": 178,
+  "cohorts_tracked": 179,
   "note": "学習作動中（採点結果で重みを調整）",
   "concentration": {
     "warn": false,
@@ -63,6 +63,6 @@
     "top_n": 8,
     "note": "分散は健全（最大セクターEnergy 38%, HHI 0.31）"
   },
-  "recorded_today": false,
-  "graded_events": 0
+  "recorded_today": true,
+  "graded_events": 6
 }
